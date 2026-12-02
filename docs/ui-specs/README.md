@@ -27,6 +27,7 @@ Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
 | [ATM-UI-019](ATM-UI-019-red-card.md) | Red card instead of 🚩, referee cat | shipped |
 | [ATM-UI-020](ATM-UI-020-exact-reference-values.md) | Share card: exact reference values | shipped |
 | [ATM-UI-021](ATM-UI-021-trackers-list.md) | Section 04: trackers as a ranked list | shipped |
+| [ATM-UI-022](ATM-UI-022-fullbleed-card.md) | Share card: full-bleed dark reference | shipped |
 | [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
 
 Locked sections: see [LOCKED.md](LOCKED.md).

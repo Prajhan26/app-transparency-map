@@ -87,7 +87,7 @@ async function run(){
   T("U38. 'What you can do right now' shows 4 steps with a share button", $$("#act .act-c").length===4 && !!$("#actShare") && $("#actKept").textContent===String(DD0.apps.filter(a=>a.says.kept_after_delete?.answer==="YES").length), $("#actKept").textContent+" kept");
   T("U40. Section 04 'see every app' base count follows the data", $("#qapBase").textContent===String(DD0.apps.filter(a=>a.built.status==="ok").length), $("#qapBase").textContent);
   click($("#actCard")); await wait(2500);
-  const ci=$("#cmImg"); T("U41. 'Make my card' builds a 1080x1350 image and opens it", !$("#cardModal").hidden && ci.naturalWidth===1080 && ci.naturalHeight===1350 && ci.src.length>50000, `${ci.naturalWidth}x${ci.naturalHeight}, ${Math.round(ci.src.length/1024)} KB`);
+  const ci=$("#cmImg"); T("U41. 'Make my card' builds a 1080-wide card image and opens it", !$("#cardModal").hidden && ci.naturalWidth===1080 && ci.naturalHeight>=1350 && ci.naturalHeight<=1800 && ci.src.length>50000, `${ci.naturalWidth}x${ci.naturalHeight}, ${Math.round(ci.src.length/1024)} KB`);
   T("U42. The card offers Download and Post on X, with no app names in the post text", $("#cmDl").href.startsWith("data:image/png") && $("#cmX").href.startsWith("https://x.com/intent/post") && !DD0.apps.some(a=>decodeURIComponent($("#cmX").href).includes(a.name)));
   $("#cmClose").click(); await wait(50);
   const repN=DD0.apps.filter(a=>a.built.status==="ok").length, topT2=[...DD0.apps].filter(a=>a.built.status==="ok").sort((a,b)=>b.built.trackers.length-a.built.trackers.length)[0];
