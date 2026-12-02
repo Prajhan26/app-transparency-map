@@ -1,4 +1,4 @@
-# NOTES: collect/fetch_exodus.py
+# NOTES: collect/ — fetch_exodus.py + fetch_store.py
 
 Fetches the **latest public Exodus Privacy report** for each package in
 `data/apps.csv` and writes `data/manifest/<package>.json` (contract §3 shape as
@@ -130,3 +130,63 @@ pull needed.
   2024, MobiKwik 2024). They are simply the latest reports Exodus has; the
   versions are older than today's Play versions. Compare `version_name`
   against phone-pull manifests or the store fetch before building comparisons.
+
+---
+
+# NOTES: collect/fetch_store.py
+
+Fetches Google Play details (`title`, `store_category`, full `description`)
+into `data/store/<package>.json` (contract §4).
+
+## How to run
+
+```sh
+# the 30 + every manifest queried_packages package (contract §4 input)
+.venv/bin/python collect/fetch_store.py
+
+# the next-70 batch
+.venv/bin/python collect/fetch_store.py --apps data/apps_next70.csv
+
+# one app again
+.venv/bin/python collect/fetch_store.py --only com.ubercab --force
+```
+
+- **Dependencies: none** (standard library only).
+- Options: `--apps`/`--csv`, `--manifests` (queried_packages source, default
+  `data/manifest/`), `--out` (default `data/store/`), `--only`, `--limit`,
+  `--force`, `--sleep` (default 1.1 s), `--timeout`, `--retries`.
+- Re-runnable: ok/not_found files are skipped unless `--force`; `blocked`
+  files are retried automatically on the next run (Play blocks are often
+  momentary). The JSON files are the cache.
+
+## Politeness / source rules
+
+- One request per package:
+  `https://play.google.com/store/apps/details?id=<package>&hl=en`.
+- `play.google.com/robots.txt` does **not** disallow `/store/apps/details` and
+  has no Crawl-delay; the script keeps the project's ≤1 request/second rule
+  (default 1.1 s between requests).
+- Browser-like User-Agent (generic Chrome UA string, no personal info), so the
+  page serves its normal HTML rather than a bot page.
+- **Blocked is never evaded**: HTTP 403/429, consent-wall redirects (anything
+  that does not land on `/store/apps/details`), or repeated network failures
+  → `status: "blocked"`, and the run continues with the next app.
+
+## Parsing notes
+
+- `title` and `store_category` come from the page's embedded ld+json block
+  (`@type: SoftwareApplication`); fallback to the `og:title` meta (the
+  " - Apps on Google Play" suffix is stripped).
+- `store_category` is the ld+json category, title-cased for the site:
+  `FOOD_AND_DRINK` → `Food & Drink`, `GAME_SPORTS` → `Sports` (the `GAME_`
+  prefix is dropped, so game genres read like the Play chip).
+- `description` is the **full "About this app" text** from the
+  `itemprop="description"` div, tags stripped, paragraphs kept one per line
+  (e.g. Truecaller ≈ 2,900 chars). Falls back to the short ld+json description
+  when the full block is missing.
+- 404 → `not_found` (also when the page title says "not found").
+
+## Results (2026-12-02)
+
+See the summary the script prints; per-app fields are in each
+`data/store/<package>.json`.

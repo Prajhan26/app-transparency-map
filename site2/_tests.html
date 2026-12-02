@@ -12,16 +12,17 @@ async function run(){
   await wait(1500);
   const w=f.contentWindow, d=f.contentDocument, $=s=>d.querySelector(s), $$=s=>[...d.querySelectorAll(s)];
   const click=el=>el&&el.dispatchEvent(new w.MouseEvent("click",{bubbles:true}));
-  T("U1. Page loads with data and no script errors", $$("#groups .chip").length===30 && !errs.length, `${$$("#groups .chip").length} app chips, errors: ${errs.length}`);
+  const DD0=await fetch("data.json").then(r=>r.json()); const N=DD0.apps.length;
+  T("U1. Page loads with data and no script errors", $$("#groups .chip").length===N && !errs.length, `${$$("#groups .chip").length} app chips, errors: ${errs.length}`);
   click($("#none")); await wait(50);
-  T("U2. Clear removes all picks and shows the empty state", $("#count").textContent.startsWith("0 of 30") && $("#grid").textContent.includes("No apps selected"));
+  T("U2. Clear removes all picks and shows the empty state", $("#count").textContent.startsWith("0 of "+N) && $("#grid").textContent.includes("No apps selected"));
   click($("#all")); await wait(50);
-  T("U3. Use all apps picks all 30", $("#count").textContent.startsWith("All 30"));
+  T("U3. Use all apps picks all", $("#count").textContent.startsWith("All "+N));
   const q=$("#q"); q.value="zomato"; q.dispatchEvent(new w.Event("input")); await wait(50);
   T("U4. Search shows matching apps", $$("#results .chip").length===1, `${$$("#results .chip").length} result for "zomato"`);
   q.value=""; q.dispatchEvent(new w.Event("input")); await wait(50);
   let stored=null; try{stored=JSON.parse(w.localStorage.getItem("atm-picks2"))}catch{}
-  T("U5. Picks are remembered on this device only (local storage)", Array.isArray(stored)&&stored.length===30);
+  T("U5. Picks are remembered on this device only (local storage)", Array.isArray(stored)&&stored.length===N);
   const DD=await fetch("data.json").then(r=>r.json()); const Y=t=>DD.apps.filter(a=>a.says[t]?.answer==="YES").length;
   const hero=$(".t-hero .val").textContent.trim();
   T("U6. Hero number matches data", hero.startsWith(String(Y("installed_apps"))), hero);
@@ -34,8 +35,9 @@ async function run(){
   await drill("t:installed_apps"); T("U12. 'Your other apps' opens 7 apps", $$("#drill .dr-row").length===Y("installed_apps"));
   await drill("t:contacts"); T("U13. Bar row 'Contacts' opens 4 apps", $$("#drill .dr-row").length===Y("contacts"));
   await drill("trackers"); const top=$("#drill .dr-row b")?.textContent;
-  T("U14. 'Trackers inside' ranks 29 apps, Dream11 first with 28 named trackers", $$("#drill .dr-row").length===29 && top==="Dream11" && $$("#drill .dr-row")[0].querySelectorAll(".dr-chips span").length===28, `first: ${top}`);
-  await drill("seeall"); T("U15. 'See every app' shows 4 cards", $$("#drill .seer").length===4);
+  const rep2=DD0.apps.filter(a=>a.built.status==="ok").sort((a,b)=>b.built.trackers.length-a.built.trackers.length);
+  T("U14. 'Trackers inside' ranks every app with a report, most trackers first, all named", $$("#drill .dr-row").length===rep2.length && $$("#drill .dr-row")[0].querySelectorAll(".dr-chips span").length===rep2[0].built.trackers.length, `first: ${top} (${rep2[0].built.trackers.length})`);
+  await drill("seeall"); T("U15. 'See every app' shows one card per app built for it", $$("#drill .seer").length===DD0.apps.filter(a=>a.built.can_see_all_apps).length, `${$$("#drill .seer").length} cards`);
   click($("#drClose")); await wait(50); T("U16. Closing a panel works", $("#drill").innerHTML==="");
   click($("#none")); await wait(30);
   for (const p of ["com.tinder","net.one97.paytm","com.kreditbee.android"]) click($(`#groups .chip[data-p="${p}"]`));
@@ -43,8 +45,8 @@ async function run(){
   T("U17. With Tinder + Paytm + KreditBee ticked, Paytm's card lists Tinder and KreditBee", $$("#drill .seer").length===1 && seen.includes("Tinder") && seen.includes("KreditBee") && !seen.includes("Paytm"), seen.join(", "));
   click($("#all")); await wait(80); click($("#drClose")); await wait(30);
   const rows=$$("#mapt tbody tr[data-p]");
-  T("U18. Map has 30 app rows x 13 topics", rows.length===30 && rows.every(r=>r.querySelectorAll("td[data-t]").length===13));
-  T("U19. Map marks match the data (156 'can take', 4 'see every app')", $$("#mapt .mk.yes").length===DD.apps.reduce((n,a)=>n+Object.values(a.says).filter(e=>e.answer==="YES").length,0) && $$("#mapt .mk.sq").length===4, `${$$("#mapt .mk.yes").length} yes, ${$$("#mapt .mk.sq").length} see-all`);
+  T("U18. Map has one row per app x 13 topics", rows.length===N && rows.every(r=>r.querySelectorAll("td[data-t]").length===13));
+  T("U19. Map marks match the data (156 'can take', 4 'see every app')", $$("#mapt .mk.yes").length===DD.apps.reduce((n,a)=>n+Object.values(a.says).filter(e=>e.answer==="YES").length,0) && $$("#mapt .mk.sq").length===DD0.apps.filter(a=>a.built.can_see_all_apps).length, `${$$("#mapt .mk.yes").length} yes, ${$$("#mapt .mk.sq").length} see-all`);
   const td=rows[0].querySelector('td[data-t="location"]'); td.dispatchEvent(new w.MouseEvent("mousemove",{bubbles:true,clientX:200,clientY:200})); await wait(150);
   T("U20. Hovering a cell shows a tooltip with the answer", $("#tip").style.opacity==="1" && $("#tip").textContent.length>10, $("#tip").textContent.slice(0,60));
   click(rows[0]); await wait(350);
@@ -66,7 +68,7 @@ async function run(){
   T("U27. Honesty notes are present", txt.includes("does not show what the app sends") || txt.includes("not what it sends"));
   const md=m.contentDocument;
   click($("#none")); await wait(40); click($("#popular .chip")); await wait(60);
-  T("U31. A popular quick pick adds that app to your picks and the tray", $("#count").textContent.startsWith("1 of 30") && $$("#tray .chip").length===1, $("#count").textContent);
+  T("U31. A popular quick pick adds that app to your picks and the tray", $("#count").textContent.startsWith("1 of "+N) && $$("#tray .chip").length===1, $("#count").textContent);
   click($("#all")); await wait(60);
   T("U28. No sideways scroll on a 390px phone", md.documentElement.scrollWidth<=md.documentElement.clientWidth, `${md.documentElement.scrollWidth}/${md.documentElement.clientWidth}`);
   out.push(`\n${fails? fails+" FAILED" : "ALL PAGE CHECKS PASSED"}`);

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Your Apps Take</title>
-<meta name="description" content="What 30 popular Indian apps say they can collect in their own privacy policies, and what they are built to do.">
+<meta name="description" content="What nearly 100 popular Indian apps say they can collect in their own privacy policies, and what they are built to do.">
 <meta property="og:title" content="They told you one thing. Their app asks for more.">
-<meta property="og:description" content="What 30 popular Indian apps say in their own privacy policies, next to what their Android app asks for. Tick yours.">
+<meta property="og:description" content="What nearly 100 popular Indian apps say in their own privacy policies, next to what their Android app asks for. Tick yours.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="They told you one thing. Their app asks for more.">
-<meta name="twitter:description" content="What 30 popular Indian apps say in their own privacy policies, next to what their Android app asks for.">
+<meta name="twitter:description" content="What nearly 100 popular Indian apps say in their own privacy policies, next to what their Android app asks for.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -281,13 +281,33 @@ h1 .hl{color:var(--accent)}
 #pick details.group[open] summary::after{content:"–"}
 #pick details.group summary .mono{margin-left:auto}
 #pick details.group .chips{padding:0 0 16px}
+
+/* HobbyLM-Embed mentions: lime highlighter link */
+a.hlm{color:#111;text-decoration:none;font-weight:500;padding:0 .18em;margin:0 -.04em;border-radius:3px;
+  background:linear-gradient(104deg,rgba(198,255,46,0) .6%,#C6FF2E 2.2%,#D4FF5C 96%,rgba(198,255,46,0) 98.6%);
+  box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-size .2s}
+a.hlm:hover{background:#B5F000;text-decoration:underline;text-underline-offset:2px}
+.mono a.hlm{font-family:var(--mono)}
+.bw{padding:110px 0 0}
+.bw-in{border:1px solid var(--ink);border-radius:20px;padding:34px 30px;background:var(--card);position:relative;overflow:hidden}
+.bw-in::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#C6FF2E;opacity:.35;filter:blur(30px)}
+.bw-k{position:relative}
+.bw-h{position:relative;font-size:clamp(40px,6vw,76px);font-weight:500;letter-spacing:-.04em;margin:10px 0 0;line-height:1}
+.bw-h a.hlm{font-weight:500}
+.bw-p{position:relative;max-width:58ch;font-size:17px;color:var(--ink2);margin:18px 0 0}
+.bw-links{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.bw-btn{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--paper)}
+.bw-btn b{font-weight:500;font-size:16px} .bw-btn span{font-family:var(--mono);font-size:11px;color:var(--ink2)}
+.bw-btn:hover{border-color:var(--ink);box-shadow:inset 0 -4px 0 #C6FF2E}
+.bw-code{position:relative;margin:16px 0 0;padding:12px 16px;border-radius:10px;background:var(--dark);color:#C6FF2E;font:13px/1.4 var(--mono);overflow-x:auto}
+@media(max-width:700px){.bw-links{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="mast">
-    <div class="brand">App Transparency Map<br><span class="faint">India · 30 apps · <span id="date">2026</span></span></div>
-    <div style="display:flex;gap:14px;align-items:center"><span class="mono">Read by HobbyLM-Embed</span><button class="theme" id="theme" aria-label="Toggle colour theme">Theme</button></div>
+    <div class="brand">App Transparency Map<br><span class="faint">India · <span id="nApps">100</span> apps · <span id="date">2026</span></span></div>
+    <div style="display:flex;gap:14px;align-items:center"><span class="mono">Read by <a class="hlm" href="https://huggingface.co/harims95/hobbylm-embed-140m" target="_blank" rel="noopener">HobbyLM-Embed</a></span><button class="theme" id="theme" aria-label="Toggle colour theme">Theme</button></div>
   </header>
 
   <div class="kicker mono">Before you tapped “I agree”</div>
@@ -314,7 +334,7 @@ h1 .hl{color:var(--accent)}
   <section id="pick">
     <div class="sh"><div class="num">01</div><div><h2>Which of these are on your phone?</h2><p>Tap the apps you use. Everything below recounts for your apps. Your picks never leave this page.</p></div></div>
     <div class="finder">
-      <input class="search big-search" id="q" type="search" placeholder="Search 30 apps — try “zomato”, “loan”, “dating”" aria-label="Search apps" autocomplete="off">
+      <input class="search big-search" id="q" type="search" placeholder="Search apps — try “zomato”, “loan”, “dating”" aria-label="Search apps" autocomplete="off">
       <div class="results" id="results" aria-live="polite"></div>
     </div>
     <div class="pop"><span class="mono">Popular in India</span><div class="chips" id="popular"></div></div>
@@ -364,14 +384,28 @@ h1 .hl{color:var(--accent)}
 
 
   <section id="read">
-    <div class="sh"><div class="num">05</div><div><h2>How we read it</h2><p>Every policy drawn as a barcode: each thin line is one sentence, tall lines are the sentences behind an answer on this page. Blue ones are about your other apps. HobbyLM-Embed sorted all of them by meaning, so wording like “details pertaining to other applications” is found even when it never says “installed apps”.</p></div></div>
+    <div class="sh"><div class="num">05</div><div><h2>How we read it</h2><p>Every policy drawn as a barcode: each thin line is one sentence, tall lines are the sentences behind an answer on this page. Blue ones are about your other apps. <a class="hlm" href="https://huggingface.co/harims95/hobbylm-embed-140m" target="_blank" rel="noopener">HobbyLM-Embed</a> sorted all of them by meaning, so wording like “details pertaining to other applications” is found even when it never says “installed apps”.</p></div></div>
     <div class="card"><div class="mono" id="bcHead"></div><div class="bc" id="bc" style="margin-top:16px"></div></div>
+  </section>
+
+  <section id="built-with" class="bw">
+    <div class="bw-in">
+      <div class="mono bw-k">Built with</div>
+      <h2 class="bw-h"><a class="hlm" href="https://huggingface.co/harims95/hobbylm-embed-140m" target="_blank" rel="noopener">HobbyLM-Embed</a></h2>
+      <p class="bw-p">A small open-weight English embedding model from Fuel Labs. It read all {SENT} sentences of these privacy policies on a laptop and found the ones that matter, including wording a keyword search would miss.</p>
+      <div class="bw-links">
+        <a class="bw-btn" href="https://huggingface.co/harims95/hobbylm-embed-140m" target="_blank" rel="noopener"><b>Hugging Face</b><span>harims95/hobbylm-embed-140m</span></a>
+        <a class="bw-btn" href="https://pypi.org/project/langchain-hobbylm/" target="_blank" rel="noopener"><b>LangChain</b><span>pip install langchain-hobbylm</span></a>
+        <a class="bw-btn" href="https://github.com/fuellabs-ai/hobbylm-embed-140m" target="_blank" rel="noopener"><b>GitHub</b><span>fuellabs-ai/hobbylm-embed-140m</span></a>
+      </div>
+      <pre class="bw-code"><code>pip install langchain-hobbylm</code></pre>
+    </div>
   </section>
 
   <footer>
     <div><h4>What this is</h4>What each app’s own privacy policy says it can collect, next to what its Android package asks for. Policies describe what a company allows itself to do; permissions show what an app can do. Neither shows what an app actually sends.</div>
     <div><h4>How it was checked</h4><span id="method"></span> Every answer links to the exact sentence and the policy copy date.</div>
-    <div><h4>Sources &amp; corrections</h4>Privacy policies copied <span id="copied"></span>. App permissions and trackers from Exodus Privacy public reports. Found a mistake? <a href="mailto:REPLACE_WITH_CONTACT_EMAIL">Tell us</a>.</div>
+    <div><h4>Sources &amp; corrections</h4>Privacy policies copied <span id="copied"></span>. App permissions and trackers from Exodus Privacy public reports. Found a mistake? <a href="REPLACE_WITH_FORM_URL" target="_blank" rel="noopener">Tell us</a>.</div>
   </footer>
 </div>
 
@@ -406,11 +440,13 @@ function mark(e, acc){
 }
 
 function init(){
+  $("#nApps").textContent = apps.length;
   $("#date").textContent = new Date(D.meta.generated_on).toLocaleDateString("en-IN",{month:"short",year:"numeric"});
   $("#method").textContent = D.meta.reviewed.method + ".";
   const dates = [...new Set(apps.map(a => a.policy.copied_on))]; $("#copied").textContent = dates.join(", ");
   const saved = store.get("atm-picks2");
   picks = new Set(Array.isArray(saved) && saved.length ? saved : apps.map(a => a.package));
+  document.querySelectorAll('.bw-p').forEach(el => el.innerHTML = el.innerHTML.replace('{SENT}', D.meta.embed_proof.sentences_read.toLocaleString('en-IN')));
   renderPicker(); renderStatic(); renderFacts(); renderAll();
   $("#q").oninput = renderPicker;
   $("#all").onclick = () => { picks = new Set(apps.map(a => a.package)); save(); renderPicker(); renderAll(); };
@@ -469,7 +505,7 @@ function renderPicker(){
   const q = $("#q").value.toLowerCase().trim();
   $("#q").placeholder = `Search ${apps.length} apps — try “zomato”, “loan”, “dating”`;
   const hits = q ? apps.filter(a => (a.name + " " + a.group + " " + a.package).toLowerCase().includes(q)) : [];
-  $("#results").innerHTML = q ? (hits.length ? `<div class="chips">${hits.map(a => chip(a, "res")).join("")}</div>` : '<p class="muted">No app matches. We cover the 30 most-used apps for now; 70 more are coming.</p>') : "";
+  $("#results").innerHTML = q ? (hits.length ? `<div class="chips">${hits.map(a => chip(a, "res")).join("")}</div>` : '<p class="muted">No app matches. More apps are coming.</p>') : "";
   $("#popular").innerHTML = POPULAR.map(p => apps.find(a => a.package === p)).filter(Boolean).slice(0, 12).map(a => chip(a, "qp")).join("");
   const sel = apps.filter(a => picks.has(a.package));
   $("#tray").innerHTML = picks.size === apps.length ? '<span class="muted" style="font-size:13px">Showing all apps. Tap any app to start your own list.</span>'

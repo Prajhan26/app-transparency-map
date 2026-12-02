@@ -85,3 +85,10 @@ topics (e.g. "we may access your SMS, contacts and camera" is YES for sms, conta
 
 Write a NEW file `data/next70/read_grok.csv` with exactly `id,answer`, same rows, same order.
 Don't edit the sheet. Don't look at Codex's file. Log `grok: Task N4 done`.
+
+## Grok — Task N4b: read the late sheet (181 rows)
+
+Same as Task N4, for the 4 late policies (RummyCircle, Navi, Lenskart, BigBasket):
+input `data/next70/reading_sheet_b.csv`, output a NEW file `data/next70/read_grok_b.csv` (`id,answer`,
+same rows, same order). Don't look at Codex's file. Log `grok: Task N4b done`.
+(These rows are in a separate sheet on purpose, so the first sheet's row order never changes.)

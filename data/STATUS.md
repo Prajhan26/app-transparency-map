@@ -42,3 +42,15 @@
 2026-12-02 21:25 grok: Task N2b update, 4 of 5 (BigBasket official page saved; one official sentence ends mid-text). Zepto still missing.
 2026-12-02 21:29 claude: data backend ready for 100: merge step + safe late-batch builder + checks extended (dry run 95 apps passes); HobbyLM-Embed pinned to rev 21736fa; quadrillion GPU released, baseline 0/221 strict, 96/221 case-insensitive
 2026-12-02 21:29 grok: Task N4 done, 3045 answers in data/next70/read_grok.csv
+2026-12-02 21:34 claude: late 4 policies embedded -> data/next70/reading_sheet_b.csv (181 rows). Codex reading b; Grok Task N4b. Disagreement list: pipeline/disagreements_next70.py
+2026-12-02 21:35 codex: next70 sheet b reading done, 181 rows
+2026-12-02 21:36 codex: part 4 done
+2026-12-02 21:37 codex: part 3 done
+2026-12-02 21:37 codex: part 6 done
+
+2026-12-02 21:37 codex: part 2 done
+
+2026-12-02 21:37 codex: part 5 done
+2026-12-02 21:37 codex: part 1 done
+2026-12-02 21:38 claude: codex main reading joined from 6 parts (3045 rows; 71% row agreement with grok)
+2026-12-02 21:39 claude: 95 apps merged and live in site2 + dist; HobbyLM-Embed links (HF/LangChain/GitHub) + Built-with block; feedback link -> Google Form placeholder; 229 disagreements in data/next70/disagreements.csv
