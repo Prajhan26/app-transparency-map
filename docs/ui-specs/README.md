@@ -22,6 +22,7 @@ Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
 | [ATM-UI-014](ATM-UI-014-plain-comparison.md) | Section 03 in plain words | shipped |
 | [ATM-UI-015](ATM-UI-015-what-you-can-do.md) | What you can do right now | shipped |
 | [ATM-UI-016](ATM-UI-016-share-card.md) | Make my card (shareable image) | shipped |
+| [ATM-UI-017](ATM-UI-017-premium-card.md) | Share card: simpler + premium; step 2 highlight | shipped |
 | [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
 
 Locked sections: see [LOCKED.md](LOCKED.md).
