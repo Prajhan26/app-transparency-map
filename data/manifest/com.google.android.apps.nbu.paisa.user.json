@@ -1,0 +1,52 @@
+{
+  "package": "com.google.android.apps.nbu.paisa.user",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.google.android.apps.nbu.paisa.user/latest/",
+  "report_date": "2026-07-13",
+  "version_name": "339.1.1 (arm64-v8a_release_flutter)",
+  "permissions": [
+    "android.permission.ACCESS_BACKGROUND_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.CAMERA",
+    "android.permission.GET_ACCOUNTS",
+    "android.permission.GET_PACKAGE_SIZE",
+    "android.permission.HIDE_OVERLAY_WINDOWS",
+    "android.permission.INTERNET",
+    "android.permission.MANAGE_ACCOUNTS",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.NFC",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_PHONE_NUMBERS",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.READ_SMS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECEIVE_SMS",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.SEND_SMS",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.google.android.apps.nbu.paisa.user.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    }
+  ]
+}

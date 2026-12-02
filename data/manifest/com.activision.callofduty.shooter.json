@@ -1,0 +1,96 @@
+{
+  "package": "com.activision.callofduty.shooter",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.activision.callofduty.shooter/latest/",
+  "report_date": "2026-11-26",
+  "version_name": "1.0.60",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_ADMIN",
+    "android.permission.BLUETOOTH_ADVERTISE",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.BLUETOOTH_SCAN",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.activision.callofduty.shooter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.activision.callofduty.shooter.permission.C2D_MESSAGE",
+    "com.android.vending.BILLING",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "AppsFlyer",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Ads",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Login",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Share",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "HelpShift",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "IAB Open Measurement",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "ironSource",
+      "category": "analytics",
+      "source": "exodus"
+    }
+  ]
+}

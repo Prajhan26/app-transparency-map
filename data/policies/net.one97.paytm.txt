@@ -1,0 +1,107 @@
+We at One 97 Communications Limited (hereinafter collectively referred to as “Paytm”, “we”, “us”, “our”) respect the confidentiality and integrity of your Personal Data (Def: “personal data” means any data about an individual who is identifiable by or in relation to such data). At Paytm we are committed to ensure that your Personal Data is processed in a clear and transparent manner, as set out herein.
+Paytm strongly recommends that you read this Privacy Statement thoroughly so that you are familiar with its privacy practices involving your Personal Data while using its products or services.
+Our Privacy Promise
+We promise:
+To keep your Personal Data safe and private.
+To empower you to manage and review your marketing choices.
+Not to sell your Personal Data to any third party.
+To let you access, correct, and delete your Personal Data, subject only to the limits set out in this Policy.
+To respond to your privacy requests and complaints promptly and within the time limits set by law.
+1. WHAT ASPECTS DOES THE PRIVACY STATEMENT COVER?
+This Privacy Statement shall apply uniformly to Paytm's desktop website, mobile WAP site and mobile applications. This Privacy Statement outlines how One 97 Communications Limited ("Paytm") collects, uses, shares, retains, transfers and stores your Personal Data, and the choices and rights you have.
+By using our products or services, you agree to this Privacy Statement and provide your free, specific, informed, unambiguous and unconditional consent to the practices described in this Privacy Statement. Paytm collects your Personal Data only to the extent necessary for providing the product or service you request, in the manner prescribed in this Privacy Statement, and in accordance with applicable laws.
+However, if you choose not to provide mandatory Personal Data, or you withdraw your consent to its processing, we may be unable to provide you with the relevant product or services.
+2. WHAT ARE THE GOVERNING LAWS AND JURISDICTION?
+Our commitment to safeguarding your privacy has been outlined in this Privacy Statement, which shall be governed by the Information Technology Act, 2000, and other applicable laws of India, subject to the exclusive jurisdiction of Courts of New Delhi. Further, this Privacy Statement has been made in line with the compliance requirements under ISO 27001.
+3. WHAT PERSONAL DATA DOES PAYTM COLLECT?
+Paytm collects and processes your Personal Data when you use our products, services or Platform, or otherwise interact with us in the course of our relationship. We collect Personal Data directly from you, when you access or use the Paytm application, and from third-party sources, including identity verification service providers, credit information companies and other authorised service providers, as permitted under applicable law. Such Personal Data is collected to the extent relevant and necessary for providing the services requested by you, facilitating transactions, offering products and services, including those offered in partnership with third parties. The categories of Personal Data we collect include, but are not limited to, the following:
+Contact Details — Name, mobile number, residential address, date of birth, documents such as identity card, passport details, Aadhaar details, PAN, Voter ID, driving license, education details.
+Transaction and Financial Details — Transaction history, payment details and financial details, such as income, expenses, and/ or credit history needed as part of availing some of our products/ services.
+Audio and Visuals — Images of documents or photos required to avail any of our products/ services and voice recordings of your conversations with our customer care agent(s) to address your queries and/ or grievances.
+Employment Details — Occupation, designation, employment history, salary and/or benefits, as part of our record retention.
+Signature — Specimen signature(s) for processing of your instructions received by us through our various payment and delivery channels.
+Surveys — Opinions provided by you to us by way of feedback or responses to surveys.
+Mobile Device Information — Information obtained from your mobile device by way of using the Paytm application, like device location, communication information including phone number, SIM Serial Number, contacts and call logs, device information (including storage, model, IMEI, Network Carrier information), transactional and promotional SMS/app notifications.
+Information Collected Through In-App Functionalities:
+Access to your mobile camera device for the functioning of many in-app functionalities for recording video including, but not limited to video KYC process, scan & pay etc.
+Access to the microphone to record audio for carrying out video KYC process, voice typing etc.
+Access to files from your mobile device such as audio, video files for the functioning of many in-app functionalities including, but not limited to in-app chat.
+Other access and Connectivity Information:
+Access to Wi-Fi details through SSID information from your device, to notify users about the security of the Wi-Fi network.
+Access to the Near field Communication (NFC) chip on device to enable tap to pay functionality.
+We may access Short Messaging Service (SMS) messages stored on your device for purposes including, but not limited to, registering you and your device for payment or other services, reading One-Time Passwords (OTPs) for logins and payments, strengthening the security of your account, and sending reminders for bill payments and recharges. We may also use these messages for any other legitimate purpose, but only with your explicit consent.
+Device Binding and Authentication: Information and processes associated with binding your mobile device to your Paytm account and authenticating your identity for secure access to our services, including UPI registration and activation, setting or resetting your UPI PIN, transaction authentication and prevention of unauthorised access, fraud and misuse.
+4. HOW DOES PAYTM PROCESS YOUR PERSONAL DATA?
+Paytm collects and processes your Personal Data, with your consent or on other lawful grounds, including legitimate uses permitted under applicable law, for the purposes of conducting its business operations, providing and facilitating access to its products and services, and fulfilling its legal and regulatory obligations. Such processing may include, but is not limited to, the following:
+To process your Personal Data for the purposes for which it is voluntarily provided to us. For example, when you make a purchase and request a receipt, Paytm may process your Personal Data to generate and provide the receipt.
+To facilitate, process and maintain records of transactions carried out through our Platform.
+To review and process applications, requirements, requests and instructions submitted by you in connection with our products and services.
+To verify your identity for providing or offering our products and services.
+To respond to your queries, requests, feedback and grievances.
+To communicate updates regarding changes to our products and services and the applicable terms and conditions, including the terms governing the Paytm Platform.
+To identify, detect and monitor suspicious activities and potentially fraudulent transactions, and notify you of such activities or take appropriate action, including blocking or restricting transactions through our risk management systems
+To receive, investigate and resolve complaints, claims, disputes and grievances raised by you or third parties.
+To conduct screenings, audits and due diligence checks, and maintain records in connection with our business operations and applicable requirements.
+To undertake research, analytics and assessments for developing, offering and improving our products and services, including their security, performance and quality.
+To develop new products, services and features and to monitor, evaluate and review existing products and services.
+To enable us to display advertisements, personalised offers, promotions, search results and location-based services that may be relevant to your preferences, interests and interactions with our Platform.
+To facilitate the pre-population of information on third-party websites or platforms when you access such websites or platforms through advertisements or other links displayed on our Platform.
+To undertake financial, regulatory, statutory and management reporting and to develop, maintain and implement risk management models.
+To comply with judgments, decrees, directions and orders issued by courts, tribunals, regulatory authorities and other competent authorities under applicable Indian laws, and to address contractual or civil claims under applicable foreign laws.
+To fulfil government requirements relating to subsidies, benefits, services, certificates, licences and permits, and matters concerning the sovereignty, integrity and security of India.
+To comply with legal and regulatory obligations, including requirements to disclose information to the State or its instrumentalities under applicable law.
+To respond to medical emergencies involving a threat to life or health, and to facilitate necessary assistance or services during disasters, epidemics or disease outbreaks.
+5. HOW DOES PAYTM HANDLE PERSONAL DATA OF CHILDREN AND PERSONS WITH DISABILITY?
+The services offered through the Paytm Platform are intended for individuals who are 18 years of age or above. Accordingly, Paytm does not knowingly solicit or collect Personal Data of individuals below the age of 18 years. Where the collection or processing of a child's Personal Data is required or permitted under applicable law, Paytm will obtain verifiable consent from the child's parent or lawful guardian, as applicable, before undertaking such processing. Such Personal Data will be processed in accordance with applicable laws and in a manner that does not cause harm to the child.
+In respect of Persons with Disabilities who require a lawful guardian to act on their behalf, Paytm will obtain verifiable consent from the lawful guardian before processing their Personal Data, in accordance with applicable law.
+Paytm does not undertake tracking, behavioural monitoring or targeted advertising directed at children in connection with their Personal Data.
+6. DOES PAYTM USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
+Paytm may use cookies and other similar tracking technologies, depending on the features offered, to enhance your browsing experience, analyse usage patterns, improve the functionality of our Platform and personalise content. Paytm does not collect Personal Data through cookies or other similar tracking technologies. However, where you have previously provided Personal Data to us, information collected through such technologies may be associated with the information already available to us.
+7. DOES PAYTM SHARE PERSONAL DATA WITH THIRD PARTIES, SUBSIDIARIES OR AFFILIATES?
+Paytm share your Personal Data, on a “need-to-know” basis, with our designated personnel, third-party service providers, Subsidiaries, Affiliates, business partners and other relevant entities, as necessary for providing our products and services, facilitating transactions, carrying out our business operations or complying with applicable legal and regulatory requirements.
+8. DOES PAYTM SHARE YOUR PERSONAL DATA INTERNATIONALLY?
+Paytm may process, store, and retain your Personal Data on its servers where the data centres are located, and/ or on the servers of third parties having contractual relationships with it. We do not transfer any Personal Data to such a country or territory outside India as restricted by the Government.
+9. HOW DOES PAYTM KEEP YOUR PERSONAL DATA SAFE?
+Paytm takes reasonable security measures to protect your Personal Data against unauthorised access, disclosure, alteration, loss, misuse or destruction. We implement appropriate technical and organisational security measures, including access controls and encryption, to safeguard Personal Data processed through our systems and infrastructure.
+Paytm's information security practices are designed to protect the confidentiality, integrity and availability of Personal Data. These measures include, but are not limited to, the following:
+Encryption and Data Security: Implementing appropriate encryption and data protection measures to safeguard Personal Data processed and stored across our systems and infrastructure.
+Access Controls: Implementing appropriate access restrictions and authorisation mechanisms to regulate access to Personal Data.
+Authentication and Verification: Using appropriate authentication and verification mechanisms to safeguard access to Paytm's systems, accounts and information.
+Information Security Management: Implementing security policies, procedures and controls to protect the confidentiality, integrity and availability of information.
+Security Monitoring and Assessments: Undertaking appropriate security monitoring, assessments and reviews to identify and address potential vulnerabilities and security risks.
+Payment Card Security: When you submit credit or payment card information, we encrypt it in compliance with the Payment Card Industry Data Security Standard (PCI DSS).
+Account and App Security
+App-Level Protection: The Paytm Application offers multiple layers of security, including login/logout options and an app lock feature for payments, which you may choose to enable.
+Device-Level Protection: Once you are logged in, your account cannot be accessed on a different device without additional security checks, such as extra authentication or a One-Time Password (OTP).
+While Paytm implements reasonable security measures, no system is completely secure. We cannot guarantee absolute protection of Personal Data against factors beyond our control, such as hacking, viruses, unauthorised dissemination, firewall breaches or force majeure events.However Paytm periodically reviews and updates its security practices and safeguards to address evolving risks and keep your Personal Data protected.
+10. HOW LONG DOES PAYTM KEEP YOUR DATA?
+Paytm retains your Personal Data for as long as necessary to fulfil the purposes for which it was collected and to comply with applicable legal and regulatory requirements.
+Paytm may retain your Personal Data, but are not limited to, for a longer period where necessary:
+To comply with applicable legal, statutory and regulatory requirements.
+To prevent, detect or investigate fraud, misuse or other security-related incidents.
+In connection with pending or anticipated legal proceedings, claims, disputes or regulatory investigations.
+To comply with directions or orders issued by courts, government authorities or regulatory bodies.
+To establish, exercise or defend Paytm's legal rights and protect its interests, property, products and services.
+You may request deletion of your Paytm account through the available account deletion mechanisms on the Paytm Platform through Paytm’s desktop website, mobile WAP site, or mobile application.Requests for deletion of Personal Data will be handled in accordance with applicable laws and regulatory requirements. Certain Personal Data may continue to be retained where required or permitted under applicable law.
+11. WHAT ARE YOUR RIGHTS OVER YOUR PERSONAL DATA?
+You have control over your Personal Data and may exercise your choices in relation to its collection, use and processing by contacting us through the channels made available on the Paytm Platform. You may submit requests in relation to your Personal Data at any time, free of charge.
+To protect your Personal Data and prevent unauthorised access, disclosure or modification, we may request additional information or undertake reasonable verification measures to establish your identity before processing any request. We will review and respond to your requests within the applicable timelines, in accordance with our internal processes and applicable laws.
+We may be unable to fulfil a request, in whole or in part, where we are required to retain the relevant Personal Data under applicable laws (as explained in Section 10), where such data is necessary for providing or completing a transaction or service requested by you, or where we are otherwise legally permitted to decline such request.
+12. HOW WILL YOU KNOW ABOUT CHANGES TO THIS PRIVACY STATEMENT?
+Paytm may update or modify this Privacy Statement from time to time to reflect changes in our business processes, privacy practices, applicable industry standards, or legislative and regulatory requirements.
+The latest version of this Privacy Statement will always be available at https://paytm.com/company/terms-and-conditions. You are encouraged to review the "Document Last Updated" date to understand when this Privacy Statement was last updated.
+In case of any significant changes, we will notify you via email or display on our website. You will have the opportunity to review the updated Privacy Statement before deciding to continue using our products or services.
+13. HOW CAN YOU CONTACT US?
+You can contact us on any aspect of this Privacy Statement, or with any grievance(s) about your Personal Data, by writing to privacy.grievanceofficer@paytm.com. We will acknowledge receipt of your grievance and endeavour to address and resolve the request.
+If you are not satisfied with the resolution provided, you may write to us again at the same email address, requesting a review of your grievance. We will review the matter and escalate it to the appropriate team, wherever necessary, for further examination and resolution.
+APPENDIX
+DEFINITIONS
+Affiliate- In relation to another company, it means a company in which that other company has a significant influence, but which is not a subsidiary company of the company having such influence and includes a joint venture company.
+Data Principal- The individual to whom the Personal Data relates and where such individual is- a child, includes the parents or lawful guardian of such a child.
+a person with disability, including her lawful guardian, acting on her behalf.
+This includes Paytm’s users, employees, and other individuals whose Personal Data is being processed by the Company.
+Persons with Disability- It includes those who have long term physical, mental, intellectual, or sensory impairments which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.
+Subsidiary- Subsidiary company or subsidiary, in relation to any other company (the holding company), means a company in which the holding company— controls the composition of the Board of Directors, exercises or controls more than one-half of the total share capital either at its own or together with one or more of its subsidiary companies
+Provided that such class or classes of holding companies as may be prescribed shall not have layers of subsidiaries beyond such numbers as may be prescribed.
+Third Parties- Any individual or entity who processes Personal Data on behalf of Paytm. Third Parties include but are not limited to Partners and Service Providers.
+Document Last Updated: 25th Nov 2026

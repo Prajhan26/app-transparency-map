@@ -1,0 +1,90 @@
+Privacy Notice
+ABOUT US
+Lenskart Solutions Limited (collectively referred to as "Lenskart", "we," "us," or "our"), operate across a network of physical stores and digital platforms, including our websites and mobile applications (collectively, the "Platforms") for the sale of eyewear, contact lenses and related products and services, including (but not limited to):
+Lenskart Website (www.lenskart.com)
+John Jacobs (www.johnjacobseyewear.com)
+Aqualens (www.aqualens.in)
+Other Lenskart brands and their related sub-domains, mobile applications, services, and tools
+This Privacy Notice is issued on behalf of Lenskart Solutions Limited and all participating entities of Lenskart Group (collectively referred to as "Lenskart Group", "we", "us", or "our"). The Lenskart Group acts as the Data Fiduciary and is responsible for the processing of your Personal Data in connection with its Platforms and services, as outlined in this Privacy Notice.
+If you have any questions or comments, please contact us as per the details available in Section of the Privacy Notice.
+TYPES OF PERSONAL DATA WE COLLECT
+PERSONAL DATA WE COLLECT AND PURPOSES FOR COLLECTION
+We collect the following categories of Personal Data through our Platforms:
+General Personal Data: We collect your Personal Data such as your title, full name, mobile number, gender, email address, date of birth, billing address, delivery address, when you make a purchase with us, create an account on any of our Platforms.
+Financial Information: This includes your payment data, transactional data, credit or debit card details (including card number, CVV, expiry date, name of cardholder), and UPI identifiers.
+Location and Device Information: This includes your device location where you have permitted access to it, operating system, IP address, device identifier, browser type and version, and screen resolution.
+Images and facial information: This includes photographs, facial images and information derived from those images.
+Health Information: This includes the details related to your vision and relevant prescription based on your digital and manual eye test.
+Queries and Feedback: This includes the data you choose to share with us by interacting with our social media pages, our customer support channels, our chatbot, or by completing a survey or review.
+In-Store Surveillance Data: If you visit any of our physical stores, you may be monitored by closed-circuit television (CCTV), and other relevant mechanisms for safety, training and security purposes.
+We may monitor or record our phone conversations for training and customer service purposes, to comply with relevant legal obligations, and to make and defend claims.
+If you contact us through messaging channels such as WhatsApp, we may process the phone number and other information you share with us through that service in order to respond to your query or request. We recommend that you review the privacy settings and privacy policy of such third-party messaging providers to understand how they process your personal data.
+In case you share Personal Data with us which relates to another person while provisioning a service from us such as while purchasing gift vouchers, creating a separate profile with your Personal Data or arranging deliveries for another person, you are responsible for ensuring the person knows and has consented to us collecting, where applicable, and processing their Personal Data in accordance with the provision of this Privacy Notice.
+HOW WE COLLECT YOUR PERSONAL DATA
+We may collect the categories of Personal Data mentioned above by various channels:
+Direct Sources: You may provide us your Personal Data while placing orders, by filling out forms or by corresponding with us in person, by phone, by email, through our websites, through live chat, or through any other communication channel. This includes Personal Data you provide when you:
+Create an account or register on any of our Platforms;
+Make a purchase, whether online or at any of our physical stores;
+Enroll in our exclusive membership programs;
+Take a digital or manual eye test at any of our stores;
+Interact with our customer service desk, chatbot or leave us a message on social networks;
+Subscribe to our marketing communications;
+Provide feedback, post a product review, or enter a competition, promotion, or fill survey;
+Indirect Sources: We may receive your Personal Data through indirect channels including through third parties. This includes sources such as:
+Payment service providers and banks
+As you interact with our websites or mobile applications, we automatically collect certain technical data about your device, browsing activity, and usage patterns such as the pages you visit, the products you view, items you add to your cart or Wishlist, time spent on our Platforms. For details on how we use cookies and similar tracking technologies, please refer to our Cookie Notice
+HOW WE USE YOUR PERSONAL DATA
+To fulfil your purchases and deliver our services: We process your Personal Data to complete the transactions you initiate with us, whether in-store or online. This includes processing your order, verifying your identity, arranging delivery or in-store collection of your purchases, managing payments, and handling any returns, exchanges, or refunds you may request. We may also process your data to provide ancillary services associated with your purchase.
+To conduct an eye test and provide a lens prescription: We may process your Personal Data, including information collected through a digital or manual examination of your eyes, to assess your vision and determine and issue an appropriate prescription for corrective lenses.
+To carry out marketing activities: We may process your Personal Data to carry out our marketing campaigns, sending you personalized offers, new arrivals, seasonal promotions, and brand communications through channels such as email, WhatsApp, SMS, push notifications, and any other communication channel you have opted into. You may opt out or unsubscribe from marketing communications at any time using the unsubscribe link in any such communication, or by contacting us at the details set out in Section VI.
+Please note that opting out of marketing communications will not stop transactional communications sent in connection with a purchase or service you have requested from us.
+To detect and prevent fraud: We may process Personal Data, as mentioned in Section 2, for the purpose of detecting, monitoring, and preventing fraudulent activities such as OTP verification at time of account creation, validating transactions during payment processing, and identifying potentially abusive or unauthorized activity on our Platforms or in our stores.
+To improve our products and services: We may analyze your Personal Data to better understand your needs and preferences, and to develop and improve our product ranges, Platform features, in-store layouts, offer you recommendations and suggestions of our products and services and overall service quality. We may also send you survey invitations or invite you to provide feedback on purchases or experiences you have had with us.
+To manage your registered account: We process your Personal Data to create and manage your registered customer account with any of our brands.
+To manage requests, queries, and complaints: We process your Personal Data to respond to your queries, service requests, complaints, and feedback whether submitted through our Platforms, by phone, in-store, by email, or via social media. We may monitor or record phone and chat interactions for quality assurance, training, and dispute resolution purposes, subject to applicable law.
+To manage disputes and comply with legal obligations: We may process your Personal Data to establish, exercise, or defend legal claims, to comply with court orders, regulatory requirements, and statutory obligations such as tax and accounting record-keeping, and to respond to requests from government authorities, law enforcement agencies, or regulatory bodies as required under applicable Indian law.
+Understand customer satisfaction and identify areas for improvement.
+WHO WE SHARE YOUR PERSONAL DATA WITH
+We engage third-party service providers who process your data to provide you our products and services. These include:
+Payment service providers
+Manufacturing Partners
+Logistics and Delivery Partners
+Cloud and IT infrastructure providers.
+Marketing, Advertising and Communication platforms
+Analytics Provider
+Customer Support partners
+Franchisee Owners
+In connection with the lead generation services that we provide to other third-parties, you may be redirected to third-party platforms to complete your purchase. Your use of such third-party platforms or any transactions with third parties will be governed by the terms of use of those platforms or your contract with the third parties.
+We may disclose your Personal Data to Government authorities, regulators, or law enforcement agencies in response to a lawful order, court direction, or statutory requirement.
+Personal Data may also be shared with the Legal or audit professionals engaged by us for compliance, dispute resolution, or investigative purposes
+If Lenskart, or any part of it, is involved in a merger, acquisition, restructuring, or sale of assets, your Personal Data may be transferred to the relevant successor entity as part of that transaction.
+YOUR PRIVACY RIGHTS
+You have certain rights in relation to your Personal Data and how we process it,
+Right to Access: You have the right to request a copy of the Personal Data we hold about you at any time. This includes the right to obtain a summary of the Personal Data processed, purposes for which the Personal Data is processed, and the identities of third parties with whom such Personal Data is shared.
+Right to Correction: You have the right to have your Personal Data rectified or updated if it is inaccurate or incomplete. You may self-modify certain information such as your name, email address, or delivery address directly through the profile section of your account on our Platform.
+Please note that your registered mobile number and Date of Birth cannot be modified once your account has been created
+Right to Erasure: You have the right to request that we delete or remove your Personal Data from our systems.
+Right to Withdraw Consent: You have the right to withdraw your consent to process your Personal Data at any time. Withdrawal of consent will not affect the lawfulness of processing prior to withdrawal. Upon withdrawal, we will cease processing your data for the purposes for which consent was obtained.
+Right to Nominate: You have the right to nominate any individual to act on your behalf in case of your death or incapacity to exercise applicable rights.
+Right to Grievance Redressal: If you are unhappy with the way we handle or process your Personal Data, you have the right to raise a grievance with the Data Protection Board. We encourage you to first reach out to us directly through our grievance redressal mechanism before approaching any authority. We are committed to addressing your concerns in a timely and fair manner. You may contact our Grievance Office at:dataprotectionofficer@lenskart.com
+To make a request to exercise any of the above rights, please contact us at: dataprotectionofficer@lenskart.com. Please note, once you raise a request for any of the above right, you shall receive an acknowledgment email from us.
+To help us confirm your identity and to ensure that your Personal Data is only disclosed to authorized individuals, we may request your name, registered email address, mobile number, or any other information reasonably required to verify your identity. If you are raising a request on behalf of another individual, you must provide valid proof of your identity, details of your relationship with the concerned individual, and proof of your authority to act on their behalf. Please note that in certain circumstances, where legally permitted under the DPDPA or other applicable laws, we may be unable to honor your data subject request. This includes situations such as where the data is required for establishment, exercise, or defense of legal claims or is required to be retained for legal, regulatory, or compliance purposes.
+PROCESSING OF MINOR PERSONAL DATA
+Our Platform, including our websites and mobile applications, is not directed to or intended for use by individuals under the age of 18. A minor may use our services only with the involvement of a parent or authorized guardian.
+You must be at least 18 years of age to engage in any transactions on our Platform. By registering on, accessing, or transacting through our Platform, you affirm that you are at least 18 years old and are fully able and legally competent to enter into and be bound by such transactions.
+In the event you avail a product or service intended for an individual under the age of 18, you verify and confirm that you are the parent and/or legal guardian of such individual for whom such product and service is availed and provide your consent for the processing of their personal data. In the event that Personal Data of a minor has been collected without the verified consent of a parent or legal guardian, the concerned parent or authorized legal guardian has the right to request the deletion of such Personal Data by contacting us at: dataprotectionofficer@lenskart.com
+HOW WE PROTECT YOUR PERSONAL DATA
+We are committed to providing an adequate level of protection for your Personal Data. We ensure that appropriate technical and organizational security measures (e.g., encryption, firewall, and other physical and electronic security measures) are in place to protect your Personal Data against accidental or unlawful destruction, accidental loss or alteration, unauthorized disclosure or access, and against all other unlawful forms of processing.
+All Personal Data is stored within secured networks and is accessible only by a limited number of authorized personnel who are also bound by a strict obligation to keep such information confidential.
+Please keep your account login credentials confidential and do not share them with anyone. If you believe that your account has been accessed without your authorization, or that your Personal Data may have been compromised in any way, please contact us immediately at dataprotectionofficer@lenskart.com
+HOW LONG DO WE RETAIN YOUR DATA
+Personal Data is retained only for as long as necessary to fulfil the purposes stated herein or as required by law and is thereafter securely deleted or anonymized in accordance with our retention period as permitted under applicable law.
+NOTIFICATION OF BREACH
+If you suspect any misuse or loss or unauthorized access to your Personal Data, please let us know immediately by contacting us via the contact details given in this Privacy Notice
+In an unfortunate event of a Personal Data breach that is likely to affect your rights or interests, we will fulfil our obligations of informing you of the nature of the breach and the steps we are taking to address it without undue delay.
+CHANGES TO THIS PRIVACY NOTICE
+We may amend Privacy Notice from time to time to reflect changes in our data practices, legal requirements, or business operations and encourage you to review this Privacy Notice periodically to stay informed of how we collect, use, and protect your Personal Data. We will update the effective date when changes are made to the Privacy Notice
+We encourage you to review this Privacy Notice periodically to stay informed of how we are processing your Personal Data.
+CONTACT US/GRIEVANCE OFFICER
+If you have any questions regarding this Privacy Notice, if you wish to exercise any of your rights, or if you have a grievance related to the processing of your Personal Data, you can do so by contacting our Grievance Officer: dataprotectionofficer@lenskart.com
+October 2026

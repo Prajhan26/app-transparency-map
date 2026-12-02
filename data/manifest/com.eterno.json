@@ -1,0 +1,111 @@
+{
+  "package": "com.eterno",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.eterno/latest/",
+  "report_date": "2024-10-17",
+  "version_name": "29.0.50",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BROADCAST_STICKY",
+    "android.permission.CAMERA",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.GET_ACCOUNTS",
+    "android.permission.GET_TASKS",
+    "android.permission.INSTALL_SHORTCUT",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.NFC",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_CALENDAR",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_MEDIA_IMAGES",
+    "android.permission.READ_MEDIA_VIDEO",
+    "android.permission.READ_PROFILE",
+    "android.permission.READ_SYNC_SETTINGS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.USE_CREDENTIALS",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_CALENDAR",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.WRITE_SYNC_SETTINGS",
+    "com.eterno.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.eterno.notificationProvider",
+    "com.eterno.preferenceProvider",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.truecaller.permission.sdk.internal.read_account_state"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "Amazon Advertisement",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Ads",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Login",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Share",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Google AdMob",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "IAB Open Measurement",
+      "category": "identification",
+      "source": "exodus"
+    }
+  ]
+}

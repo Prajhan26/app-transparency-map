@@ -1,0 +1,220 @@
+{
+  "package": "com.duolingo",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.duolingo/latest/",
+  "report_date": "2026-11-19",
+  "version_name": "6.106.5",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.AD_SERVICES_CONFIG",
+    "android.permission.DETECT_SCREEN_CAPTURE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.GET_ACCOUNTS",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.PACKAGE_USAGE_STATS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_APP_BADGE",
+    "android.permission.READ_CALENDAR",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.USE_FULL_SCREEN_INTENT",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_CALENDAR",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.amazon.privacypass.ATTEST",
+    "com.anddoes.launcher.permission.UPDATE_COUNT",
+    "com.android.vending.BILLING",
+    "com.duolingo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.htc.launcher.permission.READ_SETTINGS",
+    "com.htc.launcher.permission.UPDATE_SHORTCUT",
+    "com.huawei.android.launcher.permission.CHANGE_BADGE",
+    "com.huawei.android.launcher.permission.READ_SETTINGS",
+    "com.huawei.android.launcher.permission.WRITE_SETTINGS",
+    "com.majeur.launcher.permission.UPDATE_BADGE",
+    "com.oppo.launcher.permission.READ_SETTINGS",
+    "com.oppo.launcher.permission.WRITE_SETTINGS",
+    "com.sec.android.provider.badge.permission.READ",
+    "com.sec.android.provider.badge.permission.WRITE",
+    "com.sonyericsson.home.permission.BROADCAST_BADGE",
+    "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE",
+    "me.everything.badger.permission.BADGE_COUNT_READ",
+    "me.everything.badger.permission.BADGE_COUNT_WRITE"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "Adjust",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Amazon Advertisement",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "AppLovin (MAX and SparkLabs)",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Appodeal Stack",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "BidMachine",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "ChartBoost",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Ads",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Login",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Share",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Fyber",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Google AdMob",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "HyprMX",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "IAB Open Measurement",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Inmobi",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "ironSource",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "maio by i-mobile",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Mintegral",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "myTarget",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Ogury Presage",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Pangle",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Prebid Mobile",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "PubNative",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Sentry",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Smaato",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "SuperAwesome",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Tapjoy",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Unity3d Ads",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Vungle",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Yandex Ad",
+      "category": "advertisement",
+      "source": "exodus"
+    }
+  ]
+}

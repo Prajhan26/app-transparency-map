@@ -1,0 +1,84 @@
+{
+  "package": "com.phonegap.rxpal",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.phonegap.rxpal/latest/",
+  "report_date": "2023-01-06",
+  "version_name": "5.12.0",
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CALL_PHONE",
+    "android.permission.CAMERA",
+    "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.SCHEDULE_EXACT_ALARM",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.USE_CREDENTIALS",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.truecaller.permission.sdk.internal.read_account_state"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "AppsFlyer",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "CleverTap",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Login",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Share",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Sentry",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "UXCam",
+      "category": "analytics",
+      "source": "exodus"
+    }
+  ]
+}

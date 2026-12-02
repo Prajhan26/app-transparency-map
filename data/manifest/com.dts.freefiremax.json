@@ -1,0 +1,89 @@
+{
+  "package": "com.dts.freefiremax",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.dts.freefiremax/latest/",
+  "report_date": "2026-11-26",
+  "version_name": "2.133.1",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.AUTHENTICATE_ACCOUNTS",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.CAMERA",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.DETECT_SCREEN_CAPTURE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+    "android.permission.GET_ACCOUNTS",
+    "android.permission.INTERNET",
+    "android.permission.MANAGE_ACCOUNTS",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_CALENDAR",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.SET_WALLPAPER",
+    "android.permission.USE_CREDENTIALS",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_CALENDAR",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "com.android.vending.BILLING",
+    "com.dts.freefiremax.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.dts.freefiremax.permission.C2D_MESSAGE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO",
+    "com.seagroup.spark.sdk"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "AppsFlyer",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Login",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Share",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Pangle",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "VKontakte SDK",
+      "category": "identification",
+      "source": "exodus"
+    }
+  ]
+}

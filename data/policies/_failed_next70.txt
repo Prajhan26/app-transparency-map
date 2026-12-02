@@ -1,0 +1,1 @@
+com.zeptoconsumerapp | https://www.zeptonow.com/privacy-policy | Official listing and https://www.zepto.com/s/privacy-policy both returned HTTP 202 with an empty body from the user's Mac as well as earlier 429/403 from the box. Not retried further; no complete official text was saved.

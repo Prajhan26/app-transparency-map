@@ -1,0 +1,295 @@
+privacy policy
+LAST UPDATED ON
+1st October 2026
+this privacy policy includes important information about your personal data and we encourage you to read it carefully.
+The entities comprising Dreamplug Technologies Private Limited, its subsidiaries and affiliated companies (collectively referred to herein as "the Company," "Dreamplug," "We," "Us," or "CRED"), place paramount importance on safeguarding the privacy and security of your personal information ("Personal Data"). We prioritize the establishment and maintenance of your trust.
+This Privacy Policy (“Privacy Policy” or "Policy") outlines the methods and principles governing our collection, use, processing, and disclosure of your Personal Data in connection with your use of our products, services, and our website. Please note that this Policy does not apply to our partners, each of whom may maintain their own privacy policy. In situations where you interact with such partners, we strongly encourage you to review the privacy policy applicable to that particular site, service or interaction.
+By using our products, services, and website, you hereby acknowledge that you have read, understood, and agree to the processing of your Personal Data in accordance with the terms of this Privacy Policy and our Terms of Use.
+collection of information
+Pursuant to this Policy, CRED collects and processes the undermentioned types of information.
+A. User Provided information
+For utilization of the CRED application, it is a prerequisite for you to share specific data during the registration phase and for your activities on the application.
+For registration purposes, we may collect personal details such as your name, mobile number, email ID, date of birth, and Permanent Account Number (PAN).
+For providing certain services, we may require supplementary information, including but not limited to your residential address, financial details, credit score, credit/debit card specifics, and any other officially valid documents (OVDs).
+Not sharing the requisite data may lead to certain features being restricted, unavailable, or unusable. For instance, withholding your address would render e-commerce transactions involving delivery impossible to complete.
+Where you opt to provide any device permissions such as contact list, photos, camera, location, microphone, SMS, storage, phone calls and NFC, CRED may retrieve, retain and use the data sourced through such device permissions.
+You retain the right to revoke the aforementioned access by amending access permissions within your device's settings. You may revoke access to various access permissions via your mobile operating system's app settings or similar functions.
+B. Information generated through the use of the CRED application
+Through your utilization of our application or website, we gather information such as:
+Details pertaining to the services you avail via the CRED application, your interactions with the application, rewards claimed, and transactional details relating to your usage of our services or the services offered through our partners. This encompasses the types of services you request, your chosen method of payment, the amount, and other related transactional and financial data.You will also generate data during your general interaction with CRED, including during customer support instances.
+When you access our application or websites, we may log specific information including but not limited to your IP address, browser type, mobile operating system, the manufacturer and model of your mobile device, geolocation, preferred language, access time, and duration of use.
+C. Information we collect from third parties
+Upon receiving your explicit consent, we may request certain third parties to provide information about you to furnish specific services and authenticate your information:
+To verify your eligibility to use the CRED application, you will be asked to provide explicit consent for procuring your credit information from our bureau partners during the onboarding process. Our bureau partners are credit information companies registered under the Credit Information Companies (Regulation) Act 2005.
+To access CRED Mint, CRED Cash, CRED Wallet, or CRED Garage services, it may be necessary to undertake the Know Your Customer (KYC) process, which may entail CRED and its partners procuring your KYC data from one or more KYC registries.
+To effectuate a financial transaction, we may disseminate financial information provided by you (such as credit card details, tokens or other payment mode particulars) to authorized third parties, for instance, our business associates, financial institutions, or government authorities involved in the fulfillment of the said transactions.
+To access certain CRED Garage services, we may provide your name, phone number, and financial information to our authorised third parties, who may access information about you and your vehicles (such as challan details, insurance details, etc.) from government sources. For detailed terms, please see the terms of use and privacy policy available at www.daspl.co.in.
+To access CRED Wallet, we may use the assistance of authorised third parties, to procure your KYC details, for our affiliate PPI issuer to be able to open a CRED Wallet for you. For detailed terms, please see the terms of use and privacy policy available at www.dreampurse.in.
+To assist in login and user verification on third-party applications.
+CRED Protect
+You can activate ‘CRED Protect’ by linking your email account(s) with your CRED account. If you authorize the linkage and connection of your email account with CRED, we may access the email account to collect certain financial information such as:
+credit card bill specifics such as total amount due, minimum amount due and due date, and other financial and transactional information;
+details of insurance policies;
+details regarding other bills such as utility bills;
+Investment portfolio details;
+other financial details.
+Benefits of CRED Protect include but are not limited to:
+Consolidating all your credit card information in one place and sending reminders for payment due dates;
+Curating offers and rewards customized for you;
+Curating your motor insurance details in one place and sending reminders for renewal dates;
+Providing insight into your spending pattern(s) to enhance your financial awareness and assist in making more informed decisions;
+Identifying utility billers and insurers/insurance service providers you transact with to retrieve your utility bill and/or insurance details;
+Curating specific financial/investment/other products based on your past financial behavior, transactions, and investments.
+The Company's access to your email account(s) is facilitated through the email provider's access mechanism. If you authorize the CRED website/app to track your credit card accounts, the CRED website/app will securely store account particulars for each email account, including your sign-in user name and authorization tokens for tracked accounts.
+We restrict our email reading to those related to financial services, such as credit card statements, loan statements, bank statements, insurance policies, biller details, etc., and we do not access any personal emails. For clarity, CRED employs automated processes for accessing and analyzing information provided by you, which may involve our algorithm to access a password-protected document utilizing your data.
+For further details on how we process emails and the security protocol we follow, please click here.
+Your explicit consent is required for us to access one or more of your email accounts. Please note that your consent to any of the above is purely voluntary. You may revoke the access to your email at any time.
+We may receive information about you that assists us in identifying fraud and safety issues.
+CRED on Whatsapp (CRED Protect)
+CRED Protect is designed to build good financial habits by sending timely credit card bill reminders to improve your credit score. When you activate CRED Protect on Whatsapp, we may collect your information from your SMS (where available) and your email registered with CRED, including but not limited to mobile number, name, email address, bank name, last 4 digits of your credit card for facilitating credit card bill reminders, and providing other products and services on the CRED app curated and personalised for you. Once this is activated, we may send you messages on Whatsapp in relation to the products / services on the CRED app. You may revoke / modify consent to CRED Protect at any time by going to Your account settings (‘manage CRED Protect’) on the CRED app.
+utilization of information
+The collected information may be utilized, stored, and processed by us to (1) deliver, personalize, measure, and enhance our products and services and (2) establish and sustain a secure and trusted environment on CRED, including compliance with our legal obligations and adherence to our policies.
+A. Deliver, Personalize, Measure, and Enhance Services Offered through the CRED application
+We may employ your personal data for the execution of the contract of services via the CRED application, in legitimate business interests, and for regulatory compliance purposes.
+Your Personal Data will be instrumental in creating and updating your account, delivering services, processing your transactions, and for essential internal functions such as software bug troubleshooting, operational problem resolution, data analysis, testing, research, usage and activity trend monitoring, and analysis. Additionally, we may use your Personal Data to carry out data analytics to improve the user experience, enhance performance, and accomplish desired results. We may use your personal data to communicate with you, respond to your queries and grievances, and notify you in case of suspicious activities. We will pseudonymize/ anonymize your data wherever possible to uphold your privacy.
+With your explicit and prior consent, we may use the information generated by your usage of our application, excluding data collected from other sources such as emails, etc., for promotional purposes. This consent is entirely voluntary, and you can opt-out of receiving marketing materials from us at any time by following the unsubscribe instructions provided, indicating your preference when we call you, or directly contacting us. If you wish to remove your contact information from all our lists and newsletters, please click the unsubscribe link provided in the emails or raise a request via the CRED App support section.
+B. Establish and Maintain a Secure and Trusted Environment on CRED
+We may use your Personal Data to ensure that your access and use of our services comply with our or our business partners’ legal obligations (such as obligations under Prevention of Money Laundering Act, 2002).
+We may employ this information to detect and prevent fraud, spam, abuse, security incidents, and other harmful activity.
+C. Disclosure and Sharing of Data with Third Parties
+In case required under law or under the instruction of any regulatory authority, CRED may need to share your Personal Data with regulatory authorities, government agencies, and law enforcement authorities.
+In line with applicable laws and after conducting a detailed risk assessment, post your explicit consent where required under applicable law, CRED may share your Personal Data with business partners, service providers, and group companies (“Data Recipients”). This data will be shared on a strictly need to know basis for purposes such as a) providing access to products, services, and rewards offered by CRED, its partners and service providers, b) to comply with applicable laws and guidelines such as Prevention of Money Laundering Act, 2002 and KYC Directions issued by RBI, SEBI, IRDAI, or other regulatory authorities, as applicable, c) for partner financial institutions to conduct credit assessment (which may include fetching your information from credit information companies) and offer Credit Products, d) fraud prevention, risk management, dispute resolution, customer support and improvement of our services, e) enabling your access to various other financial products that we offer.
+Before sharing any Personal Data with any Data Recipient, CRED undertakes a detailed risk assessment / vendor due diligence to ensure that the recipient follows best practices in terms of handling data, including following minimum standards prescribed by us, using secure infrastructure, following comprehensive data protection obligations, etc. Being an ISO 27001 and ISO 27701 certified company, CRED is committed to implementing industry-standard best practices both internally and externally with its business partners / service providers. For further information regarding the safeguards we use, please see the section below on ‘security’ in this privacy policy.
+Where any data is shared with any Data Recipient for the purposes mentioned above, processing of your personal information (including with any of their sub-contractors) is governed by their policies. Data Recipients are bound by contractual obligations to keep such personal information confidential and use it only for the purposes for which we disclose it to them. We advise familiarizing yourself with their privacy policies to understand how they will handle your information. For clarity, we do not sell or lease such information.
+cookies
+Cookies are small blocks of data created by a web server while a user is browsing a website and placed on the user's device.
+We utilize cookies to accumulate small fragments of information on designated portions of the application to facilitate analysis of application Services, user engagement, and measurement of promotional effectiveness. Kindly note that specific features offered through the application are only available via a “cookie.”
+Cookies are used to reduce the frequency of password entry during a session. Cookies further assist us in obtaining information beneficial for tailoring Services more precisely to your interests. You have the discretion to decline our cookies if your device allows, although this may limit your ability to utilize certain features on the application, and you may need to provide your password more frequently during a session.
+security
+We adopt reasonable safeguards to protect your personal data from unauthorized access, use and disclosure.
+We are committed to preserving the integrity of your Personal Data and maintaining its accuracy. We adopt reasonable physical, administrative, and technical safeguards to protect your Personal Data from unauthorized access, use, and disclosure. For instance, sensitive personal data such as credit card information, is encrypted when transmitted over the internet. Furthermore, we ensure that our commercial partners and vendors safeguard such information. We anonymize or pseudonymize your data wherever feasible to uphold your privacy.
+We integrate security measures at multiple levels within our products and employ state-of-the-art technology to ensure robust security measures in our systems. This comprehensive security and privacy design allows us to defend our systems from potential threats. More details regarding this can be found here.
+When using the application, you may encounter links to third-party websites/apps not affiliated with CRED. Please note that CRED holds no responsibility for their privacy practices, content of those other websites, or any acts/omissions by such third parties during your transaction with them.
+If you are a security enthusiast or researcher and detect a potential security vulnerability within CRED's products, we urge you to responsibly report the issue to us. Kindly submit a detailed bug report, including steps required to reproduce the vulnerability, to us at security@cred.club. We pledge our best efforts to investigate and rectify legitimate issues within a reasonable timeframe while requesting you not to disclose it publicly.
+account termination
+We provide an option to all our users to delete or terminate their account, as well as reactivating it when required.
+We extend an option to all our Users to petition for the deletion of their account via the support section of the CRED application. Upon receiving such a request, all information corresponding to the specific account, including but not limited to profile details, card data, reward specifics, referral data, statement particulars, Google OAuth sessions, will be eradicated. You may also request complete or partial deletion of your data & consent in accordance with the account termination via your mobile operating system's app settings or similar functions.
+There might be scenarios where we may not be able to execute account deletion, such as if there exists an outstanding dispute, credit products availed through the CRED application, transactions suspected to be fraudulent, unresolved claims attached to your account, outstanding balance in your CRED Wallet, outstanding loan from CRED Cash, etc. Notwithstanding, upon resolution of the obstruction preventing deletion, the relevant information is promptly deleted and cannot be retrieved thereafter. We may continue to retain certain information if deemed necessary for regulatory compliance, legitimate business interests like fraud prevention, enhancing user safety and security, or to fulfill our legal and contractual obligations.
+In addition to this, you have the opportunity to request an account deactivation/archival. This will provisionally inhibit your access to CRED application until you forward a re-activation request to support@cred.club and successfully reactivate your account.
+access and queries
+We support and encourage all users to contact us for questions, concerns, or suggestions relating to our privacy policy.
+Under certain circumstances, you might be able to view or modify your personal data online. If your information is not accessible online, and you desire to procure a copy of specific information you provided to us, or if you become aware of inaccuracies in the data, we encourage you to reach out to us forthwith for correction.
+Before we can supply you with any information or rectify any inaccuracies, we may ask you to validate your identity and provide additional details to confirm your identity and facilitate our response to your request. We commit to reaching out to you within 30 days of your request.
+For questions, concerns, or suggestions relating to our Privacy Policy, we can be contacted via the details on our "Contact Us" page or at support@cred.club.
+retention
+Retention of personal data is only for the duration necessary for us to fulfil the purposes mentioned in the privacy policy.
+Personal Data will be retained only for the duration necessary to fulfill the purposes elucidated in this Privacy Policy, unless a longer retention period is necessitated by law or for directly related legitimate business purposes. Once the Personal Data is no longer required, it will be disposed of securely.
+modifications to privacy policy
+CRED reserves the right to alter, modify and amend this policy at any point of time, taking effect immediately after updating.
+CRED reserves the right to modify this policy at its discretion from time to time. Any amendments shall take effect immediately upon posting the revised Privacy Policy. We advise you to periodically review this page for the most recent information on our privacy practices. Your usage of the CRED application shall be deemed to be consent to the Privacy Policy as modified from time to time.
+compliance
+We ensure adherence to industry-standard best practices and applicable controls in line with the required certifications.
+Our company is in full compliance with ISO 27701: 2019[4] and 27001:2022 certifications, demonstrating our commitment to maintaining and implementing requisite Privacy and Information Security policies and procedures. We ensure adherence to industry-standard best practices and applicable controls in line with these certifications.
+We have successfully satisfied the "Data Localization" stipulations as per the guidelines prescribed by the Reserve Bank of India (RBI), ensuring that all payment data is securely stored within the territorial limits of India.
+Our usage of information received from Google APIs will comply with the Google API Services User Data Policy, encompassing the requirements for Limited Use.
+grievance redressal officer
+In the event of any grievance pertaining to our privacy policy or practices involving the usage of data, the Grievance Redressal Officer may be contacted.
+for any concerns regarding your experience with CRED, reach out to us via our support channels here. if your issue remains unresolved, you can escalate it to our grievance officer (Mr. Atul Patro) by clicking here.
+Special terms for Credit Products
+We ensure adherence to guidelines in respect of digital lending as prescribed by applicable law and our lender partners.
+This section pertains solely to users who avail of the services of CRED Cash and/or CRED Flash facilitated through the CRED application. The CRED application operates as a digital lending application (DLA) with CRED functioning as a lending service provider (LSP) to diverse banks and non-banking financial companies (Lenders). This facilitates users' access to personal loans or similar products from the Lenders (Credit Products). A comprehensive list of lenders is available at cred.club/terms. Be advised that, in addition to this privacy policy, you will be subject to the privacy policies of the Lenders as well as other obligations stipulated in the loan documents. In case of conflict of provisions in this section with respect to Credit Products with any other section/ paragraph of the privacy policy, this section will prevail.
+A. Data Collection and Usage
+As part of the Credit Product application process, CRED may share data you have previously provided to CRED with (a) Lender(s), to enable them to conduct credit assessments and offer you eligible Credit Products; and / or (b) certain insurers (if you avail of insurance with your Credit Product). Additional information may be required during the application process. Information specifically provided to access Credit Products or generated upon successful receipt of credit from the Lenders will be retained to the extent required by CRED to fulfill its obligations.
+Pertaining to the information specifically provided during the Credit Product application process, CRED and the Lender(s) operate under mutually agreed policy guidelines that govern defined standards for data storage (including type and duration), usage restrictions, secure data destruction protocols, and procedures for handling security breaches. The measures for handling security breaches are detailed in Section E below.
+CRED will not collect or store biometric data within the CRED application.
+CRED application will not access mobile phone resources such as files and media, contact lists, call logs, telephony functions, etc., in relation to the Credit Products or as part of its role as a DLA/LSP. However, with your explicit prior consent, CRED may seek one-time access to facilities like the camera, microphone, location, or any other necessity for onboarding/KYC requirements in connection with Credit Products.
+B. Data Storage
+The data of customers that is collected or received by CRED will be retained by CRED subject to and in compliance with the applicable regulations, laws and lender policies. All data will be housed in servers located within India
+C. Access Revocation and Data Deletion
+You may revoke access to various access permissions via your mobile operating system's app settings or similar functions. You may also request deletion of your data in accordance with the account termination section as set out above. However, CRED as LSP and the Lenders may still retain data as required by applicable law, to the extent that any amounts are outstanding under any Credit Products or till the time the loan offer is available to You, or to the extent any fraud or fraudulent transactions are suspected in connection with the Credit Products.
+D. Data Sharing
+1. CRED uses the following sub-contractors/technology service providers to offer Credit Products. Some of your data/data concerning Credit Products may be shared with these entities and/or stored in their systems:
+i. Amazon Web Services (Indian servers)
+ii. Khosla Labs Private Limited
+iii. Dreamplug Paytech Solutions Private Limited
+iv. Razorpay Software Private Limited
+v. Cashfree Payment India Private Limited
+vi. Hyperverge Technologies Private Limited
+vii. Ozonetel Communication Private Limited
+viii. Sumeru Enterprise Tiger Business Solutions Private Limited
+ix. Signzy Technologies Private Limited
+x. Digiotech Solutions Private Limited
+xi. Yes Bank Limited
+xii. Karza Technologies Private Limited
+2. As an LSP, CRED provides the Lender's collections/recovery/loan services on behalf of lenders. To perform this function, if any amount is overdue with respect to any Credit Product, your data may be shared with the sub-contractors listed below, who may contact you for debt counseling and to encourage repayment of outstanding amounts. List of Active & Terminated Partners: https://cred.club/recovery-agencies
+3. When you utilize Credit Products to execute payments to merchants, relevant transaction data may be shared and stored by the pertinent payment aggregators and/or the merchants.
+4. When you avail insurance, your Personal Data and financial data may be shared with insurers, and it may be necessary to undertake the Know Your Customer (KYC) process for availing insurance.
+E. Security Breach Handling
+CRED maintains a comprehensive breach response plan to be executed in the event of a data security breach which is in compliance with the RBI’s directions on digital lending in terms of the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025 or Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025, as may be modified, amended, replaced from time to time, as applicable. In the unlikely event of a security incident affecting user data, we take immediate action to contain the issue, assess the impact, and notify the Regulators, Lender(s), Partners, and affected users as required under applicable laws. We also implement necessary remedial measures to address the cause and prevent recurrence.
+F. Lending Partners
+List of CRED's lending partners with their details are below:
+(i) IDFC First Bank Limited (see partners page here)
+(ii) Kisetsu Saison Finance (India) Private Limited (see website here, see active partners page here)
+(iii) Lenders onboarded with NDX P2P Private Limited (Liquiloans) (see website here, see active partners page here)
+(iv) Hari & Company Investments Madras Private Limited (see website here, see active partners page here)
+(v) DBS Bank India Limited (see privacy policy here, see partners page here)
+(vi) Newtap Finance Private Limited (formerly known as Parfait Finance and Investments Private Limited) (see website here)
+(vii) L&T Finance Limited (see website here, see active partners page here)
+(viii) Co-lending arrangement by YES Bank Limited (see website here and partners page of YES Bank Limited here under the sections titled ‘Our Sourcing Partners’ and ‘Co-lending Partners’) and Newtap Finance Private Limited (see partners page of Newtap Finance Private Limited here under the sections titled ‘Our Partners’ and ‘Co-lending Partners’). For further details on YES Bank Limited's digital lending arrangements, please see here.
+(ix) Co-lending arrangement by L&T Finance Limited (see website here, see active partners page here) and Newtap Finance Private Limited (see partners page of Newtap Finance Private Limited here under the sections titled ‘Our Partners’ and ‘Co-lending Partners’).
+(x) Aditya Birla Capital Limited (see website here, see privacy policy here, see partners page here)
+(xi) DSP Finance Private Limited (see website here, see privacy policy here, see partners page here)
+(xii) Poonawalla Fincorp Limited (see website here, see privacy policy here)
+(xiii) KrazyBee Services Limited (see website here, see privacy policy here)
+(xiv) Respo Financial Capital Private Limited (see website here, see privacy policy here)
+(xv) DMI Finance Private Limited (see website here, see privacy policy here)
+(xvi) Whizdm Finance Private Limited (see website here, see privacy policy here)
+(xvii) Muthoot Fincorp Limited (see website here, see privacy policy here)
+(xviii) Axis Bank Limited (see website here, see privacy policy here, see active partners page)
+(xix) Si Creva Capital Services Private Limited (see website here, see privacy policy here)
+(xx) Oxyzo Financial Services Limited (see website here, see privacy policy here)
+G. Grievance redressal details of lending partners
+The User is also entitled to contact the relevant Lender and/or follow the relevant Lender’s grievance redressal policy. The Lenders and their respective grievance redressal mechanisms are as listed below:
+IDFC First Bank Limited
+Principal Nodal Officer details:
+Principal Nodal Officer: Mr. Vipul Raj email-id: pno@idfcfirstbank.com
+Address: IDFC First Bank Limited, Building No. 9, 17th floor, Gigaplex Raheja Mindspace IT-5, Airoli, Navi Mumbai - 400708, Maharashtra
+Grievance Policy: https://www.idfcfirst.bank.in/support/grievance-redressal
+Privacy Policy: https://www.idfcfirst.bank.in/privacy-policy
+Kisetsu Saison Finance (India) Private Limited
+Grievance Redressal Officer: Mr.Sachin Mishra email-id: grievance@creditsaison-in.com
+Mob No: +91 9962003070 (10.30 AM to 6.00 PM on business days.)
+Address: IndiQube Lexington Tower, First Floor, Tavarekere Main Rd, Tavarekere, S.G. Palya, Bengaluru, Karnataka – 560029.
+Grievance Policy: https://regulatory.creditsaison.in/grievance-redressal-policy
+Privacy Policy: https://creditsaison.in/privacy-policy
+NDX P2P Private Limited (Liquiloans)
+email-id: customercare@liquiloans.com (Mon to Fri - 10:30 a.m. to 6:00 p.m.)
+Grievance Policy: https://www.liquiloans.com/customer-grievances-redressal-mechanism
+Privacy Policy: https://www.liquiloans.com/privacy-policy
+Hari & Company Investments Madras Private Limited
+Grievance Redressal Officer: Ajit K Menon email-id: grievanceredressal@vivriticapital.com
+Grievance Policy: https://www.vivriticapital.com/assets/files/digital-lending/Grievance%20Redressal%20Mechanism.pdf
+Privacy Policy: https://www.vivriticapital.com/assets/files/privacy-policy/PRIVACY_POLICY.pdf
+DBS Bank India Limited
+Grievance Redressal Officer: Ms. Anita Dixit (Principal Nodal Officer)
+email-id: dbsnodalofficer@dbs.com
+Grievance Policy: https://www.dbs.bank.in/in/treasures/common/redressal-of-complaints-and-grievances.page?pid=in-digi-pweb-footer
+Privacy Policy: https://www.dbs.bank.in/in/treasures/privacy-policy.page
+Newtap Finance Private Limited (formerly known as Parfait Finance and Investments Private Limited)
+Grievance Redressal Officer: Mr. Ankush Parasor email-id: gro@newtap.in
+Grievance Policy: https://newtap.in/page/customer-grievance-redressal
+Privacy Policy: https://newtap.in/page/privacy-policy
+Frequently asked questions: https://newtap.in/products#faqs
+YES Bank Limited
+Nodal Grievance Redressal details:
+Grievance Redressal Officer: Mustufa Khajurwala
+Email: mustufa.khajurwala@yes.bank.in
+Tel: +91 22 50795454
+PNO details:
+Principal Nodal Officer: Mr. Bhupinder Pal Singh email id- principal.nodalofficer@yes.bank.in
+Tel: +91 22 50795174
+Between 9.30 am to 6.00 pm
+(except on 2nd and 4th Saturday, Sunday and bank holidays)
+Grievance Policy: https://www.yes.bank.in/pdf?name=grievanceredressal_policy_english.pdf
+Grievance Redressal - https://yesorigins.yes.bank.in/ords/r/yesorigins/complaint-form/main
+Privacy Policy: https://www.yes.bank.in/privacy-policy
+L&T Finance Limited
+Grievance Redressal Officer: Mr. Vinod Varadan
+Email-ID: gro@ltfs.com
+Grievance Policy: https://www.ltfs.com/grievance-redressal
+Privacy Policy: https://www.ltfinance.com/privacy-policy
+OXYZO Financial Services Limited
+Grievance Redressal Officer: Mr. Abhishek Goyal
+Email id: grievanceredressal@oxyzo.in
+Principal Nodal Officer: Mr. Bhubneshwar Jha
+Email id: pno@oxyzo.in
+Tel: +91 7353013499 (10.30 AM to 6.00 PM on business days.)
+Address: Global Business Park, First Floor Tower A, Sector 26, MG Road, Gurugram - 122001, India
+Grievance Policy: https://www.oxyzo.in/en/investor-relations/codes-policies
+Privacy Policy: https://www.oxyzo.in/en/privacy-policy
+Aditya Birla Capital Limited
+Grievance Redressal Officer: Mr. Arijit Sen
+Email id: grievance.finance@adityabirlacapital.com
+Grievance Policy: https://www.adityabirlacapital.com/loans/grievanceandredressal
+Privacy Policy: https://www.adityabirlacapital.com/privacy-policy
+Address: Aditya Birla Capital Limited,10th Floor, R-Tech Park, Nirlon Complex, Goregaon, Mumbai – 400063
+DMI Finance Private Limited
+Grievance Redressal Officer: Mr. Ashish Sarin
+Email id: head.services@dmifinance.in, grievance@dmifinance.in
+Mob No: 011-421204444 (9:30 am to 6:30 pm from Monday to Friday)
+Customer Care - 08064-807-777 (9:00 am to 8:00 pm from Monday to Sunday)
+Grievance Policy: https://www.dmifinance.in/customer-zone/grievance-redressals/
+Privacy Policy: https://www.dmifinance.in/privacy-and-security/
+Address: Express Building, 3 rd Floor, 9-10, Bahadur Shah Zafar Marg, New Delhi- 110002
+Poonawalla Fincorp Limited
+Grievance Redressal Officer: Arnab Das email-id: grievance@poonawallafincorp.com
+Mob No: 020-67808090
+Customer Care - email-id: customercare@poonawallafincorp.com
+Tel: 020-67808090
+Grievance Policy: https://poonawallafincorp.com/documents/d/poonawalla-fincorp/grievance-redressal-policy
+Privacy Policy: https://poonawallafincorp.com/privacy-policy
+KrazyBee Services Limited
+Grievance Redressal Officer: Mr. Sauraw Kumar
+Address: KrazyBee Services Limited, 3rd Floor, No. 128/9, Maruthi Sapphire, HAL Old Airport Road, Murugesh Palya, Bangalore - 560017 email-id: reachus@kbnbfc.in
+Mob No: 8044292555 / 8068534555
+Grievance Policy: https://www.kbnbfc.in/grievance-redressal
+Privacy Policy: https://www.kbnbfc.in/privacy-policy
+Terms & Conditions: https://www.kbnbfc.in/terms-and-conditions
+Respo Financial Capital Private Limited (Zype)
+Grievance Redressal Officer: Mr. Swapnil Kinalekar
+Address: 4th Floor, Dyna Business Park, Plot No. A-57, Street No. 1, MIDC, Mulgaon, Andheri East, Mumbai – 400093
+email ID: nodal@respo.co.in
+Mob No: +91 9819658465
+Grievance Policy: https://respo.co.in/grievance-redressal/
+Privacy Policy: https://respo.co.in/privacy-policy/
+Fair Practice Code Policy: https://respo.co.in/fair-practice-code/
+Whizdm Finance Private Limited
+Grievance Redressal Officer: Mr. Gagan Nanda
+Address: 17/1, 3rd Floor, The Address Building, Outer Ring Road, Marathahalli, Kadubeesanahalli, Bangalore 560103
+email ID: gr@whizdmfinance.com
+Mob No.: 080-6566-1137
+Grievance Policy: https://whizdmfinance.com/grievance-redressal
+Privacy policy: https://whizdmfinance.com/privacy-policy
+Terms & Conditions: https://whizdmfinance.com/terms-conditions
+AXIS Bank LIMITED
+Grievance Redressal Officer details:
+Name of Officer: Mr. Jagdish Panjumal Raikhanghar
+Address: Axis Bank Limited, NPC1, 5th Floor, Gigaplex, Plot No I.T.5, MIDC, Airoli Knowledge Park, Airoli, Navi Mumbai 400708 email-id: nodal.officer@axis.bank.in
+Mob No: 080-6186-5200
+Principal nodal officer
+Name of Officer: Ms. Deepti Radkar
+Address: Axis Bank Limited, NPC1, 5th Floor, Gigaplex, Plot no I.T.5, MIDC, Airoli Knowledge Park. Airoli, Navi Mumbai -400708 email-id: pno@axis.bank.in
+Mob No: 080-6186-5098
+Grievance Policy: https://www.axis.bank.in/docs/default-source/default-document-library/grievance-redressal/grievance-redressal-policy.pdf
+Privacy Policy: https://www.axis.bank.in/online-privacy-policy
+Si Creva Capital Services Private Limited
+Grievance Redressal Officer: Ms. Munazza Sayyad
+Address: 10th Floor, Tower 4, Equinox Park, LBS Marg, Kurla West, Mumbai, Maharashtra 400070
+email ID: grievanceofficer@sicrevacapital.com
+Mob No.: 08044745954
+Principal nodal officer
+Name of Officer: Ms. Vaishali Malviya
+Address: 10th Floor, Tower 4, Equinox Park, LBS Marg, Kurla West, Mumbai, Maharashtra 400070 email-id: nodalofficer@sicrevacapital.com
+Mob No: 08044745953
+Grievance Policy: https://www.sicrevacapital.com/customer-grievance-redressal-mechanism/
+Privacy policy: https://www.sicrevacapital.com/privacy-policy/
+Terms & Conditions: https://www.sicrevacapital.com/terms-and-conditions-personal-loan/
+Muthoot Fincorp Limited
+Grievance Redressal Officer: Ms. Julia Mathew
+Address: Muthoot FinCorp Ltd, Muthoot Centre, TC No 27/3022, Punnen Road, Trivandrum, Kerala - 695001
+Email ID: pno@muthootfincorp.com
+Phone: 1800 102 1616
+Grievance Policy: https://muthootfincorp.com/customer-grievance-redressal-policy Privacy policy: https://muthootfincorp.com/privacy-policy
+Terms and Conditions: muthootfincorp.com/terms-and-conditions
+DSP Finance Private Limited
+Grievance Redressal Officer details:
+Name of Officer: Mr. Nikhil Vibhuti email-id: grievance.officer@dspfin.com
+Tel: 022-41484529 (9am - 5pm on business days)
+Principal nodal officer
+Name of Officer: Mr. Sahib Pahwa email-id: nodalofficer@dspfin.com
+Mob No: 022-41484529
+Grievance Policy: https://dspfin.com/grievance-redressal/
+Privacy Policy: https://dspfin.com/assets/policies/privacy-policy.pdf#page=1
+If your grievance remains unresolved, or if there is no response or if you are not satisfied with the response of Grievance Redressal Officer within 30 days of making the complaint, you may contact the Banking Ombudsman at https://cms.rbi.org.in/ or you may file a grievance at https://sachet.rbi.org.in/.
+Sachet policy: https://sachet.rbi.org.in/
+Complaint Management System: https://cms.rbi.org.in/cms/indexpage.html#eng

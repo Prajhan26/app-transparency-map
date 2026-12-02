@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seed label review</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1c1c1c; --mute:#6b6b6b; --line:#e3e3df;
+          --acc:#2f5bd3; --yes:#1f8a4c; --no:#c0392b; --mid:#8a6d1f; --hl:#fff3b0; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141414; --card:#1e1e1e; --ink:#ececec;
+          --mute:#9a9a9a; --line:#333; --acc:#7b9cff; --hl:#5a4a00; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:16px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .bar { height:6px; background:var(--line); border-radius:3px; margin:8px 0 16px; overflow:hidden; }
+  .bar > div { height:100%; background:var(--acc); width:0; transition:width .2s; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .app { color:var(--mute); font-size:14px; }
+  .ctx { color:var(--mute); margin:12px 0; }
+  .ctx mark { background:var(--hl); color:var(--ink); padding:1px 2px; font-size:18px; }
+  .row { display:flex; gap:16px; flex-wrap:wrap; margin-top:16px; align-items:center; }
+  .pill { border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:14px; }
+  select { font-size:16px; padding:6px; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:6px; }
+  .btns { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:16px; }
+  button { font-size:16px; padding:12px 8px; border-radius:8px; border:1px solid var(--line);
+           background:var(--card); color:var(--ink); cursor:pointer; }
+  button.on { outline:3px solid var(--acc); }
+  .y{color:var(--yes)} .n{color:var(--no)} .u{color:var(--mid)}
+  .keys { color:var(--mute); font-size:13px; margin-top:16px; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 5px; font-size:12px; }
+  .nav { display:flex; gap:8px; margin-top:12px; }
+  .nav button { padding:6px 12px; font-size:14px; }
+  .done { text-align:center; padding:40px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <strong>Seed label review</strong>
+    <span id="count" class="app"></span>
+  </header>
+  <div class="bar"><div id="prog"></div></div>
+  <div id="view"></div>
+  <p class="keys">
+    <kbd>A</kbd> Grok is right &nbsp; <kbd>C</kbd> Claude is right &nbsp; <kbd>Y</kbd> YES &nbsp; <kbd>N</kbd> NO &nbsp;
+    <kbd>M</kbd> NOT_MENTIONED &nbsp; <kbd>U</kbd> UNCLEAR &nbsp; <kbd>T</kbd> change type &nbsp;
+    <kbd>←</kbd> <kbd>→</kbd> back / next &nbsp; <kbd>J</kbd> next unlabelled
+  </p>
+  <p class="keys">YES = the sentence says the app can collect/access/share this. NO = says it does not.
+    NOT_MENTIONED = not really about this type. UNCLEAR = vague or conditional. When in doubt, UNCLEAR.</p>
+</main>
+<script>
+let rows = [], types = [], answers = [], i = 0;
+const $ = s => document.querySelector(s);
+const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+async function load() {
+  const r = await fetch("/rows").then(r => r.json());
+  rows = r.rows; types = r.types; answers = r.answers;
+  i = Math.max(0, rows.findIndex(x => !x.final_answer));
+  render();
+}
+function labelled() { return rows.filter(r => r.final_answer).length; }
+function render() {
+  const n = labelled();
+  $("#count").textContent = `${n} / ${rows.length} labelled`;
+  $("#prog").style.width = (100 * n / rows.length) + "%";
+  if (i >= rows.length) { $("#view").innerHTML = `<div class="card done">All rows visited. ${n} labelled. You can close this tab.</div>`; return; }
+  const r = rows[i];
+  const ctx = esc(r.context).replace("[[", "<mark>").replace("]]", "</mark>");
+  const curType = r.final_type || r.grok_type || r.suggested_type;
+  $("#view").innerHTML = `
+    <div class="card">
+      <div class="app">${i + 1} of ${rows.length} · ${esc(r.package)}</div>
+      <p class="ctx">${ctx}</p>
+      <div class="row">
+        <span class="pill"><b>A</b> Grok says: ${esc(r.grok_type || "–")} · ${esc(r.grok_answer || "–")}</span>
+        <span class="pill"><b>C</b> Claude says: ${esc(r.claude_type || "–")} · ${esc(r.claude_answer || "–")}</span>
+        <span class="app">${esc(r.why || "")}</span>
+        <label>Type <select id="type">${types.map(t => `<option ${t === curType ? "selected" : ""}>${t}</option>`).join("")}</select></label>
+      </div>
+      <div class="btns">
+        ${answers.map((a, k) => `<button data-a="${a}" class="${"ynmu"[k] === "y" ? "y" : "ynmu"[k] === "n" ? "n" : "u"} ${r.final_answer === a ? "on" : ""}">${a.replace("_", " ")}</button>`).join("")}
+      </div>
+      <div class="nav"><button id="back">← Back</button><button id="next">Skip →</button></div>
+    </div>`;
+  document.querySelectorAll("[data-a]").forEach(b => b.onclick = () => save(b.dataset.a));
+  $("#back").onclick = () => { i = Math.max(0, i - 1); render(); };
+  $("#next").onclick = () => { i++; render(); };
+}
+async function save(answer, typeOverride) {
+  const r = rows[i];
+  const t = typeOverride || $("#type").value;
+  const res = await fetch("/label", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: r.id, final_type: t, final_answer: answer }) });
+  if (!res.ok) { alert("Save failed: " + res.status); return; }
+  r.final_type = t; r.final_answer = answer;
+  i++; render();
+}
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "SELECT" && e.key !== "Escape") return;
+  const k = e.key.toLowerCase();
+  if (i >= rows.length) return;
+  const r = rows[i];
+  if (k === "y") save("YES"); else if (k === "n") save("NO");
+  else if (k === "m") save("NOT_MENTIONED"); else if (k === "u") save("UNCLEAR");
+  else if (k === "a" && r.grok_type && r.grok_answer) save(r.grok_answer, r.grok_type);
+  else if (k === "c" && r.claude_type && r.claude_answer) save(r.claude_answer, r.claude_type);
+  else if (k === "t") { e.preventDefault(); $("#type").focus(); }
+  else if (k === "escape") document.activeElement.blur();
+  else if (e.key === "ArrowLeft") { i = Math.max(0, i - 1); render(); }
+  else if (e.key === "ArrowRight") { i++; render(); }
+  else if (k === "j") { const j = rows.findIndex((x, n) => n > i && !x.final_answer); i = j < 0 ? rows.length : j; render(); }
+});
+load();
+</script>
+</body>
+</html>

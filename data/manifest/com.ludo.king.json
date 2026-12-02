@@ -1,0 +1,115 @@
+{
+  "package": "com.ludo.king",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.ludo.king/latest/",
+  "report_date": "2026-11-10",
+  "version_name": "10.7.0.423",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.BLUETOOTH",
+    "android.permission.BLUETOOTH_CONNECT",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "com.amazon.privacypass.ATTEST",
+    "com.android.vending.BILLING",
+    "com.android.vending.CHECK_LICENSE",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.ludo.king.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "com.ludo.king.permission.C2D_MESSAGE"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "Amazon Advertisement",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "AppLovin (MAX and SparkLabs)",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Ads",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Login",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Facebook Share",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "Fyber",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Google AdMob",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "IAB Open Measurement",
+      "category": "identification",
+      "source": "exodus"
+    },
+    {
+      "name": "Inmobi",
+      "category": "",
+      "source": "exodus"
+    },
+    {
+      "name": "ironSource",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Mintegral",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Unity3d Ads",
+      "category": "advertisement",
+      "source": "exodus"
+    }
+  ]
+}

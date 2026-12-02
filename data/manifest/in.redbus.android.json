@@ -1,0 +1,105 @@
+{
+  "package": "in.redbus.android",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/in.redbus.android/latest/",
+  "report_date": "2026-10-11",
+  "version_name": "82.6.1",
+  "permissions": [
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.AUTHENTICATE_ACCOUNTS",
+    "android.permission.BATTERY_STATS",
+    "android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS",
+    "android.permission.BROADCAST_STICKY",
+    "android.permission.CAMERA",
+    "android.permission.DETECT_SCREEN_CAPTURE",
+    "android.permission.DETECT_SCREEN_RECORDING",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.FOREGROUND_SERVICE_LOCATION",
+    "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+    "android.permission.GET_ACCOUNTS",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_BASIC_PHONE_STATE",
+    "android.permission.READ_CALENDAR",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.READ_SMS",
+    "android.permission.READ_SYNC_SETTINGS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECEIVE_SMS",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.REORDER_TASKS",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_CREDENTIALS",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_CALENDAR",
+    "android.permission.WRITE_SYNC_SETTINGS",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO",
+    "in.redbus.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "in.redbus.android.permission.MIPUSH_RECEIVE"
+  ],
+  "query_all_packages": false,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "AppsFlyer",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Branch",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Google AdMob",
+      "category": "advertisement",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Tag Manager",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "MoEngage",
+      "category": "analytics",
+      "source": "exodus"
+    }
+  ]
+}

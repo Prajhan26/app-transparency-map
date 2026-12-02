@@ -1,0 +1,279 @@
+PRIVACY POLICY
+This privacy policy (“Policy”) was last changed on
+October 28, 2026. We may occasionally make changes to the Policy. If we do, we shall notify either by sending you an e-mail or sending you a notification through our mobile application (“App”).
+Please make sure to read such notices carefully.
+We hold the sincere belief that you should always know what data we collect from you, the purposes for which such data is used, and that you should have the ability to make informed decisions about what data you want to share with us.
+This is why we want to be fully transparent about: (i) how and why we collect, store, share and use your personal data through the various capacities in which you interact with us; and (ii) the rights that you have to determine the parameters of this interaction.
+While we would strongly advise you to read the Policy in full, the following summary will give you a snapshot of the salient points covered herein:
+This Policy details the critical aspects governing your personal data relationship with ‘HealthifyMe’ which is owned and operated by
+Healthifyme Wellness Private Limited, a company incorporated under the laws of India, and having its registered office at No. 30, 80 Feet
+Road, HAL 3rd Stage, Indiranagar, Bangalore- 560 075,
+Karnataka, India;
+Your personal data relationship with HealthifyMe varies based on the capacity in which you interact with us/avail of our products and services (“Services”). You could be: (i) a visitor to https://www.healthifyme.com
+(“Website”) or any pages thereof
+(“Visitor”); or (ii) a person who has an account with
+HealthifyMe to avail our Services (“Registered
+User”);
+Based on whether you are a Visitor or Registered User, the type of data we collect and the purpose for which we use it will differ and this Policy details such variations;
+This Policy applies to all the Services provided by HealthifyMe through the Website, App or any other associated website of
+HealthifyMe;
+This Policy is a part of and should be read in conjunction with our
+Terms of Use; and
+This Policy will clarify the rights available to you vis-à-vis the personal data you share with us.
+This Policy explains how we may anonymise and de-identify the data we collect (including Food Photos, food logs and health metrics) and how we license or share such de-identified data with third parties, including for commercial purposes (see Section 4).
+If you have any queries or concerns with this Policy, please contact our
+Grievance Officer. If you do not agree with the Policy, we would advise you to not visit/use the Website or the App.
+1. INFORMATION WE COLLECT AND HOW WE USE IT
+TYPE OF USER
+VISITOR/UNREGISTERED USER
+REGISTERED USER
+WHAT DATA WE MAY COLLECT
+Your IP Address;
+Your location;
+How you behave on the Website, (what pages you land on, how much time you spend, etc.);
+What device you use to access the Website and its details
+(model, operating system, etc.);
+Cookies and web beacon data; and/or
+photos containing food items ("Food Photos”) that you upload through our [Snap feature];
+Your name, age, gender, phone number, e-mail address, mailing address;
+Your height, weight;
+Your lifestyle, food preferences, medical conditions (if any), health goals or other fitness regimes;
+Your ethnicity, genetics, health or sexual orientation;
+Username or other relevant unique identifier;
+How you behave on the Website, (what pages you land on, how much time you spend, etc.);
+Credit card/debit card/other payment mode information to facilitate payments for our Services;
+Your IP Address;
+Your location unless you deactivate location services in the relevant section of the Website/App;
+How you behave in the relevant product environment and use the features;
+What device you use to access the Website/App and its details (model, operating system, etc.);
+Cookies and web beacon data.;
+Food Photos in case the ‘auto-snap’ feature is enabled on the App; and
+All health data through the integration with Google Health
+Connect, including your heart rate, number of steps taken,etc.
+HOW AND WHY WE USE IT
+We use this information to analyse and identify your behaviour and enhance the interactions you have with the Website.
+If you submit your details and give us your consent, we may use your data to send you e-mails/newsletters, re-target
+HealthifyMe advertisements or re-market our Services using services from third-parties like Facebook and Google.
+The Food Photos will be collected, stored and processed in terms of Sections 2 and 4 below.
+We collect this data in order to help you register for and facilitate provision of our Services.
+We use this data to show age appropriate content and advertisements.
+We use this data to track your nutrition, weight and fitness regimes.
+We use the data from the device you access our Website/App to identify the login information of multiple users from the same device.
+We use this data to prepare a specific diet plan and training regime for you.
+We use this data to enable you to make payments for our
+Services. We use a third-party service provider to manage payment processing. This service provider is not permitted to store, retain, or use information you provide except for the sole purpose of payment processing on our behalf
+We use this data for processing your requests, enquiries and complaints, customer services and related activities.
+We use this data to communicate about existing or new offers, content, advertisements, surveys, key policies or other administrative information.
+We also use this data to provide you with informative features and services that are developed by us from time to time.
+We also use this data for providing, testing, improving, or recommending the Services.
+We also use this data for analytics and reviews to improve the
+Services.
+We also use this data to provide support to law enforcement agencies or in connection with an investigation on matters related to public safety, as permitted by law or anti-fraud activities/systems.
+If you give us your consent, we may send you newsletters and emails to market other products and services we may provide.
+The Food Photos will be collected, stored and processed in terms of Sections 2 and 4 below
+We use your health data collected through the integration with
+Google Health Connect to provide personalized insights and recommendations to help you improve your well-being and access relevant health-related offerings through our App.
+We may de-identify or anonymise this data (including Food
+Photos, food logs and health metrics) and use, license or share the resulting De-identified Data with third parties for research, analytics, product development and other commercial purposes, in terms of Section 4 below. Data received through
+Google Health Connect, Google APIs or Apple HealthKit is excluded, as set out in Section 4.
+2. SPECIAL CATEGORIES OF DATA
+PERSONAL DATA: We may collect and process ‘special categories of personal data’ such as ethnic origin, genetics, health or sexual orientation, which are considered sensitive. We use this special category of personal data, for example to provide specialized diet plan and exercise routines and to create De-identified Data for the purposes described in Section 4 below. We require your explicit consent to collect and process special categories of personal data. You may refuse or revoke your consent at any time, please see the section about 'Your
+Rights & Preferences As A Data Subject In The EU' below. A limited number of our personnel will have access to special categories of personal data provided by you in identifiable form. We do not share special categories of personal data with third parties in a form that identifies you, other than with service providers acting on our behalf under Section 11 or as required under Section 14.
+FOOD PHOTOS - SNAP:
+With your prior consent, the following activities may be undertaken with respect to your Food Photos:
+FILTERING: The Food Photos will be analyzed on your device (i.e., without storing them on our servers) to check the type of data contained therein. Using our technology, we will, to the extent possible, blur any and all contents other than food.
+STORAGE: Thereafter, such Food Photos will be stored in our servers to help you track your nutrition and achieve your health goals. When you give us permission to access your photo gallery, we will only collect and store the Food Photos you choose to track on our App. We will not upload any other photos or data from your device. To provide more nuance, we would like to clarify that the decision to classify photos as food or non-food is made by algorithms, not through human review.
+Furthermore, this algorithm operates solely on the device, and no photo is transferred to our server unless the algorithm determines that it is a food photo. It is important to understand that the algorithm may occasionally misclassify non-food photos as food photos.
+While we are constantly reviewing and improving our code to reduce such occurrences, there is still a chance that your photo may be uploaded even if it is not a food photo. If you are registered with us and intend to use the ‘auto-snap’ feature, please note that you can decide if we can access the photos in your gallery, and we're open about how we use them.
+UTILIZATION. We analyse the Food Photos you choose to track using our proprietary technology to determine the nutritional content of your meals. We do not share your Food Photos with third parties in a form that identifies you, other than with service providers acting on our behalf as described in Section 11 (including our AI service providers). We may de-identify your Food Photos (including by removing image metadata such as location and device information, and by blurring or cropping faces, people, documents and other non-food content) and use, license or share such de-identified Food Photos and associated nutritional data with third parties in terms of Section 4 below.
+DATA SECURITY: We take the security of the Food Photos seriously and have implemented industry-standard security measures to protect such data from unauthorized access or disclosure. All data is encrypted and stored on secure servers that are regularly monitored and updated.
+DATA RETENTION: We may keep your Food Photos as needed, then delete them. You could choose to remove them manually if so desired.
+De-identified Food Photos and data derived from them may be retained and used in terms of Section 4 below.
+CONSENT: If no consent is provided by you, we will not analyze or collect any Food Photos. You will still be able to avail of the other functionalities of our App.
+3. WHAT ARE THE COOKIES AND WEB BEACONS REFERRED TO ABOVE?
+TYPE OF FILE
+COOKIES
+WEB BEACON
+WHAT THEY DO
+Cookies are text files which are sent from our server and downloaded to your device when you visit our Website.
+They are useful because they allow us to recognize your device when you return. You can disable them through your browser should you so wish.
+We use cookies to see which parts of our Website are used by
+Registered Users/Visitors and to record the number of visits to our Website.
+You can find more information about cookies at:
+www.allaboutcookies.org
+Web beacon (also known as Clear GIF, Web Bugs or Pixel Tag) is a tiny picture file embedded on the Website/App that tracks your behaviour and navigation. It is similar to a cookie in what it does, but it does not get downloaded on to your device.
+We use web beacons to manage cookies, record visits, and to learn marketing metrics. We also use web beacons to track and monitor email opening rates as well as link clicks.
+You can find more information about web beacons at:
+http://www.allaboutcookies.org/faqs/beacons.html
+WHAT THEY WON’T DO
+Contain any executable software, malicious code or virus.
+Usually, browsers have default setting to accept cookies until you change your browser settings. You can choose to reject and remove cookies from our Website by changing your browser settings. If you reject or remove our cookies, it could affect how our Website works.
+FOR THE AVOIDANCE OF ANY DOUBT, WE SHOULD CLARIFY THAT IN THE EVENT WE
+ANONYMIZE, AGGREGATE OR DE-IDENTIFY INFORMATION COLLECTED FROM YOU
+(WHETHER OR NOT SUCH INFORMATION IS ALSO AGGREGATED) IN ACCORDANCE WITH
+SECTION 4 BELOW, WE WILL BE ENTITLED TO USE, SHARE AND LICENSE SUCH
+ANONYMIZED OR DE-IDENTIFIED DATA, INCLUDING FOR COMMERCIAL PURPOSES,
+WITHOUT ANY RESTRICTIONS OTHER THAN THOSE SET OUT IN SECTION 4 AND UNDER
+APPLICABLE LAW.
+4. ANONYMISATION, DE-IDENTIFICATION AND LICENSING OF DATA
+(a) We may anonymise or de-identify the data we collect from you and use the resulting data (“De-identified Data”) for our own purposes, and share or license De-identified Data with or to third parties, as described in this Section 4. “De-identified Data” means data which has been processed so that it does not identify you and cannot reasonably be used, alone or in combination with other information reasonably available to the recipient, to identify you.
+(b) De-identified Data may be derived from any category of data described in this Policy, including Food Photos, food logs and nutrition data, health metrics (such as weight, BMI, body composition, blood biomarkers, glucose and CGM readings), activity and wearable device data, demographic information (such as age range, sex, height and general geographic region), medical conditions, health goals and App usage data. Data received through Google Health Connect, Google APIs,
+Apple HealthKit or any other platform whose terms restrict such use is excluded from this Section 4 and is handled only as permitted by the relevant platform terms (see Section 13).
+(c) Before any De-identified Data is shared or licensed, we apply technical and organisational measures appropriate to the nature of the data and the risk of re-identification. These include: removing direct identifiers (such as name, phone number, e-mail address, username and device identifiers) and replacing them with random codes; removing metadata from Food Photos and blurring or cropping faces, people and any non-food content; generalising or suppressing indirect identifiers (for example, by converting dates of birth to age ranges, precise locations to broader regions and exact timestamps to relative times); aggregating data or applying minimum group sizes where appropriate; and assessing the risk of re-identification before each data set is released. We keep any information that could be used to reverse the de-identification separately and securely, and do not provide it to any recipient of
+De-identified Data.
+(d) We may share or license De-identified Data, with or without charging a fee, to third parties including technology companies, research institutions, healthcare and wellness businesses and other commercial partners, within or outside India, for purposes including scientific and commercial research, analytics, developing and training algorithms and artificial intelligence models, product and service development, and generating insights and reports. These recipients may use De-identified
+Data for their own purposes.
+(e) We create and handle De-identified Data in accordance with applicable law. Data that has been anonymised so that it no longer relates to an identifiable individual is not personal data; we nevertheless continue to apply the safeguards described in this Section
+4 to it.
+(f) We may also use De-identified Data in aggregate form for scientific publications, presentations and reports, including analysis of trends, user behaviour and other patterns, while maintaining user anonymity.
+(g) We will not attempt to re-identify any individual from De-identified
+Data and will contractuaqlly prohibit third parties who receive
+De-identified Data from doing so. If any De-identified Data is re-identified or becomes capable of identifying you, we will treat it as personal data under this Privacy Policy.
+5. YOUR RIGHTS & PREFERENCES AS A DATA SUBJECT IN THE EU
+It might have come to your attention that in the European Union (EU) a law called the General Data Protection Regulation (GDPR). The GDPR gives certain rights to individuals who are EU data subjects, in relation to their personal data.
+Subject to the GDPR and applicable law’s limitations, the rights afforded to you if you are an EU data subject are:
+RIGHT TO BE INFORMED
+You have a right to be informed about the manner in which any of your personal data is collected or used which we have endeavoured to do by way of this Policy.
+RIGHT OF ACCESS
+You have a right to access the personal data you have provided by requesting us to provide you with the same.
+RIGHT TO RECTIFICATION
+You have a right to request us to amend or update your personal data if it is inaccurate or incomplete.
+RIGHT TO ERASURE
+You have a right to request us to delete your personal data.
+RIGHT TO RESTRICT
+You have a right to request us to temporarily or permanently stop processing all or some of your personal data.
+RIGHT TO OBJECT
+You have a right, at any time, to object to our processing of your personal data under certain circumstances. You have an absolute right to object to us processing your personal data for the purposes of direct marketing.
+RIGHT TO DATA PORTABILITY
+You have a right to request us to provide you with a copy of your personal data in electronic format and you can transmit that personal data for using another third-party’s product/service.
+RIGHT NOT TO BE SUBJECT TO AUTOMATED DECISION-MAKING
+You have a right to not be subject to a decision based solely on automated decision making, including profiling.
+In case you want to exercise the rights set out above you can contact our Grievance Officer whose details are set out in Section 17 below.
+The data provided by you as a Visitor, or when you sign up as a
+Registered User for our Services will be processed by us for the purpose of rendering Services to you or in order to take steps prior to rendering such Services, at your request. Where such data is not being used by us to render Services to you, we shall explicitly seek your consent for using the same. You can choose to withdraw this consent at any time by writing to us at mailsupport@healthifyme.com
+Additionally, we may process your data to serve legitimate interests.
+Accordingly, the grounds on which we can engage in processing are as follows:
+NATURE OF DATA
+GROUNDS
+Visitor Data
+Consent;
+Performance of a Contract; and
+Legitimate Interest.
+Account Registration Data
+Performance of a Contract; and
+Legitimate Interest.
+Special Categories of Personal Data
+Consent; and
+Performance of a Contract.
+Payment Data
+Legitimate Interest; and
+Performance of a Contract; and
+Compliance with applicable laws.
+Service Usage Data
+Performance of a Contract; and
+Legitimate Interest.
+Data for Marketing our Services
+Consent; and
+Legitimate Interest.
+Personal Stories
+Consent.
+Data used to create De-identified Data (Section 4)
+Consent; and
+Legitimate Interest (where permitted under applicable law).
+If you believe we have used your personal data in violation of the rights above or have not responded to your objections, you may lodge a complaint with your local supervisory authority.
+6. PUBLISHED CONTENT
+Any success stories, comments, messages, blogs, scribbles etc. posted/ uploaded/ conveyed/ communicated by you on the public sections of the
+Website/App becomes published content. We may publish such published content on our Website/App so long as you consent. You may request that such published content be taken down at any time and we shall remove such published content. However, we are not responsible for any actions taken by third-parties with respect to such published content.
+7. INFORMATION WE GET FROM OTHERS
+We may receive data about you from other sources i.e., expert calls, smart watch, surveys, and such data may be added to our Website/App from time to time. Such data may include your behaviour towards various content posted on our Website/App from other sources. We use the data collected from other sources to prepare a specific diet plan and training regime for you. We also use this data for providing, testing, improving, or recommending the Services.
+8. RETENTION OF PERSONAL INFORMATION
+We will store any personal data we collect from you as long as it is necessary in order to facilitate your use of the Services and for ancillary legitimate and essential business purposes – these include, without limitation, for improving our Services, attending to technical issues, and dealing with disputes. De-identified Data may be retained for as long as necessary for the purposes described in Section 4.
+Your personal data will primarily be stored in electronic form. We may enter into agreement with third parties to collect, store, process your personal data but under full compliance with applicable laws. In the event, you have any telephonic interactions with our customer representatives, the call data is recorded and stored on the Amazon Web
+Services (AWS) for training and quality purposes.
+We may need to retain your personal data even if you seek deletion thereof, if it is needed to comply with our legal obligations, resolve disputes and enforce our agreements.
+If you are a Registered User, please be advised that after you terminate your usage of a Service, we may, unless legally prohibited, delete all data provided or collected by you from our servers. Deletion of your personal data will not affect De-identified Data that has already been created, as such data no longer identifies you.
+9. TRACKING BY OUR ADVERTISEMENT PARTNERS
+Upon receiving your specific consent, we may share the data we collect from cookies or web beacons with our advertisement partners to track your visits, establish your non-personal identity and present you with targeted advertisements about our Services.
+10. COMPLIANCE WITH CHILDREN’S ONLINE PRIVACY PROTECTION ACT
+As a business service, we neither knowingly collect or store nor use any personal data of any child. Children under the age of 18 (or such other minimum age prescribed under law of the relevant territory) a should seek the consent of their parents before providing any information about themselves, their parents, or other family members on our Website/App.
+11. TRANSFER OF INFORMATION
+In the ordinary course of business, we may employ other companies and people to assist us in providing certain components of our Services in compliance with the provisions of this Policy. To do so, we may need to share your data with them.
+The sharing described in this Section 11 relates to service providers that process data on our behalf. It is separate from the licensing and sharing of De-identified Data with third parties for their own purposes, which is governed by Section 4.
+Where applicable – if the entities to which these transfers are effected are not situated in countries deemed ‘adequate’ by the European
+Commission or are not registered under the EU-US Privacy Shield framework, we shall enter into appropriate Data Protection Addendums with the transferee parties that comprehensively protect your data. We shall also put in place industry-standard technical and organizational measures (including robust data handling policies) to ensure that such transfers are completed in accordance with applicable laws.
+Some of the examples of where we may sub-contract processing activities to third parties include—record keeping, data analysis, marketing assistance, processing payments, and providing customer service.
+HealthifyMe uses artificial intelligence (“AI”) technologies, including third-party AI service providers, to power certain features within the
+App, including but not limited to nutrition analysis, meal recognition, health insights, coaching assistance, chat functionality, and personalized recommendations.
+11.1 Data Sent to AI Service Providers
+When you use AI-powered features, the following categories of data may be transmitted securely to our third-party AI processing providers:
+Text inputs you submit (e.g., chat messages, queries)
+Meal photos
+Selected health and fitness data necessary to generate insights (e.g., weight, goals, logged nutrition data, CGM data)
+Limited device and usage metadata required to process your request.
+We only transmit the data necessary to provide the requested functionality. We do not transmit personal identifiable user information.
+11.2 Purpose of Processing
+Your data is transmitted to third-party AI providers solely for the purpose of:
+Generating personalized nutrition, fitness, and wellness insights
+Analyzing meal images for nutritional estimation
+Responding to user queries and providing coaching assistance
+Improving feature accuracy and user experience
+AI-generated outputs are provided for informational purposes only and are not medical advice, diagnosis, or treatment.
+11.3 Third-Party AI Providers and Data Protection
+We share data with trusted third-party AI service providers that act as our data processors. These providers:
+Process data solely on our behalf and according to our instructions
+Are contractually required to provide privacy and security protections equal to or greater than those described in this Privacy Policy
+Are not permitted to use your personal data for independent marketing purposes
+HealthifyMe does not sell or license your personal data, including your health data, in a form that identifies you. We may license De-identified
+Data to third parties, including for a fee, only as described in Section
+4. The restrictions in this Section 11.3 apply to our AI service providers, Recipients of De-identified Data are governed by Section 4.
+12. THIRD PARTY LINKS
+We may display links to third-party websites or applications on our
+Website or App for advertising or providing you with relevant content.
+We will not be responsible for such third-party websites or applications if you choose to access them. If you provide any data to such website/application, please ensure you read their policies given that you will no longer be bound by this Policy in doing so.
+We may receive data whenever you visit a third-party link through our
+Website/App which includes the date and time of your visit to the third-party website, the web address or URL, technical information about the IP address, browser and the operating system you use and, if you are logged into HealthifyMe, your username.
+13. INTEGRATION WITH GOOGLE – LIMITED USE POLICY
+We have integrated the App with services provided by Google to: (a)
+enable you to sign in to the App using your existing Gmail ID; and/or
+(b) provide insights and analysis of your health. To this end, please note that any collection, storage, use and/or transfer of your data that is received from:
+Google API will, at all times, adhere to
+Google API Services User DataPolicy, including the limited use requirements prescribed therein; and
+Google Health Connect will, at all times, adhere to the Health Connect
+Permissions Policy, including the limited use requirements prescribed therein.
+To summarize, HealthifyMe's use and transfer to any other app of information received from Google APIs will adhere to the
+Google API Services User Data Policy, including the concerned Limited Use requirements.
+Data received from Google APIs or Google Health Connect will not be used to create De-identified Data for licensing or sharing with third parties under Section 4, and will not be sold or transferred to third parties except as permitted under the applicable Google policies.
+14. COMPELLED DISCLOSURE
+In addition to the purposes set out in the Policy, we may disclose any data we collected or processed from you if it is required:
+under applicable law or to respond to a legal process, such as a search warrant, court order, or subpoena;
+to protect our safety, your safety or the safety of others or in the legitimate interest of any party in the context of national security, law enforcement, litigation, criminal investigation or to prevent death or imminent bodily harm;
+to investigate fraud, credit risk or violation of our Terms of Use;
+in connection with legal proceedings brought against HealthifyMe, its officers, employees, affiliates, customers or vendors;
+to establish, exercise, protect, defend and enforce our legal rights;
+or
+when we do a business deal or negotiate a business deal, or our assets are merged or acquired by the other business entity, or during restructuring of business or re-organization, we may have to share information provided by you with the other business entities.
+15. SECURITY OF YOUR PERSONAL INFORMATION
+We implement industry-standard technical and organizational measures by using a variety of security technologies and procedures to help protect your data from unauthorized access, use, loss, destruction or disclosure. When we collect particularly sensitive data (such as a credit card number or your geo-location), it is encrypted using industry-standard cryptographic techniques including but not limited to
+PBKDF2, AES256, TLS1.2 & SHA256.
+The collection, storage, usage, and sharing of your data by the Company shall be in compliance with the Information Technology (Reasonable
+Security Practices and Procedures and Sensitive Personal Data or
+Information) Rules, 2011, Digital Personal Data Protection Act, 2023,
+Digital Personal Data Protection Rules, 2025 and other applicable laws.
+Your password is your first line of defence once you set up a
+HealthifyMe account, we recommend that you set a strong password which you never share with anyone.
+We have taken appropriate steps for the security and protection of all our digital platforms including internal applications, however, we shall not be responsible for any breach of security or the disclosure of personal data for reasons outside our control, such as hacking, social engineering, cyber terrorism, espionage by third parties, or any events by way of force majeure such as sabotage, fire, flood, explosion, acts of God, civil commotion, strikes or industrial action of any kind, riots, insurrection, war or acts of government.
+16. ACCESS, CORRECTION & DELETION
+You may request access, correction or updation, and deletion of the data by contacting support@healthifyme.com You may note that deletion of certain data or withdrawal of consent may lead to cancellation of your registration with us or your access to our
+Services.
+Based on technical feasibility, we will provide you with access to all your personal and sensitive personal data that we maintain about you. We will perform verification before providing you access to this data.
+You may opt out of our marketing emails by clicking on the ‘opt-out’ link provided in the emails. However, we may still send you non-marketing emails about your accounts or any other transactions with you.
+17. GRIEVANCE OFFICER
+Name
+Madhurima Aggarwal
+ADDRESS:
+No. 30, 80 Feet Road, HAL 3rd Stage, Indiranagar,
+Bangalore- 560 075, Karnataka, India
+TELEPHONE:
++91 63664 40989
+EMAIL:
+complaints@healthifyme.com

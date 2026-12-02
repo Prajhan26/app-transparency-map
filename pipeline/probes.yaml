@@ -1,0 +1,45 @@
+# Example sentences per data type, used to find candidate sentences in policies.
+# These are OUR wording. They are not labels. A person confirms every real label.
+# Keep 4-8 clear, varied examples per type. Avoid negations here (probes are positives).
+
+location:
+  - "We collect your precise location using GPS."
+  - "We may access your approximate location from your IP address or network."
+  - "Location data is collected to show nearby options and for delivery."
+contacts:
+  - "We access your address book and contact list."
+  - "With your permission we collect the contacts stored on your device."
+sms:
+  - "We read SMS messages on your device to verify one-time passwords."
+  - "We access your text messages to auto-read OTPs."
+call_logs:
+  - "We collect your call log and call history."
+  - "Information about calls you make and receive may be collected."
+installed_apps:
+  - "We collect the list of applications installed on your device."
+  - "We may gather information about other apps installed on your phone."
+  - "Device inventory, including installed packages, may be used for fraud prevention."
+photos_files:
+  - "We access photos, media and files stored on your device."
+  - "We collect images and documents you upload from your gallery."
+mic_camera:
+  - "We access your device camera and microphone."
+  - "We may record audio or capture images through your device."
+notifications:
+  - "We access the notifications shown on your device."
+  - "We read notification content to provide our services."
+device_ids:
+  - "We collect device identifiers such as the advertising ID and IMEI."
+  - "We collect your device model, operating system and unique device identifiers."
+financial:
+  - "We collect your bank account number and payment card details."
+  - "We collect credit information and income details to assess loan eligibility."
+usage:
+  - "We collect information about how you use our app, including screens viewed and features used."
+  - "We track your in-app activity and browsing behaviour."
+shared_partners:
+  - "We share your personal information with third-party advertising partners."
+  - "We may disclose your data to partners, affiliates and service providers for marketing."
+kept_after_delete:
+  - "We retain your information after you close your account as required by law."
+  - "Even after account deletion we may keep certain data for a period of time."

@@ -1,0 +1,12 @@
+174 call_logs YES
+174 location YES
+255 location YES
+255 sms YES
+255 device_ids YES
+255 mic_camera YES
+293 sms YES
+293 mic_camera YES
+293 device_ids YES
+302 device_ids YES
+90 device_ids YES
+266 device_ids YES

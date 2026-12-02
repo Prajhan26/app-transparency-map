@@ -1,0 +1,2166 @@
+{
+ "meta": {
+  "FAKE_DATA": "Every app, sentence and number in this file is invented for UI building. Do not publish.",
+  "generated_on": "2026-12-02",
+  "n_apps": 16,
+  "models": {
+   "embed": "hobbylm-embed-140m",
+   "checker": "hobbylm-1b"
+  },
+  "reviewed": {
+   "checked_by_person": 0,
+   "total_facts": 0
+  },
+  "tracker_list": "Exodus Privacy (version TBD)"
+ },
+ "data_types": [
+  {
+   "id": "location",
+   "label": "Your location",
+   "icon": "📍"
+  },
+  {
+   "id": "contacts",
+   "label": "Your contacts",
+   "icon": "👥"
+  },
+  {
+   "id": "sms",
+   "label": "Your SMS",
+   "icon": "💬"
+  },
+  {
+   "id": "call_logs",
+   "label": "Your call history",
+   "icon": "📞"
+  },
+  {
+   "id": "installed_apps",
+   "label": "Your other apps",
+   "icon": "📱"
+  },
+  {
+   "id": "photos_files",
+   "label": "Your photos & files",
+   "icon": "🖼"
+  },
+  {
+   "id": "mic_camera",
+   "label": "Your mic & camera",
+   "icon": "🎙"
+  },
+  {
+   "id": "notifications",
+   "label": "Your notifications",
+   "icon": "🔔"
+  },
+  {
+   "id": "device_ids",
+   "label": "Your device IDs",
+   "icon": "🆔"
+  },
+  {
+   "id": "financial",
+   "label": "Your financial info",
+   "icon": "💰"
+  },
+  {
+   "id": "usage",
+   "label": "What you do in apps",
+   "icon": "🧭"
+  },
+  {
+   "id": "shared_partners",
+   "label": "Shared with partners / advertisers",
+   "icon": "🤝"
+  },
+  {
+   "id": "kept_after_delete",
+   "label": "Kept after you delete your account",
+   "icon": "⏳"
+  }
+ ],
+ "apps": [
+  {
+   "package": "fake.demo.app01",
+   "name": "Demo App 1 (FAKE)",
+   "group": "Food delivery",
+   "peers": [
+    "fake.demo.app09"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 1."
+    },
+    "contacts": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 1."
+    },
+    "call_logs": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 1."
+    },
+    "installed_apps": {
+     "answer": "NO",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 1."
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 1."
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 1."
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 1."
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 1."
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 1."
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "NO",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 1."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "device_ids"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app02",
+   "name": "Demo App 2 (FAKE)",
+   "group": "Payments",
+   "peers": [
+    "fake.demo.app10"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "failed"
+   },
+   "says": {
+    "location": {
+     "answer": "NO",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 2."
+    },
+    "contacts": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "NO",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 2."
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 2."
+    },
+    "photos_files": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 2."
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 2."
+    },
+    "financial": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about financial for demo app 2."
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 2."
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 3,
+     "peers_total": 10
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "photos_files",
+     "sms"
+    ],
+    "checks_for_apps": {
+     "total": 4,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 1
+      },
+      {
+       "category": "Trading / investing",
+       "count": 1
+      },
+      {
+       "category": "Loans / credit",
+       "count": 0
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 0
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 0
+      },
+      {
+       "category": "Shopping",
+       "count": 0
+      },
+      {
+       "category": "Social",
+       "count": 0
+      },
+      {
+       "category": "Other",
+       "count": 2
+      }
+     ],
+     "uncategorised": 6,
+     "relatedness": "expected"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "crash reporting"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app03",
+   "name": "Demo App 3 (FAKE)",
+   "group": "Loans",
+   "peers": [
+    "fake.demo.app11"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "NO",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 3."
+    },
+    "contacts": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 3."
+    },
+    "sms": {
+     "answer": "NO",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about sms for demo app 3."
+    },
+    "call_logs": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "installed_apps": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 4,
+     "peers_total": 10
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 3."
+    },
+    "notifications": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "device_ids": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    },
+    "financial": {
+     "answer": "YES",
+     "peers_yes": 6,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about financial for demo app 3."
+    },
+    "usage": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 5,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 3."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "call_logs",
+     "mic_camera",
+     "device_ids",
+     "notifications",
+     "usage",
+     "location"
+    ],
+    "checks_for_apps": {
+     "total": 57,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 3
+      },
+      {
+       "category": "Trading / investing",
+       "count": 15
+      },
+      {
+       "category": "Loans / credit",
+       "count": 0
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 3
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 12
+      },
+      {
+       "category": "Shopping",
+       "count": 4
+      },
+      {
+       "category": "Social",
+       "count": 1
+      },
+      {
+       "category": "Other",
+       "count": 19
+      }
+     ],
+     "uncategorised": 7,
+     "relatedness": "mixed"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 4",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 5",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 6",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 7",
+      "category": "analytics"
+     }
+    ]
+   },
+   "mismatches": [
+    {
+     "data_type": "installed_apps",
+     "says": "NO",
+     "built": "checks for 57 apps",
+     "publish": false
+    }
+   ]
+  },
+  {
+   "package": "fake.demo.app04",
+   "name": "Demo App 4 (FAKE)",
+   "group": "Dating",
+   "peers": [
+    "fake.demo.app12"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "UNCLEAR",
+     "peers_yes": 6,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 4."
+    },
+    "contacts": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 4."
+    },
+    "photos_files": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 4."
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 4."
+    },
+    "financial": {
+     "answer": "NO",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about financial for demo app 4."
+    },
+    "usage": {
+     "answer": "UNCLEAR",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 4."
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 4."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "call_logs"
+    ],
+    "checks_for_apps": {
+     "total": 18,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 3
+      },
+      {
+       "category": "Trading / investing",
+       "count": 3
+      },
+      {
+       "category": "Loans / credit",
+       "count": 3
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 0
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 3
+      },
+      {
+       "category": "Shopping",
+       "count": 2
+      },
+      {
+       "category": "Social",
+       "count": 1
+      },
+      {
+       "category": "Other",
+       "count": 3
+      }
+     ],
+     "uncategorised": 3,
+     "relatedness": "mixed"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "analytics"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app05",
+   "name": "Demo App 5 (FAKE)",
+   "group": "Trading",
+   "peers": [
+    "fake.demo.app13"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "NO",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 5."
+    },
+    "sms": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about sms for demo app 5."
+    },
+    "call_logs": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "photos_files": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 5."
+    },
+    "notifications": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 5."
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 5."
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about shared partners for demo app 5."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "photos_files",
+     "installed_apps",
+     "notifications",
+     "mic_camera",
+     "usage",
+     "contacts"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app06",
+   "name": "Demo App 6 (FAKE)",
+   "group": "Shopping",
+   "peers": [
+    "fake.demo.app14"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "UNCLEAR",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 6."
+    },
+    "contacts": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 4,
+     "peers_total": 10
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "UNCLEAR",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 6."
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 6."
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 6."
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 6."
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 6."
+    },
+    "device_ids": {
+     "answer": "NO",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 6."
+    },
+    "financial": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 6,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 3,
+     "peers_total": 10
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about shared partners for demo app 6."
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 6."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "notifications",
+     "installed_apps",
+     "call_logs"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 4",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 5",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 6",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app07",
+   "name": "Demo App 7 (FAKE)",
+   "group": "Gaming",
+   "peers": [
+    "fake.demo.app15"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 7."
+    },
+    "contacts": {
+     "answer": "YES",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 7."
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    },
+    "installed_apps": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 5,
+     "peers_total": 10
+    },
+    "photos_files": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "mic_camera": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "notifications": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 3,
+     "peers_total": 10
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 7."
+    },
+    "financial": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about financial for demo app 7."
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 6,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 7."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "sms",
+     "notifications",
+     "photos_files",
+     "contacts",
+     "installed_apps",
+     "device_ids"
+    ],
+    "checks_for_apps": {
+     "total": 312,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 20
+      },
+      {
+       "category": "Trading / investing",
+       "count": 21
+      },
+      {
+       "category": "Loans / credit",
+       "count": 16
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 3
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 19
+      },
+      {
+       "category": "Shopping",
+       "count": 75
+      },
+      {
+       "category": "Social",
+       "count": 29
+      },
+      {
+       "category": "Other",
+       "count": 129
+      }
+     ],
+     "uncategorised": 0,
+     "relatedness": "expected"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "crash reporting"
+     }
+    ]
+   },
+   "mismatches": [
+    {
+     "data_type": "installed_apps",
+     "says": "NO",
+     "built": "checks for 312 apps",
+     "publish": false
+    }
+   ]
+  },
+  {
+   "package": "fake.demo.app08",
+   "name": "Demo App 8 (FAKE)",
+   "group": "Ride hailing",
+   "peers": [
+    "fake.demo.app16"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "contacts": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 8."
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 3,
+     "peers_total": 10
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 8."
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 8."
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 8."
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 8."
+    },
+    "financial": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "UNCLEAR",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 8."
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about shared partners for demo app 8."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "device_ids",
+     "location",
+     "notifications",
+     "mic_camera",
+     "contacts"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app09",
+   "name": "Demo App 9 (FAKE)",
+   "group": "Food delivery",
+   "peers": [
+    "fake.demo.app01"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "failed"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 9."
+    },
+    "contacts": {
+     "answer": "NO",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 9."
+    },
+    "sms": {
+     "answer": "UNCLEAR",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about sms for demo app 9."
+    },
+    "call_logs": {
+     "answer": "NO",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 9."
+    },
+    "installed_apps": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 10
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 9."
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 9."
+    },
+    "financial": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 9."
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 9."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "sms",
+     "mic_camera",
+     "contacts",
+     "call_logs"
+    ],
+    "checks_for_apps": {
+     "total": 18,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 4
+      },
+      {
+       "category": "Trading / investing",
+       "count": 4
+      },
+      {
+       "category": "Loans / credit",
+       "count": 3
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 2
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 0
+      },
+      {
+       "category": "Shopping",
+       "count": 1
+      },
+      {
+       "category": "Social",
+       "count": 0
+      },
+      {
+       "category": "Other",
+       "count": 4
+      }
+     ],
+     "uncategorised": 5,
+     "relatedness": "expected"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app10",
+   "name": "Demo App 10 (FAKE)",
+   "group": "Payments",
+   "peers": [
+    "fake.demo.app02"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "UNCLEAR",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 10."
+    },
+    "contacts": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 5,
+     "peers_total": 10
+    },
+    "installed_apps": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 10."
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 10."
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 10."
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 6,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 10."
+    },
+    "financial": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 6,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 10."
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about shared partners for demo app 10."
+    },
+    "kept_after_delete": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 10
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "call_logs"
+    ],
+    "checks_for_apps": {
+     "total": 4,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 1
+      },
+      {
+       "category": "Trading / investing",
+       "count": 1
+      },
+      {
+       "category": "Loans / credit",
+       "count": 0
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 0
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 0
+      },
+      {
+       "category": "Shopping",
+       "count": 0
+      },
+      {
+       "category": "Social",
+       "count": 0
+      },
+      {
+       "category": "Other",
+       "count": 2
+      }
+     ],
+     "uncategorised": 1,
+     "relatedness": "mixed"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app11",
+   "name": "Demo App 11 (FAKE)",
+   "group": "Loans",
+   "peers": [
+    "fake.demo.app03"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 4,
+     "peers_total": 10
+    },
+    "contacts": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 11."
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 9,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 11."
+    },
+    "mic_camera": {
+     "answer": "UNCLEAR",
+     "peers_yes": 6,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 11."
+    },
+    "notifications": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 4,
+     "peers_total": 10
+    },
+    "device_ids": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "financial": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "NO",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 11."
+    },
+    "kept_after_delete": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "device_ids",
+     "mic_camera",
+     "installed_apps"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": []
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app12",
+   "name": "Demo App 12 (FAKE)",
+   "group": "Dating",
+   "peers": [
+    "fake.demo.app04"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 12."
+    },
+    "contacts": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "sms": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about sms for demo app 12."
+    },
+    "call_logs": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 12."
+    },
+    "installed_apps": {
+     "answer": "NO",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 12."
+    },
+    "photos_files": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 4,
+     "peers_total": 10
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 12."
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 12."
+    },
+    "device_ids": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 8,
+     "peers_total": 10
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 8,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 12."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "mic_camera",
+     "notifications",
+     "usage",
+     "installed_apps",
+     "sms",
+     "contacts"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 4",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app13",
+   "name": "Demo App 13 (FAKE)",
+   "group": "Trading",
+   "peers": [
+    "fake.demo.app05"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "thin"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 13."
+    },
+    "contacts": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "NO",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 13."
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 13."
+    },
+    "mic_camera": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 8,
+     "peers_total": 10
+    },
+    "notifications": {
+     "answer": "UNCLEAR",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 13."
+    },
+    "device_ids": {
+     "answer": "NO",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 13."
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 13."
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about shared partners for demo app 13."
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 13."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "photos_files"
+    ],
+    "checks_for_apps": {
+     "total": 57,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 10
+      },
+      {
+       "category": "Trading / investing",
+       "count": 7
+      },
+      {
+       "category": "Loans / credit",
+       "count": 0
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 4
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 3
+      },
+      {
+       "category": "Shopping",
+       "count": 5
+      },
+      {
+       "category": "Social",
+       "count": 2
+      },
+      {
+       "category": "Other",
+       "count": 26
+      }
+     ],
+     "uncategorised": 1,
+     "relatedness": "mixed"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": [
+    {
+     "data_type": "installed_apps",
+     "says": "NO",
+     "built": "checks for 57 apps",
+     "publish": false
+    }
+   ]
+  },
+  {
+   "package": "fake.demo.app14",
+   "name": "Demo App 14 (FAKE)",
+   "group": "Shopping",
+   "peers": [
+    "fake.demo.app06"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 14."
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "call_logs": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 14."
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 14."
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 14."
+    },
+    "notifications": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    },
+    "device_ids": {
+     "answer": "UNCLEAR",
+     "peers_yes": 9,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 14."
+    },
+    "financial": {
+     "answer": "YES",
+     "peers_yes": 5,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about financial for demo app 14."
+    },
+    "usage": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 2,
+     "peers_total": 10
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "device_ids",
+     "mic_camera",
+     "sms",
+     "installed_apps",
+     "usage",
+     "photos_files"
+    ],
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": []
+  },
+  {
+   "package": "fake.demo.app15",
+   "name": "Demo App 15 (FAKE)",
+   "group": "Gaming",
+   "peers": [
+    "fake.demo.app07"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "contacts": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 15."
+    },
+    "sms": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about sms for demo app 15."
+    },
+    "call_logs": {
+     "answer": "NO",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about call logs for demo app 15."
+    },
+    "installed_apps": {
+     "answer": "NO",
+     "peers_yes": 3,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 15."
+    },
+    "photos_files": {
+     "answer": "YES",
+     "peers_yes": 0,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 15."
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 15."
+    },
+    "notifications": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 8,
+     "peers_total": 10
+    },
+    "device_ids": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 10
+    },
+    "financial": {
+     "answer": "UNCLEAR",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about financial for demo app 15."
+    },
+    "usage": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 7,
+     "peers_total": 10
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about shared partners for demo app 15."
+    },
+    "kept_after_delete": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 3,
+     "peers_total": 10
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "notifications"
+    ],
+    "checks_for_apps": {
+     "total": 312,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 96
+      },
+      {
+       "category": "Trading / investing",
+       "count": 26
+      },
+      {
+       "category": "Loans / credit",
+       "count": 29
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 47
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 29
+      },
+      {
+       "category": "Shopping",
+       "count": 15
+      },
+      {
+       "category": "Social",
+       "count": 12
+      },
+      {
+       "category": "Other",
+       "count": 58
+      }
+     ],
+     "uncategorised": 0,
+     "relatedness": "unexpected"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "advertising"
+     }
+    ]
+   },
+   "mismatches": [
+    {
+     "data_type": "installed_apps",
+     "says": "NO",
+     "built": "checks for 312 apps",
+     "publish": false
+    }
+   ]
+  },
+  {
+   "package": "fake.demo.app16",
+   "name": "Demo App 16 (FAKE)",
+   "group": "Ride hailing",
+   "peers": [
+    "fake.demo.app08"
+   ],
+   "policy": {
+    "url": "https://example.com/privacy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "peers_yes": 4,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about location for demo app 16."
+    },
+    "contacts": {
+     "answer": "NO",
+     "peers_yes": 2,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about contacts for demo app 16."
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about installed apps for demo app 16."
+    },
+    "photos_files": {
+     "answer": "UNCLEAR",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about photos files for demo app 16."
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "peers_yes": 8,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about mic camera for demo app 16."
+    },
+    "notifications": {
+     "answer": "YES",
+     "peers_yes": 7,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about notifications for demo app 16."
+    },
+    "device_ids": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about device ids for demo app 16."
+    },
+    "financial": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 8,
+     "peers_total": 10
+    },
+    "usage": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about usage for demo app 16."
+    },
+    "shared_partners": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 10
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "peers_yes": 1,
+     "peers_total": 10,
+     "sentence": "[FAKE SAMPLE TEXT] Placeholder policy sentence about kept after delete for demo app 16."
+    }
+   },
+   "built": {
+    "version": "1.0.0",
+    "pulled_on": "2026-12-02",
+    "asks_for": [
+     "device_ids",
+     "installed_apps"
+    ],
+    "checks_for_apps": {
+     "total": 57,
+     "by_category": [
+      {
+       "category": "Dating",
+       "count": 14
+      },
+      {
+       "category": "Trading / investing",
+       "count": 4
+      },
+      {
+       "category": "Loans / credit",
+       "count": 6
+      },
+      {
+       "category": "Betting / gaming",
+       "count": 3
+      },
+      {
+       "category": "Payments / UPI",
+       "count": 3
+      },
+      {
+       "category": "Shopping",
+       "count": 1
+      },
+      {
+       "category": "Social",
+       "count": 1
+      },
+      {
+       "category": "Other",
+       "count": 25
+      }
+     ],
+     "uncategorised": 2,
+     "relatedness": "unexpected"
+    },
+    "trackers": [
+     {
+      "name": "Fake Tracker 0",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 1",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 2",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Fake Tracker 3",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 4",
+      "category": "advertising"
+     },
+     {
+      "name": "Fake Tracker 5",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 6",
+      "category": "analytics"
+     },
+     {
+      "name": "Fake Tracker 7",
+      "category": "analytics"
+     }
+    ]
+   },
+   "mismatches": [
+    {
+     "data_type": "installed_apps",
+     "says": "NO",
+     "built": "checks for 57 apps",
+     "publish": false
+    }
+   ]
+  }
+ ]
+}

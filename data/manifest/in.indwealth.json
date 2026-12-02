@@ -1,0 +1,87 @@
+{
+  "package": "in.indwealth",
+  "source": "exodus",
+  "report_url": "https://reports.exodus-privacy.eu.org/en/reports/in.indwealth/latest/",
+  "report_date": "2026-06-09",
+  "version_name": "9.6.3",
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.CAMERA",
+    "android.permission.CHANGE_NETWORK_STATE",
+    "android.permission.DETECT_SCREEN_CAPTURE",
+    "android.permission.DETECT_SCREEN_RECORDING",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.HIDE_OVERLAY_WINDOWS",
+    "android.permission.INTERNET",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.QUERY_ALL_PACKAGES",
+    "android.permission.READ_CALENDAR",
+    "android.permission.READ_CONTACTS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.READ_SMS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECEIVE_SMS",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.SEND_SMS",
+    "android.permission.USE_BIOMETRIC",
+    "android.permission.USE_FINGERPRINT",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK",
+    "android.permission.WRITE_CALENDAR",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+    "com.samsung.android.mapsagent.permission.READ_APP_INFO",
+    "in.indwealth.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "query_all_packages": true,
+  "queried_packages": [],
+  "services": {
+    "notification_listener": false,
+    "accessibility": false
+  },
+  "trackers": [
+    {
+      "name": "AppsFlyer",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Google CrashLytics",
+      "category": "crash reporting",
+      "source": "exodus"
+    },
+    {
+      "name": "Google Firebase Analytics",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "MixPanel",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "New Relic",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "OpenTelemetry (OpenCensus, OpenTracing)",
+      "category": "analytics",
+      "source": "exodus"
+    },
+    {
+      "name": "Sentry",
+      "category": "crash reporting",
+      "source": "exodus"
+    }
+  ]
+}

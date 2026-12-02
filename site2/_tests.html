@@ -1,0 +1,76 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="f" src="index.html?theme=light" style="width:1300px;height:1500px;border:0"></iframe>
+<iframe id="m" src="index.html?theme=light" style="width:390px;height:900px;border:0"></iframe>
+<pre id="o">running</pre>
+<script>
+const out=[]; let fails=0;
+const T=(name,ok,detail="")=>{ if(!ok) fails++; out.push(`${ok?"PASS":"FAIL"}  ${name}${detail?"  — "+detail:""}`); };
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const errs=[];
+f.addEventListener("load",()=>{ f.contentWindow.addEventListener("error",e=>errs.push(e.message)); });
+async function run(){
+  await wait(1500);
+  const w=f.contentWindow, d=f.contentDocument, $=s=>d.querySelector(s), $$=s=>[...d.querySelectorAll(s)];
+  const click=el=>el&&el.dispatchEvent(new w.MouseEvent("click",{bubbles:true}));
+  T("U1. Page loads with data and no script errors", $$("#groups .chip").length===30 && !errs.length, `${$$("#groups .chip").length} app chips, errors: ${errs.length}`);
+  click($("#none")); await wait(50);
+  T("U2. Clear removes all picks and shows the empty state", $("#count").textContent.startsWith("0 of 30") && $("#grid").textContent.includes("No apps selected"));
+  click($("#all")); await wait(50);
+  T("U3. Use all apps picks all 30", $("#count").textContent.startsWith("All 30"));
+  const q=$("#q"); q.value="zomato"; q.dispatchEvent(new w.Event("input")); await wait(50);
+  T("U4. Search shows matching apps", $$("#results .chip").length===1, `${$$("#results .chip").length} result for "zomato"`);
+  q.value=""; q.dispatchEvent(new w.Event("input")); await wait(50);
+  let stored=null; try{stored=JSON.parse(w.localStorage.getItem("atm-picks2"))}catch{}
+  T("U5. Picks are remembered on this device only (local storage)", Array.isArray(stored)&&stored.length===30);
+  const DD=await fetch("data.json").then(r=>r.json()); const Y=t=>DD.apps.filter(a=>a.says[t]?.answer==="YES").length;
+  const hero=$(".t-hero .val").textContent.trim();
+  T("U6. Hero number matches data", hero.startsWith(String(Y("installed_apps"))), hero);
+  T("U7. Number tiles and 13 bar rows are clickable", $$(".tile.drillable").length===7 && $$(".hrow").length===13, `${$$(".tile.drillable").length} tiles, ${$$(".hrow").length} rows`);
+  const drill=async k=>{ click($(`#grid [data-drill="${k}"]`)); await wait(80); };
+  await drill("t:shared_partners"); T("U8. 'Shared with partners' opens 22 apps with their sentences", $$("#drill .dr-row").length===Y("shared_partners") && $$("#drill q").length===Y("shared_partners"));
+  await drill("t:kept_after_delete"); T("U9. 'Kept after you delete' opens 13 apps", $$("#drill .dr-row").length===Y("kept_after_delete"));
+  await drill("t:sms"); T("U10. 'Your SMS' opens 9 apps", $$("#drill .dr-row").length===Y("sms"));
+  await drill("t:location"); T("U11. 'Your location' opens 17 apps", $$("#drill .dr-row").length===Y("location"));
+  await drill("t:installed_apps"); T("U12. 'Your other apps' opens 7 apps", $$("#drill .dr-row").length===Y("installed_apps"));
+  await drill("t:contacts"); T("U13. Bar row 'Contacts' opens 4 apps", $$("#drill .dr-row").length===Y("contacts"));
+  await drill("trackers"); const top=$("#drill .dr-row b")?.textContent;
+  T("U14. 'Trackers inside' ranks 29 apps, Dream11 first with 28 named trackers", $$("#drill .dr-row").length===29 && top==="Dream11" && $$("#drill .dr-row")[0].querySelectorAll(".dr-chips span").length===28, `first: ${top}`);
+  await drill("seeall"); T("U15. 'See every app' shows 4 cards", $$("#drill .seer").length===4);
+  click($("#drClose")); await wait(50); T("U16. Closing a panel works", $("#drill").innerHTML==="");
+  click($("#none")); await wait(30);
+  for (const p of ["com.tinder","net.one97.paytm","com.kreditbee.android"]) click($(`#groups .chip[data-p="${p}"]`));
+  await wait(60); await drill("seeall"); const seen=$$("#drill .seer .seen span").map(x=>x.textContent);
+  T("U17. With Tinder + Paytm + KreditBee ticked, Paytm's card lists Tinder and KreditBee", $$("#drill .seer").length===1 && seen.includes("Tinder") && seen.includes("KreditBee") && !seen.includes("Paytm"), seen.join(", "));
+  click($("#all")); await wait(80); click($("#drClose")); await wait(30);
+  const rows=$$("#mapt tbody tr[data-p]");
+  T("U18. Map has 30 app rows x 13 topics", rows.length===30 && rows.every(r=>r.querySelectorAll("td[data-t]").length===13));
+  T("U19. Map marks match the data (156 'can take', 4 'see every app')", $$("#mapt .mk.yes").length===DD.apps.reduce((n,a)=>n+Object.values(a.says).filter(e=>e.answer==="YES").length,0) && $$("#mapt .mk.sq").length===4, `${$$("#mapt .mk.yes").length} yes, ${$$("#mapt .mk.sq").length} see-all`);
+  const td=rows[0].querySelector('td[data-t="location"]'); td.dispatchEvent(new w.MouseEvent("mousemove",{bubbles:true,clientX:200,clientY:200})); await wait(150);
+  T("U20. Hovering a cell shows a tooltip with the answer", $("#tip").style.opacity==="1" && $("#tip").textContent.length>10, $("#tip").textContent.slice(0,60));
+  click(rows[0]); await wait(350);
+  T("U21. Tapping a row opens the app page with both columns", d.body.classList.contains("open") && $$("#drawer .cols > div").length===2 && $("#dTitle")?.textContent.length>0, $("#dTitle")?.textContent);
+  const links=$$("#drawer a[href^='http']");
+  T("U22. Outside links open in a new tab safely", links.length>0 && links.every(a=>a.target==="_blank" && a.rel.includes("noopener")), `${links.length} links`);
+  d.dispatchEvent(new w.KeyboardEvent("keydown",{key:"Escape"})); await wait(50);
+  T("U23. Escape closes the app page", !d.body.classList.contains("open"));
+  click($("#theme")); await wait(30); const th=d.documentElement.dataset.theme;
+  T("U24. Theme button switches light/dark", th==="dark", th); click($("#theme"));
+  const hosts=[...new Set(w.performance.getEntriesByType("resource").map(e=>new URL(e.name).host))];
+  T("U25. No requests except own data + Google Fonts (no analytics)", hosts.every(h=>h===location.host||h.endsWith("googleapis.com")||h.endsWith("gstatic.com")), hosts.join(", "));
+  const txt=d.body.innerText.toLowerCase();
+  const banned=["steal","spies","spying","tracking you","detected","exposed","checked by a person","fishy"].filter(x=>txt.includes(x));
+  T("U26. No banned wording on the page", !banned.length, banned.join(", "));
+  T("U29. Opening shows the told-vs-built count", /\d+ of \d+/.test($("#hkGap").textContent), $("#hkGap").textContent);
+  click($("#example")); await wait(300);
+  T("U30. The example opens Dream11's page", $("#dTitle")?.textContent==="Dream11"); d.dispatchEvent(new w.KeyboardEvent("keydown",{key:"Escape"})); await wait(50);
+  T("U27. Honesty notes are present", txt.includes("does not show what the app sends") || txt.includes("not what it sends"));
+  const md=m.contentDocument;
+  click($("#none")); await wait(40); click($("#popular .chip")); await wait(60);
+  T("U31. A popular quick pick adds that app to your picks and the tray", $("#count").textContent.startsWith("1 of 30") && $$("#tray .chip").length===1, $("#count").textContent);
+  click($("#all")); await wait(60);
+  T("U28. No sideways scroll on a 390px phone", md.documentElement.scrollWidth<=md.documentElement.clientWidth, `${md.documentElement.scrollWidth}/${md.documentElement.clientWidth}`);
+  out.push(`\n${fails? fails+" FAILED" : "ALL PAGE CHECKS PASSED"}`);
+  document.getElementById("o").textContent=out.join("\n");
+}
+window.onload=()=>run().catch(e=>{document.getElementById("o").textContent="HARNESS ERROR "+e.stack});
+</script>

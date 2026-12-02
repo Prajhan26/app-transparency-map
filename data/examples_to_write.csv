@@ -1,0 +1,4 @@
+sentence,answer,note
+"We may access your ___ to verify your identity.",YES,EXAMPLE - keep or delete
+"We do not collect or store your ___.",NO,EXAMPLE - keep or delete
+"We will send you updates by email and push notifications.",NOT_MENTIONED,EXAMPLE - no blank needed when unrelated

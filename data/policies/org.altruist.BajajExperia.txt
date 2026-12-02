@@ -1,0 +1,205 @@
+Who is covered by the Privacy Policy?
+This Privacy Policy outlines Bajaj Finance Limited’s approach to processing of Data.
+At Bajaj Finance Limited, we understand the significance of your personal data and process the same in a responsible manner. We urge you to go through this Privacy Policy attentively.
+This policy is applicable to all the existing customers, prospect customers and persons (“User” or “customer”) who visit the office/branch and/or any ‘Digital Property’ belonging to Bajaj Finance Limited (“BFL”) and its subsidiaries namely, Bajaj Housing Finance Limited (“BHFL”) and Bajaj Financial Securities Limited (“BFSL”), which offer financial services such as Secured & Unsecured loans, Deposits, Wallet product, third party Wealth Management products such as Insurance & Mutual funds, Stock broking service etc. (“Financial Services”). If you are below 18 years of age, you are expected to view our Digital property under the guidance of a natural parent/legal guardian.
+The reference made to (i) ‘BFL’ in this Policy shall mean and include both BHFL and BFSL;
+(ii) the term ‘Group’ would mean and include Group companies, namely Bajaj General Insurance Ltd., Bajaj Life Insurance Ltd., Bajaj Finance Direct Limited, Bajaj Finance Asset Management Company Ltd. and Bajaj Finance Health Ltd. and (iIi) the term Digital Property would mean and include website, mobile application and/or any other electronic application.
+This Privacy Policy explains the types of information of the User that BFL collects, consent, its purpose, salient features etc. as detailed below. We encourage users to read this Privacy Policy regarding the collection, use, and disclosure of information by User from time to time to keep itself updated with the changes & updated that we make to this Policy.
+Consent:
+By using our website/application/any other electronic application, by availing various products/services from BFL and Group, by visiting branches of BFL and BFL authorized dealer stores, User consents to:
+The terms of this Privacy policy (“Privacy Policy”) in addition to the terms of use of mobile application, website, and product documents.
+Collection of data in connection with availing loan and/or placing Fixed Deposit (FD) and/or third-party products such as mutual funds, insurance etc., facilitated by BFL.
+Consent for collection of data in connection with Aadhaar based authentication (Aadhar eKYC) or verification (Aadhar OKYC) facility provided by Unique Identification Authority of India “UIDAI, to check/verify/download/obtain/upload/update KYC details from/with the Central KYC Registry (CERSAI), collection of data from Digi locker provided by MeitY (Ministry of Electronics and Information Technology).
+Communications relating to marketing & business promotions.
+Storage of data as per company’s policy in addition to regulatory and legal requirements.
+Consent for E Mandate Registration with eSignature.
+Consent for usage of AI Cameras at Branches and authorized dealer store
+Where consent is the applicable basis for processing personal data, we maintain appropriate records of consent and its withdrawal in accordance with applicable laws and regulations.
+Types of information:
+This policy is applicable to any types of ‘information’ that is collected by BFL:
+which is in the nature of personal data of/ demographic information of the User provided to BFL online or offline (i.e., name, age, date of birth, gender, address, mobile number, email ID, PAN number, photograph/image, KYC documents provided by the customer or collected from the CKYC Registry/Aadhaar Authority/DigiLocker, bank account details, credit scores, GST details, provident fund account details, provided to BFL through the mobile application, website and/or at the time of availing various financial products/service.
+which may or may not be personally identifiable and/or traffic information and/or photograph/image captured during the visit to branches of BFL and BFL authorized dealer stores; and
+For brevity’s sake, the above type of information is collectively referred as “Information” in this Policy.
+Sources of Information:
+Following are the sources of ‘information’ collected by BFL:
+from the User, during the product application journey, either online or offline.
+from User’s browser, mobile application, or mobile device, including cookies etc.,
+from its Service providers, dealers, agents/agencies, including the server from the User’s browser, mobile app, or mobile device.
+Customer Information from Email with the consent of User as part of rendering Financial Services.
+from Artificial Intelligence (AI)-enabled cameras or facial recognition systems installed at BFL’s branches and authorized dealer stores.
+Purpose:
+Information collected from User may be used by BFL for the following listed “Purposes”:
+to provide the User with the services incidental and/or ancillary to the business of BFL.
+to promote the products/services of BFL.
+for evaluation of the existing BFL products/services, and/or develop products/services.
+to render service to User and/or to enhance / improvise the Products/Services.
+to comply with Applicable Laws / regulations, including credit reporting.
+to the extent permitted by the terms of an agreement/ Applicable Law / regulations, share or process User’s information in connection with the products / services provided by BFL, with its Group Companies and/or any third party such as Debt Management Services (DMS) agencies.
+To advertise exclusive offers, promotions, customized search results, and location- based services related to financial products or services.
+To automatically populate third-party pages when you click on advertisements within app/website.
+To be shared with CICs (CIBIL, Experian, CRIF) for bureau check and with partners, namely, Clevertap and UserExperior from within our Digital Lending Application (DLA) for behavioral analytics.
+To enable secure customer identification and improve in-branch service experience through AI-based facial recognition systems.
+Mobile App (“Bajaj Finance”) Permissions:
+If User accesses BFL Mobile Application available on the Google and Apple Play Store, BFL may require certain device permissions to provide the User certain functionalities within the Bajaj Finance application in accordance with prevailing law/regulation. This further allows the User a seamless experience on Bajaj Finance platform.”
+“Bajaj Finance” application uses the below mentioned device level permissions:
+Sr.
+No.
+Permission
+Description
+Permission Availability
+Purpose
+Location
+Allows app to access
+your location
+Both Android and iOS
+Customer KYC, Prevention, Identification of nearby BFL Branches and BFL authorized dealer stores
+Contacts
+Grants access to your
+Contacts
+UPI and wallet services
+Photos
+Allows app to access
+your photos and videos
+UPI payments via QR code
+Camera
+Allow apps to use your
+Camera
+UPI payments via QR code, Customer KYC
+Microphone
+Grants access to your
+Microphone
+Voice Search
+Notifications
+Allows app to send you
+Notifications
+Transactional and promotional
+communication
+Files, Media
+and Storage
+Allows app to access your files
+Servicing customer requests for products, KYC, allowing customers to download
+product documents.
+Phone
+Make and manage
+phone calls
+Only Android
+SIM Binding for app security,
+UPI Registration
+SMS
+Send and view SMS
+SIM Binding for app security,
+UPI Registration
+Note:
+Customer contact details are accessed only to facilitate mentioned purposes. BFL does not store or use the same for any other purpose.
+Access to permission can be managed by the user directly via device settings.
+Cookies:
+Cookies are small files that a website stores on your computer/electronic device. While cookies have unique identification nos., personal information (name, a/c no) SHALL NOT be stored on the cookies. BFL may:
+Temporarily store the mobile number in the cookies, where the User submits the mobile number for a particular session and the same is deleted simultaneously with the session log off.
+Use persistent cookies which are permanently placed on User’s computer to store nonpersonal (Browser, ISP, OS, Clickstream information etc.) and profiling information (age, gender, income etc.).
+Use Information stored in the cookies to improve User experience by throwing up relevant content where possible.
+Use cookies to store User preferences to ease User’s navigation on the website/electronic/mobile application.
+Salient Features:
+BFL respects the privacy of User in accordance with prevailing Law/regulation that governs privacy and always strives to uphold the standards in protecting the same.
+Excepting with its Group, its subsidiaries, Service providers, the Information shall not be shared with any external organization unless the same is necessary to enable BFL to provide you services, meet legal and/or regulatory compliance requirement and/or to enable the completion of a transaction, rendition of services, pursuant to applicable norms/process or pursuant to the terms and conditions applicable to such Information as agreed with BFL.
+BFL may use the Information to enhance the User’s experience and may make subsequent offers to the User about its products/services.
+Data Governance and training:
+At our company, we believe in maintaining transparency with our customers when it comes to data governance policies. As per our data privacy policy, data governance is one of our prime focus areas that help us deliver quality services to our customers. We follow stringent guidelines on data governance, which include factors such as data quality, data minimization, data accuracy, and data accessibility.
+We understand that data privacy is a critical concern for our customers, and we ensure that we use the data provided only for specific purposes, adhering to the customer's consent given. Our employees handle customer data ethically and securely. Our employees follow various parameters like data classification, ethical handling of customer data, minimizing data exposure to third parties, and maintaining the confidentiality and privacy of data, among others.
+Our data governance policies help us maintain transparency and accountability when handling customer data, and we strive to continuously update and improve our policies to ensure the safety and privacy of your data.
+Security
+Securing User’s Information is of paramount importance to BFL, and it undertakes the following initiatives to secure privacy of the User’s Information:
+BFL implements various reasonable management, technical, and administrative measures to safeguard internal information, with sound technical controls to secure the underlying systems.
+Alongside conducting periodic internal and external audits of systems, BFL adheres to multiple regulatory and statutory obligations. We also comply with Information Security certifications such as ISO27001:2022 (Information Security Mgmt. Systems), ISO22301 (BCMS), and PCIDSS.
+BFL has in place controls such as data discovery which ensures that personal data of User is tracked across all its assets and security of such data is ensured using data encryption and masking methodologies. Further, we have implemented access controls across all our data assets to ensure that employees have access to limited data and only on a need-to- know basis.
+BFL has implemented information security tools such as DLP and SOC solutions which help prevent the leakage of data outside its environment and monitor network across servers to ensure threats to User’s data are mitigated.
+BFL has a robust IT infrastructure support mechanism that ensures all systems are updated to the latest system and security patches.
+In all contractual arrangements, BFL ensures compliance with appropriate standards from third party agencies/service providers, with obligations to protect any information and apply appropriate measures regarding its use and transfer. Any acts involving unauthorized usage and sharing of information, breach of security procedures, usage of information for unlawful gain, or breach of confidentiality BFL warrants penalty as per master agreement which may or may not lead to legal proceedings.
+Our responsibility is to keep you informed of our approach to information security and encourage your commitment to its successful implementation.
+Service Providers
+We may employ third-party service providers and individuals due to the following reasons (not exhaustive):
+To facilitate BFL’s products/ services.
+To provide the service on behalf of BFL.
+To perform any ancillary service related to products/services of BFL and/or its Group.
+To assist BFL in analyzing how the services are used; and
+To assist BFL and/or its Group in evaluating and improving the service standards.
+Users are hereby informed that the third-party service provider/agent/agencies will have access to your Information on a need-to-know basis to assist BFL in rendering service and are restricted from using the same for any other reason rather than specified during data collection. The third-party service provider is obligated not to disclose or use the Information for any other purpose.
+Usage of AI Camera at Branches and BFL authorized dealer stores
+As part of our commitment to enhance customer experience and operational efficiency, BFL may deploy technology-enabled systems, including AI-based facial recognition devices and camera-enabled identification mechanisms, at its branches and authorized dealer stores
+By visiting such branches or authorized dealer stores, the User acknowledges and consents to the capture and limited processing of Users facial images for purposes such as identity verification, service facilitation, and real-time matching with BFL’s internal customer database. This data may be shared with authorized dealers solely for the purpose of delivering services and improving customer interactions.
+Erase App Data:
+Customers can raise a request to erase app data via: Menu > Help & Support > New Request > Others > Delete Bajaj Finance App Account
+Delete Complete Personal Data:
+Customers can raise a request to erase their personal data available with Bajaj Finance Limited via: Service > Your Account > Manage Account and Data > Right to erase > Erase your data.
+Any request for erasure of complete personal data will be evaluated by Bajaj Finance Limited to ensure compliance with regulatory and statutory retention guidelines as well as internal policies. If the customer is eligible for erasure, all their personal data shall be purged from Bajaj Finance Limited’s ecosystem.
+The User is requested to review the following scenarios which may warrant a rejection of the data erasure request:
+Sr. No.
+Type of relationship
+Retention Period
+Bajaj Finance EMI Network Card (including co-branded EMI cards)
+During the tenure of relationship and at least five years after closure of the card.
+Lending (such as Personal Loan, Business Loans, Professional Loans, Products on EMI, etc.)
+During the tenure of relationship and at least five years after cessation of the relationship.
+Deposits (such as Fixed Deposits, Systematic Deposit Plans)
+During the tenure of relationship and at least eight years after cessation of the relationship. Also, data may be retained if there are unclaimed deposits.
+Insurance Products (such as life insurance, car insurance, term insurance, pocket insurance, etc.)
+During the tenure of relationship and at least ten years after maturity of the policy. Also, data may be retained if a claim has been raised against the policy.
+Payment Products (Wallet, UPI, FasTag)
+During the tenure of relationship and at least ten years after last transaction done using the product.
+Investment (such as Mutual Fund)
+During the tenure of relationship and at least eight years after cessation of the relationship.
+Rewards, Bajaj Coins, Cashback Vouchers
+Until any balance is available in the form of cashback or coins or vouchers and at least 18 months after the utilization of the same.
+Gift Cards, Credit Pulse Report, Business Financial Report, Bajaj Prime
+At least ten years after the transaction date.
+Facial images captured through AI Camera at Branches and BFL authorized dealer stores
+For 4 hours after capturing the images.
+Also, Bajaj Finance Limited reserves the right to reject a data erasure request if there are legal cases ongoing against the User/customer.
+Correct Personal Data:
+Customers can raise a request to correct their personal data stored within Bajaj Finance Limited via: Menu > Help & Support > New Request > Profile Details > Update personal information.
+Access Personal Information:
+Customers can access information about their personal data stored within Bajaj Finance Limited via: Service > View Profile.
+Responsibility of User:
+User acknowledges the following:
+BFL and/or its employees /assigns will not contact the User directly for disclosure of any personal information unless required for the above-mentioned Purposes. Hence, User is solely responsible to exercise proper due diligence to verify the identity of the individual(s) contacting them before disclosing any personal data/ information by reaching out to the BFL’s official customer care number accessible on its website before making any disclosure.
+BFL will not be liable / responsible for any breach of privacy owing to User’s negligence.
+Users shall only use the official website/links of BFL for availing product/services by inputting the domain information on the address bar.
+User is completely aware of the potential risk of data/privacy breach and User shall be solely liable for any unauthorized disclosure/ breach of personal information etc. and any direct/ indirect loss suffered by User due to User’s conduct. Hence, User shall exercise utmost caution to ensure that User’s personal data (including but not limited to any Passwords, financial information, account details, etc.) are not shared/stored/made accessible through any physical means with or without User’s knowledge (disclosure to any person/third-party etc.) or through any electronic means, by exercising the following precautions/ safety measures:
+User shall always check if “https” appears in any website’s address bar before making any online transaction, to ensure that the webpage is encrypted.
+Users shall avoid using third- party extensions, plug-ins or add-ons on the/your web browser, as it may result in the risk of tracking or stealing of User’s personal details.
+Users shall always type the information and not use the auto-fill option on web-browser and mobile apps to prevent the risk of storage of my personal information.
+Users shall NOT access darknet, unauthorized/ suspicious/ malicious website, suspicious online platforms, downloading information from unreliable sources.
+User shall ensure to disable cookies before accessing any domain/website, to ensure that User’s personal information is not tracked by any third-party, unless otherwise consciously permitted by User by accepting the same, for which, User alone will be responsible for the consequences thereof.
+Users shall not respond to any generic emails from an unknown/ unidentified source.
+User shall check the Privacy Policy of website/ application to know the type of information that may be collected from User and the way it may be processed by the website/ application before accepting/ proceeding/ transaction on any website/ application.
+Users shall always verify and install authentic web/mobile applications from reliable source on User’s computer / laptop / tablet / I-Pad / smart phone or any other electronic device.
+Users shall NOT access any unidentified weblinks, or any other electronic links shared over electronic platforms (such as email, SMS, social media, websites).
+Data Storage, Retention, Handling and Destruction:
+BFL shall retain/store User’s Information in India if it is required to provide services or as long as it is required for business purpose. Retention of Information will be as per applicable law/regulatory requirements in India.
+BFL may retain the following kinds of information (not exhaustive):
+Sr. No.
+Kinds of Information
+Retention Period
+KYC Documents (Identity and Address proof, and Account Opening Form)
+During the tenure of relationship and At least Five years after cessation of the relationship
+Loan Files containing documents like Application Form, Income Documents, agreements etc., collected at the time of opening account and thereafter in respect of Closed Account
+During the tenure of relationship and 5 years from closure of Loan
+Loan Files containing documents like Application Form, Income Documents, agreements etc., collected at the time of opening account and thereafter in respect of Closed Account (for B2B Loans availed through our dealer/partners)
+During the tenure of relationship and 5 Years from closure of the Loan
+Customer Walk-in Complaint/ Suggestion Register
+5 years
+All necessary records of transactions between the
+BFL and the User, both domestic and
+international.
+5 Years from the date of transaction
+Deceased Constituents A/c. (Death Certificates, Affidavits, Letters of Disclaimer, Succession Certificate copies, and other
+related correspondence)
+8 years
+Information may be retained for an extended period (i) in case of requirement of any investigations under law or as part of any requirement before Courts/Tribunals/Forums/Commissions etc. and (ii) to enhance / improvise the products / services of BFL.
+BFL ensures that access to User data is sufficiently restricted using access controls and industry standard encryption algorithms. Further, BFL has in place a robust incident management system along with a proactive incident response posture. If retaining Customer Information is no longer necessary, we make every effort to securely destroy or delete it in accordance with NIST 800-88 standards.
+Data Breach Handling:
+In the event of a data breach, BFL is committed to promptly notifying affected individuals and other authorities as may be required under Law/regulation via email or other direct communication methods.
+Website & links to Other Sites
+BFL’s website/ electronic/mobile application may contain links to other sites. If User clicks on a third-party link, User may be directed to that site. It may be noted that such external sites are not operated by BFL and are beyond the control of BFL. Therefore, BFL strongly advises the Users to review the privacy terms/policy of such external websites/electronic applications. BFL has no control over and assumes no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+Amendment of Privacy Policy
+BFL may amend/update the Privacy Policy from time to time as required under law. Thus, User is advised to review this page periodically for any changes, since any such changes will be effective immediately after they are updated/posted on this page.
+Contact us: In case if you may want to share your concern, we welcome you to easily reach out to us through multiple contact options displayed on https://www.bajajFinance.in/reach-us.

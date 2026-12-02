@@ -1,0 +1,803 @@
+NAVI PRIVACY POLICY
+PLEASE READ THIS POLICY CAREFULLY BEFORE USING THE NAVI APP
+Last Updated on November 4th, 2026
+This privacy policy (“Policy”) explains how Navi Limited (formerly known as Navi Technologies Limited) having its registered office at 9th Floor, Vaishnavi Tech Square, Iballur Village, Begur Hobli, Bengaluru- 560 102 (“our”, “us”, “we”, “Company”, “Navi”), and its Partners (defined in the Terms of Use, available here) collect, store, use, share and otherwise process your (“you”, “your”) personal data, for providing you the Services (defined in the Terms of Use, available here) through the Company’s mobile application (“App”).
+In order to facilitate and provide you with the Services through the App, we (i.e., the Company), and our Partners need to collect data and information from you with your prior and explicit consent. We respect your privacy, maintaining the highest standards for protection of your personal information.
+If you do not agree with any part of this Policy, please stop using our Services immediately. Please also read our Terms of Use (“Terms”), which describe the terms under which we provide our and our Partner’s Services and the terms under which you can use our and our Partner’s Services. The Services offered on the App are for Indian resident customers only, and by setting up an account on this App you agree that you are an Indian resident. For the purpose of this Privacy Policy, an Indian resident customer will include such person who is an Indian citizen, an Indian tax resident, and who ordinarily resides in India for more than one hundred and eighty two days in a financial year. The App does not provide its Services to non-resident Indians, overseas citizens of India, or foreign nationals. The collection, storage, or processing of any of your personal information will be subject to Indian laws.
+This Policy applies to all our Services unless specified otherwise.
+This Policy incorporates and includes our Terms and the Agreement(s) executed by you (and co-applicants, members, nominees, if any) for availing the Services and our Partners’ Services.
+Words and phrases not defined in this Policy shall have the same meaning as provided in the Terms. All references to you (as a user/visitor) shall include references to all co-applicants, covered members or nominees, joint investors, if any.
+SECTION 1: COMPANY AND COMPANY SERVICES
+Pursuant to this Policy and with your consent to register and set up an account on the App (“Navi Account”), we collect, process, store, use and share data provided by, or collected about you in accordance with the provisions outlined in this Section 1. Further, if you use the UPI, Bill Payment Services or Digital Gold Services on the App, we collect, process, store, use and share data provided by, or collected about you in accordance with the provisions outlined in this Section 1.
+1. WHAT DATA IS COLLECTED AND HOW IT IS USED?
+Summary: We collect certain information provided by you, some of which is sensitive personal information. We have detailed what data and the manner in which this data is collected.
+By accepting this Policy, you hereby provide your prior and explicit consent, regarding the collection of data in the ways listed below.
+(i) Data you provide to us during sign-up on the App to use the Services
+Data Collected
+What is the Data used for
+Navi Account Data
+We collect the data you provide us when you create or update your Navi Account. This may include your name, phone number, date of birth, pin code, PAN. We may require you to share further information on a later date to confirm the veracity of your information or pursuant to any additional features added to the App. We collect this data at the stage of your signing-up on the App to use the Services.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For Enabling Communications between you and us; For Enabling Marketing and Outreach; For Automated Decisions; For Legal and Compliance Requirements.
+(ii) Data we collect from your usage of the Services
+Data Collected
+What is the Data used for
+User Personal Data
+Our App collects user account data which includes your email address, or your name to log in to the App. This information is required as part of the registration process to access our Services and it is also used to auto populate relevant fields in the course of your interface with our App. Our App also collects mobile numbers for verification to check the active SIM status on the device, to uniquely identify you, and to prevent fraud and unauthorized access.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For Enabling Communications between you and us; For Enabling Marketing and Outreach; For Automated Decisions; For Legal and Compliance Requirements.
+App Data
+We collect the data about your installed applications, including the applications that you have installed on and from the date you create your Navi Account. We use this data for fraud detection and prevention.
+For Enabling the App and its Services; For Research and Development; For Automated Decisions.
+Usage Data
+We collect data about how you interact with the Services offered on the App. This includes data such as access dates and times, App features or pages viewed, App crashes and other system activity, type of browser, and names of relevant third-party sites or services used pursuant to interacting with our Services.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Enabling Marketing and Outreach; For Automated Decisions; For Legal and Compliance Requirements.
+SMS Data (Applicable to Android Devices Only)
+Pursuant to your explicit consent, we collect SMS data (specifically financial SMS data) stored on your mobile device. We use this data to facilitate your Navi UPI journey, to do fraud checks and to facilitate use of Services on the App.
+For Enabling the App and its Services; For Automated Decisions; For Legal and Compliance Requirements.
+Transaction Information
+We collect transaction information related to the use of the Services, including the type of Services requested, date and time the Service was provided and payment method.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Enabling Marketing and Outreach; For Automated Decisions; For Legal and Compliance Requirements.
+Geolocation Data (Applicable to Android Devices Only)
+We collect the location data from you in following ways:
+– When you add your PIN code as part of your Navi Account data; or
+– From your mobile device. This location permission is taken through a specific explicit consent provided by you. You can revoke the permission for location sharing at any time, through the feature enabled on the App at any time.
+For Enabling the App and its Services; For Automated Decisions; For Legal and Compliance Requirements.
+Device Data
+We collect data about the devices used to access the Services, including the hardware models, device IP address, operating systems and versions, preferred languages, unique device identifiers, advertising identifiers, whether the device uses single SIM or multiple SIMs, telecom service provider and SSID.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Enabling Marketing and Outreach.
+Feedback Data and Other Similar Data
+We may collect your feedback data or other similar data. This includes the following:
+– If you call our call centres, we may record information provided by you to service you or record the calls for quality and training purposes.
+– If you provide any feedback or comments to us on the App or as part of our research programs for improving the App or through any survey conducted by the Company or any other mode of offline interactions.
+For Enabling the App and its Services; For Enabling Customer Support; For Enabling Communications Between You and Us; For Enabling Marketing and Outreach; For Legal and Compliance Requirements.
+(iii) Data you provide to us or that we collect from your use of Navi UPI and/or Bill Payment Services and/ or Digital Gold services
+Navi UPI and/ or Bill Payment Services
+Data Collected
+What is the Data used for
+Geolocation Data
+We collect the geolocation data from your device only pursuant to your explicit consent. We use this data to assess servicing of products to you and to display relevant billers based on your location. You can revoke the permission for location sharing at any time, through the feature enabled on the App at any time.
+For Enabling the App and its Services; For Automated Decisions; For Legal and Compliance Requirements.
+Financial SMS Data (Applicable to Android Devices Only)
+Pursuant to your explicit consent, we collect financial SMS data stored on your mobile device. We use this data to facilitate your Navi UPI journey, to fetch your bills, to conduct fraud prevention and risk checks and to facilitate provisions of Services on the App.
+For Enabling the App and its Services; For Automated Decisions; For Legal and Compliance Requirements.
+Phone Book Contacts
+With your explicit consent, we seek access to the address book/contact list on your mobile device for facilitating UPI payments to your contacts. This data is only accessed at the time you make the UPI payment, and the Company does not store this data. You can revoke the permission for this access at any time, through the feature enabled on the App at any time.
+In event you participate in the Navi UPI Referral Program, we may access your contact book, for facilitating your participation in the said program. You can revoke the permission for this access at any time, through the feature enabled on the App at any time.
+For Enabling the App and its Services; For Legal and Compliance Requirements.
+Camera
+Pursuant to your explicit consent, we may access your camera, within the Navi UPI journey, for instances when you want to initiate a payment by scanning a QR code of the payee. Please note that you may choose to not provide us access to your camera. However, in such case, you will not be able to use the ‘scan and pay’ feature of Navi UPI.
+For Enabling the App and its Services; For Legal and Compliance Requirements.
+Gallery
+We may also access your gallery with your explicit consent, in order to enable you to download your QR code.
+If you choose to make payment to a QR code saved in your gallery, (i) for Android devices, we access your gallery; (ii) for iOS device, we use out-of-process picker, for uploading the QR code.
+For Enabling the App and its Services; For Legal and Compliance Requirements.
+Reference ID for bills/services
+We collect reference IDs for various billers for procuring your bills from such billers, for the purpose of facilitating the bill payment services.
+For Enabling the App and its Services; For Legal and Compliance Requirements.
+Email
+If you choose to link your email to your Navi account, we may access your email account for collecting details of bills, for the purpose of sending you reminders for your bill payments and facilitating the bill payment services.
+For Enabling the App and its Services; For Legal and Compliance Requirements.
+Call Log Data
+We collect limited call log data solely as an additional verification mechanism supporting SMS, to confirm receipt of a verification call for device binding and facilitate your Navi UPI journey.
+For Enabling the App and its Service.
+Digital Gold
+Data Collected
+What is the Data used for
+Geolocation Data (Applicable to Android Devices Only)
+We collect the location data from you in following ways:
+– When you add your PIN code as part of your Navi Account data; or
+– From your mobile device. This location permission is taken through a specific explicit consent provided by you. We use this data to assess servicing of products to you. You can revoke the permission for location sharing at any time, through the feature enabled on the App at any time.
+For Enabling the App and its Services; For Automated Decisions; For Legal and Compliance Requirements.
+(iv) Information we receive from other sources
+Data Collected
+What is the Data used for
+Partners
+We also work closely with our Partners to lawfully receive certain limited information which includes data regarding your usage of the Services, feedback you provide through customer support through call recordings or chatbot, your basic details such as name, date of birth, PAN, customer IDs, and other payment or transaction variables.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For enabling Communications Between You and Us; For Automated Decisions; For Legal and Compliance Requirements.
+Third Party
+We may also be working closely with third parties (including, for example, business partners, banks and financial institutions, other entities in the payment system, billers, technical sub-contractors, analytics providers) and may lawfully receive information about you from such sources. Such information may include the last 4 digits of your bank account number, first 6 and last 2 digits of your credit card, name of the bank account holder linked to your mobile number, IFSC Code of the relevant bank, bills linked to reference ids provided by you, and transaction details for the transactions initiated through Navi UPI such as transaction id and status of the transaction.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For enabling Communications Between You and Us; For Automated Decisions; For Legal and Compliance Requirements.
+Testimonials
+We may also use the content you have shared publicly, including on third party platforms or applications, to promote the Services including by quoting your content, reviews and/ or recommendations, or displaying screenshots of the content, reviews and/or recommendations.
+For Enabling the App and its Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Enabling Marketing and Outreach; For Automated Decisions; For Legal and Compliance Requirements.
+(v) Data received from Google1
+Data Collected
+What is the Data used for
+Gmail Data
+We may use data received from your Gmail account connected/ integrated with the App with your consent. Our usage of information received from Google APIs comply with the Google API Services User Data Policy, encompassing the requirements for Limited Use.
+For Enabling the App and its Services; For Automated Decisions; For Legal and Compliance Requirements.
+We do not collect any Aadhaar data, as defined under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016, in connection with the services provided by us.
+2. HOW AND WHY IS THE COLLECTED DATA USED?
+Summary: The Company collects and uses data collected from you to ensure that the Services are as up to date as possible and provided in the most optimal manner to you.
+The data that is collected in accordance with Section 1 of this Policy will be used in the manner detailed below:
+S. No.
+Reason of Use
+Manner of Use
+1.
+For Enabling the App and its Services
+We use the data collected to personalize, maintain, and improve the Services. This includes using the data to:
+– Create and update the Navi Account, and link your bank account to Navi UPI virtual payment address (“VPA”).
+– Detect and flag instances of fraud.
+– Assess serviceability of Services to you.
+– Perform internal operations necessary to provide the Services, including to troubleshoot software bugs and operational problems; to conduct data analysis, testing, and research; and to monitor and analyze usage and activity trends.
+– To improve the products and Services on the App.
+– To personalise your experience on the App. This could include displaying appropriate content based upon our judgment and discretion.
+2.
+For Enabling Customer Support
+We use the information to provide customer support, including to resolve your concerns from the use of the Services, and train our customer service executives.
+3.
+For Research and Development
+We may use the data collected for research, analysis, product development, to improve the UI/UX experience, and improvement of product and Services on the App – all of which will ultimately improve how you experience the App. This also helps us develop automated actions to be triggered in certain events, such as when we need to identify if photographs uploaded are not clear, occurrence of fraud, data provided is incorrect, etc.
+4.
+For Enabling Communications Between You and Us
+We may add features that enable communications between you and us through the App, or other channels such as calls, SMS, WhatsApp, email, post, or through AI-powered chatbots.
+We might use the information you provide:
+– To contact you for confirmation of a purchase on the App.
+– Respond to your pre-sale and post-sale service requests.
+– Support your needs efficiently and without delay.
+– To send you updates about Services or products of relevance to you, or for other promotional purposes.
+– To respond to your requests or questions. We might use your information to confirm your registration for an event or contest.
+– We use information to send you transactional communications.
+– We might send you emails or SMSes about your Navi Account, or other Services availed by you.
+5.
+For Marketing and Outreach
+We may use the data we collect to market the App and the Services, and, or products or services offered by third parties. This includes sharing your feedback, ratings and screen names for purely promotion and marketing purposes. Such promotion and marketing may be done, inter alia, via hoardings, banners, pamphlets, calls, SMSes, emails and other means.
+6.
+For Automated Decisions
+The App may provide automated features for customer responsesetc. As our App grows, we will keep adding more automated features to the App.
+7.
+For Legal Compliance and Requirements
+We may use the data we collect to investigate or address claims or disputes relating to use of the Services, or as otherwise allowed by applicable law, or as requested by regulators, government entities, and official inquiries.
+3. HOW DO WE SHARE THE COLLECTED INFORMATION
+Summary: Please note that your data may be shared with third parties on a need-to-know basis. This data is shared for processing of information and ensuring that you receive the Services. The Company does not sell customer data.
+We are very protective about your data. We may enter into data-sharing agreements or disclose the collected data in order to provide the Services and new product offerings to you. We have detailed the manner in which we share the collected data below:
+Type of Party
+Purpose for Sharing
+Sharing with third parties listed in the table below
+We work with third party service providers to execute various functionalities of the App and we may share your information with such service providers to help us provide the App. Some of these functionalities may include:
+– Analyzing customer behaviour, conducting research into customer behaviour and contacting the customers for the said purpose, and to automate our marketing and outreach efforts.
+– Detection and flagging of fraud.
+– Cloud services.
+– Validating and authenticating your employment status, employment information and employment duration.
+Third Party Services
+The App may allow you to connect with other websites, products, or services that we don’t have control over (for example, if we allow you to pay through an external wallet facility then we will have to share your usage information with the facility provider). However, usage of such third-party services is subject to their privacy policies. We recommend that you have a look at their privacy policies before agreeing to use their services.
+Link to Third-Party SDK
+The App has a link to a registered third party SDK which collects data on our behalf and data is stored to a secured server. We ensure that our third party service provider takes security measures in order to protect your personal information against loss, misuse or alteration of the data.Our third-party service provider(s) employ separation of environments and segregation of duties and have strict role-based access control on a documented, authorized, need-to-use basis. The stored data is protected and stored by application-level encryption. They enforce key management services to limit access to data.Furthermore, our registered third party service provider(s) provide hosting security – they use industry-leading anti-virus, anti-malware, intrusion prevention systems, intrusion detection systems, file integrity monitoring, and application control solutions.
+Change in Control
+While negotiating or in relation to a change of corporate control such as a restructuring, merger or sale of our assets, we may have to disclose our databases and information we have stored in the course of our operations.
+Sharing with law enforcement, when needed
+If any governmental authority or law enforcement officers request or require any information, and we think disclosure is required or appropriate in order to comply with laws, regulations, or a legal process.
+Sharing with other participants of the UPI journey
+We share the details provided by you with other participants of the UPI journey, to facilitate the Navi UPI services, including Juspay, our payment service provider bank (Axis Bank and Yes Bank Limited) and the National Payments Corporation of India. This data includes details of the payee (such as their name and VPA), and your VPA for any transaction completion.
+Sharing your mobile number with banks
+For the purpose of linking your bank account to your Navi UPI VPA, we share your mobile number with the bank selected by you. The relevant bank then shares the bank account details linked to your mobile number.
+Sharing the relevant reference ids for BBPS transaction
+The reference ids provided by you are shared with the relevant biller, for procuring the bills due on the said reference ID, for facilitating the bill payment services.
+Sharing with Partners
+To provide customer convenience, the Company may share data regarding you to the Partners offering Services on the App. This is done to enable you to seamlessly access Services offered by Partners, without requiring you to provide the data again and again, with each use of the Service.
+Details of the third parties with whom your personal information is shared with are set out below:
+S. No.
+Vendor’s Entity Name
+Address
+Email ID / Website Link
+Purpose of Sharing
+1.
+Karix Mobile Private Limited
+A Wing, 3rd Floor, Prism Towers, Mind Space, Malad (W), Mumbai, Maharashtra- 400064
+tech-support@karix.com
+For Enabling Communications Between You and Us.
+2.
+Kaleyra, Inc. (now Tata Communications Limited)
+The Pavilion, 1stFloor, #175 & 176, BG Road, JP Nagar 4thPhase, Bilekahalli, Bengaluru, Karnataka – 560076
+support@kaleyra.com
+For Enabling Communications Between You and Us.
+3.
+Gupshup Technology (India) Private Limited
+Eastland Citadel, #150/1, Ground Floor, Hosur Main Road, Kaveri Layout, S.G. Palya, Koramangala, Bengaluru, Karnataka – 560029
+enterprise-support@gupshup.io
+For EnablingCommunications Between You and Us.
+4.
+Airtel Digital Limited
+Airtel Centre, Plot No. 16, Udyog Vihar, Phase IV, Gurgaon, Haryana – 122015
+iqservicesupport@airtel.com
+For Enabling Communications Between You and Us.
+5.
+CE Info Systems Private Limited
+237, Okhla Industrial Estate, Phase III, New Delhi-110020
+contact@mapmyindia.com
+For assistance in risk assessment.
+6.
+Open AI, L.L.C.
+548 Market Street, PMB 97273, San Francisco, California 94104-5401, United States
+support@openai.com
+For Enabling Communications Between You and Us
+7.
+Razorpay Software Private Limited
+1st Floor, SJR Cyber, 22 Laskar Hosur Rd, Adugodi, Bengaluru, Karnataka – 560030
+support.enterprise@razorpay.com
+For enabling payment transactions; For setting up payment mandate.
+8.
+Juspay Technologies Pvt Ltd
+Stallion Business Center, 444, 18th Main Rd, 6th Block, Koramangala, Bengaluru, Karnataka – 560095
+support@juspay.in
+No personal data is shared with this third party. Data is shared for routing payments and for enabling payment transactions.
+9.
+Digiotech Solutions Private Limited
+Flat C-1603, Oak Block, Salarpuria Greenage Apts Bommanahalli, Hosur Main Road, Bangalore, Karnataka – 560068
+support@digio.in
+For Mandate Registration and presentation.
+10.
+Augmont Goldtech Private Limited
+Office No. 504, Fifth Floor, Trade Link, E Wing, Kamala Mills Compound, S.B.Marg, Lower P, arel West, Mumbai City, Mumbai, Maharashtra, India, 400013
+support@augmont.com
+For enabling the sale and purchase of digital gold.
+11.
+Digital Gold India Private Limited
+2nd and 3rd Floor, Birla Centurion, Pandurang Budhkar Marg, Worli, Mumbai -, 400030, Mumbai City, Maharashtra, India, 400030
+care@safegold.in
+For enabling the sale and purchase of digital gold.
+4. HOW DO WE HANDLE INFORMATION SECURITY BREACHES?
+Your data is safe and is subject to stringent storage, handling and access controls. In the unforeseen and unfortunate case of any information security breach, the Company will work to recover the data, without delay including in conjunction with law enforcement authorities, and will work on placing controls to ensure such incidents do not occur again.
+SECTION 2: NAVI MUTUAL FUND SERVICES
+If you access, use or avail services from Navi AMC Limited or Navi Mutual Fund (“Navi Mutual Fund Services”), Section 2 of this Policy will be applicable to you. By accepting this Policy, you provide your explicit prior consent to the collection, storage, use and sharing of your data in the manner outlined below. In this Section, Navi AMC Limited and Navi Mutual Fund are collectively referred to as the Mutual Fund Partners. The Mutual Fund Partners collect, process, store, use and share data provided by, or collected about you in accordance with the provisions outlined in this Section 2. The data is used for the purposes identified in this Policy. Please note this section should be read in conjunction with Section 1 above.
+1. WHAT DATA IS COLLECTED AND HOW IT IS USED?
+Summary: Certain information regarding you, some of which is sensitive personal information is collected by the Mutual Fund Partners, in the manner detailed below.
+(i)Data you provide to avail the Navi Mutual Fund Services
+Data Collected
+What is the Data used for
+Personal Details
+Name, date of birth, email id, PAN, Aadhar, OTP, address, marital status, occupation type, source of income, income details, father’s name, phone number, nominee details and relationship, bank account details, debit card/ credit card information or net banking service information.
+For Enabling the App and Navi Mutual Fund Services; For Investments Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal and Compliance Requirements.
+Financial and KYC Information
+Data you provide for KYC verification when you accept the tentative terms of the mutual fund services. This includes Aadhaar Number, PAN, bank name, bank account number, and IFSC.
+For Enabling the App and Navi Mutual Fund Services; For Investments Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Feedback Data
+– If you call our call centres, information provided by you may be recorded to service you or record the calls for quality and training purposes.
+– If you provide any feedback or comments on the Navi Mutual Fund Services or as part of research or survey programs conducted by us.
+For Enabling the App and Navi Mutual Fund Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+(ii) Data collected from your usage of the Navi Mutual Fund Services
+Data Collected
+What is the Data used for
+Transaction information
+Transaction information related to the use of Navi mutual fund Services, including date and time the Navi mutual fund Services were provided, payment amount and payment method.
+For Enabling the App and Navi Mutual Fund Services; For Investments Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+(iii) Information received from other sources
+Data Collected
+What is the Data used for
+Third Parties
+We may also be working closely with third parties (including, for example, business partners, technical sub-contractors, analytics providers, search information providers, service providers, third-party administrators and medical examiners) and may lawfully receive information about you and other covered members/nominees from such sources.
+For Enabling the App and Navi mutual fund Services; For Investments Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Testimonials
+We may also use the content you have shared publicly, including on third party platforms or applications, to promote Navi Mutual Fund Services (including by quoting your content, reviews and/or recommendations, or displaying screenshots of your content, reviews and/or recommendations).
+For Enabling the App and Mutual FundServices; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach.
+Affiliates
+To allow you a seamless experience, and avoid asking you to re-enter your information, we may, with your consent, collect your information from our Affiliates, in accordance with their respective privacy policies and applicable laws. This may include data from Navi Limited (formerly known as Navi Technologies Limited), and the Navi App, for instance, your name and date of birth data to autofill your details on the App. For more details about the information collected by our Affiliates, please refer to their respective Privacy Policies.
+For Enabling the App and Navi Mutual FundServices; For Investments Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+2. HOW AND WHY IS THE COLLECTED DATA USED?
+Summary: The data collected about you is used to ensure that the Navi Mutual Fund Services are as up-to-date as possible and provided in the most optimal manner to you.
+The data that is collected in accordance with Section 2 of this Policy will be used in the manner detailed below:
+S. No.
+Reason of Use
+Manner of Use
+1.
+For Enabling the App and Navi Mutual Fund Services
+The data collected is used to personalize, maintain, and improve the Navi Mutual Fund Services. This includes using the data to:
+– Create and update the Navi Account;
+– Assess serviceability of the Navi Mutual Fund Services to you;
+– Track payments and refunds;
+– Enable features that allow you to add and remove bank accounts for payments by you;
+– Enable features that help you check your investment history and other features as may be added from time to time;
+– To process your investment requests and to enable redemption on the investments made by you;
+– Detect and flag instances of fraud;
+– Perform internal operations necessary to provide Navi Mutual Fund Services, including to troubleshoot software bugs and operational problems; to conduct data analysis, testing, and research; and to monitor and analyze usage and activity trends; and
+– To improve the products and services offered by the Mutual Fund Partners.
+2.
+For Investments Processing and KYC Authentication
+We use the data to analyze your application for investments, and KYC documents. We are required to individually process the investment requests and verify the KYC documentation received. We will not be able to provide you with the requested units without processing such data. For this purpose, you hereby consent to voluntarily submit KYC documents, including Aadhar related documents in the manner required by the Mutual Fund Partners and as issued by the Unique Identification Authority of India. In the event your KYC (Know Your Customer) is being fetched by Us from the Central KYC Records Registry using the details provided by you hereby grant explicit consent to fetch your KYC details from Central KYC Records Registry. Accordingly, your KYC details would be downloaded from the Central KYC Registry, solely for performing customer due diligence on you in order to process your KYC process and mutual fund transaction(s).. You also declare that your data on the Central KYC Registry is updated and has not been subjected to any change, as on the date of making the policy application. You further grant explicit consent to validate, process, upload and/ or share your KYC details and other legally mandated information with the Central KYC Records Registry. Further, you hereby grant your explicit consent to collect, store and use your Aadhaar number for the purpose of KYC verification.
+For KYC and provision of our services, you may provide your Aadhaar number (“Aadhaar Data”) or other valid proof of identity and proof of address accepted under applicable laws and our KYC Policy, including without limitation, your CKYC records. Providing Aadhaar Data is voluntary and is not a condition for availing our services, provided you furnish alternative identification documents acceptable under applicable laws. Where provided, you consent to us collecting, processing, storing, and transferring your Aadhaar Data in accordance with the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016, applicable laws, this Privacy Policy and our KYC Policy.
+3.
+For Enabling Customer Support
+The information is used to provide customer support, including to resolve your concerns from the use of the Navi Mutual Fund Services, and train our customer service executives.
+4.
+For Research and Development
+The data collected may be used for research, analysis, product development, to improve the UI/UX experience, and improvement of product and services offered by the Mutual Fund Partners – all of which will ultimately improve how you experience the Navi Mutual Fund Services on the App. This also helps in developing automated actions to be triggered in certain events, such as when we need to identify if photographs uploaded are not clear, occurrence of fraud, data provided is incorrect, etc.
+5.
+For Enabling Communications Between You and Us
+Features may be offered that enable communications between you and the Mutual Fund Partners through the App, or other channels such as calls, SMS, WhatsApp, email, post, or through AI-powered chatbots.
+The information you provide may be used:
+– To contact you for confirmation of a purchase of or redemption request.
+– Respond to your pre-sale and post-sale service requests.
+– Support your needs efficiently and without delay.
+– To send you updates about Mutual Fund Services or products of relevance to you, or for other promotional purposes.
+– To respond to your requests or questions, including to confirm your registration for an event or contest.
+– To send you transactional communications.
+6.
+For Marketing and Outreach
+The data collected may be used to market the App and the Mutual Fund Services by sharing your feedback, ratings and screen names for purely promotion and marketing purposes. Such promotion and marketing may be done, inter alia, via hoardings, banners, pamphlets, calls, SMSes, emails and other means.
+7.
+For Automated Decisions
+The App may provide automated features for customer responsesetc. As the App grows, the Mutual Fund Partner will keep adding more automated features to the App.
+8.
+For Legal Compliance and Requirements
+The data collected may be used to investigate or address claims or disputes relating to use of the Mutual Fund Services, or as otherwise allowed by applicable law, or as requested by regulators, government entities, and official inquiries.
+3. HOW DO WE SHARE THE COLLECTED INFORMATION?
+Summary: Please note that while none of your data is sold, it is shared with third parties for providing you with the Navi Mutual Fund Services.
+We are very protective about your data. The Mutual Fund Partners may enter into data-sharing agreements or disclose the collected data in order to provide the Navi Mutual Fund Services and new product offerings to you. The manner in which the collected data is shared, is provided below:
+Type of Party
+Purpose of sharing
+Navi Limited (formerly known as Navi Technologies Limited)
+– Analyzing customer behaviour, conducting research into customer behaviour and contacting the customers for the said purpose, and to automate our marketing and outreach efforts.
+– Customer support services.
+– Analysing transaction behaviour.
+– Developing and maintaining tech systems.
+– Availing cloud services.Availing data and analytics services.
+– Enabling features that help you check your investment history and other features as may be added from time to time.
+– Availing cyber-security and disaster recovery services.
+Third parties listed in the table below
+Data is shared with service providers only on a “need to know” basis viz. only what is required for providing uninterrupted service to the Mutual Fund Partners, and their customers. All the service providers are bound by the contractual obligations. Some of these functionalities may include:
+– Analyzing transaction behavior.
+– Validating and authenticating the official verification documents provided by you.
+– Validating your preferred bank account.
+– E-signing of necessary documents, populating information on the App or other investment and KYC related documents. The information shared with these service providers is retained for auditing of the agreements.
+– eNACH set-up to enable autopay.
+– Detection and flagging of fraud.
+– Gathering additional information regarding your bank account and statement details, in case adequate information has not been provided by you or through the other service providers we work with.
+– For manually collecting any sums owed by you to the Mutual Fund Partners.
+– Validating and authenticating your employment status, employment information and employment duration.
+Government and Regulatory Agencies
+The Mutual Fund Partners shall reveal only such information to external authorities as may be found relevant and necessary in order to comply with the applicable laws of the land and to third party service providers to ensure smooth functioning of the activities as may be prescribed under applicable laws like Registrar and Transfer Agents / distributors / banks / sub-brokers / call-centers / custodians / depositories and such other entities/persons.
+Third Party SDKs
+The App might also contain links to a registered third-party SDK which collects data on our behalf and data is stored to a secured server to perform KYC verification. The Mutual Fund Partners ensure that these third party service provider(s) take security measures in order to protect your personal information against loss, misuse or alteration of the data. These third-party service provider(s) employ separation of environments and segregation of duties and have strict role-based access control on a documented, need-to-use basis. The stored data is protected and stored by application-level encryption. They enforce key management services to limit access to data. Furthermore, our registered third-party service provider(s) provide hosting security – they use industry-leading anti-virus, anti-malware, intrusion prevention systems, intrusion detection systems, file integrity monitoring, and application control solutions.
+Change in Control
+While negotiating or in relation to a change of corporate control such as a restructuring, merger or sale of the Mutual Fund Partners, or their affiliates’ assets, the Mutual Fund Partners may have to disclose its databases and information they have stored in the course of their operations, subject to execution of appropriate confidentiality agreements, and strict compliance with data security requirements.
+As required by applicable regulations
+AMCs, based on guidelines from the Securities and Exchange Board of India (“SEBI”), are required to share data as may be requested by the Industry Platforms such as MF Central and other stakeholders for transacting in mutual funds. AMCs shall provide data only relating to transactions which are routed through entities such as Stock Exchanges, MFU providing an execution platform to MFD, RIA, Stockbroker (“SB”) (together referred to as Market Participants (“MP”) or intermediaries) and investors. Further, such platforms shall also share data with the MP/ Intermediaries/investors only relating to transactions routed through them by such MP/intermediaries/investors. Transactions routed by MP/intermediaries should bear the ARN registration number for distribution transaction in Regular plan and RIA/SB Registration number for advisory transaction in direct plan. Client level segregation is mandatory for all MPs/intermediaries including MFDs, RIAs, SB, PMS providers.
+Details of the third parties with whom your personal information is shared with are set out below:
+S. No.
+Vendor’s Entity Name
+Address
+Website Link/Email Id
+Purpose of data sharing
+1.
+Cybrilla Technologies Private Limited
+#1660, 1st Floor, 27th Main RoadSector 2, HSR Layout, Bengaluru, Karnataka – 560102
+fpsupport@cybrilla.com
+For KYC Support with respect to verifying PAN & checking KYC status of the PAN.
+2.
+Computer Age Management Services Limited
+# 158, Rayala Towers Tower 1, Ground Floor, Anna Salai, Chennai, Tamil Nadu – 600002
+itservicedesk@camsonline.com
+For KYC Support viz. for checking if Pan is linked to Aadhaar or not
+(Please note this vendor as well as other vendors only provide KYC related support. KYC as a function remains with the mutual fund entity only.)
+3.
+Digitap.AI Enterprise Solutions Private Limited
+Novel MSR Park, 5th Floor,K. No. 731/2389, 93/9,Varthur Main Rd, Marathahalli,Bangalore, Karnataka – 37
+info@digitap.ai
+For KYC Support viz getting Aadhar Data & XML for KYC.
+4.
+Digiotech Solutions Private Limited
+MANTRI COMMERCIO, Digio, 5th Floor, Tower A, Innov8, Outer Ring Rd, near Sakra World Hospital, Kariyammana Agrahara, Bellandur, Bengaluru, Karnataka 560103
+support@digio.in
+For KYC Support viz getting Aadhar Data & XML for KYC.
+5.
+Razorpay Software Private Limited
+SJR Cyber Laskar, Hosur Rd, Adugodi, Bengaluru, Karnataka 560030
+support.enterprise@razorpay.com
+For enabling payment transactions; For setting up payment mandate.
+6.
+Cashfree Payments India Private Limited
+1st Floor, Cashfree Payments India Pvt Ltd, Vaishnavi Summit, 6/B, 80 Feet Rd, Koramangala 1A Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka -560034
+https://www.cashfree.com/contact-us/
+For enabling payment transactions.
+7.
+Juspay Technologies Pvt Ltd
+Stallion Business Center, 444, 18th Main Rd, 6th Block, Koramangala, Bengaluru, Karnataka -560095
+support@juspay.in
+No personal data is shared with this third party, and data is shared for routing payments
+8.
+Value Research India Private Limited
+Value Research India Private LimitedC-103, Sector 65Noida, 201301
+https://www.valueresearchonline.com/contact-us/#google_vignette
+For enabling fund related information like NAV, AUM, Expense Ratio, Exit Load etc
+9.
+ICICI Bank Limited
+ICICI Bank Tower,Near Chakli Circle, Old Padra Road, Vadodara 390007, Gujarat, India.
+https://www.icicibank.com/contact-us?ITM=nli_cms_customer_service_contact_us_footer_nav.html
+For enabling payout for redemption orders.
+10.
+Computer Age Management Services Limited
+# 158, Rayala Towers Tower 1, Ground Floor, Anna Salai, Chennai, Tamil Nadu – 600002
+itservicedesk@camsonline.com
+For Folio creation; For Purchase order; For Redemption order.
+11.
+Quest Software Inc.
+Awfis, Prestige Dotcom No 16/2, Field Marshal, Cariappa Rd, Srinivas Nagar Shanthala Nagar, Ashok Nagar, Residency Road, Bengaluru, Karnataka – 560025
+https://www.quest.com/company/contact-us.aspx
+For fetching Portfolio Data and Order Status.
+12.
+Yes Bank Limited
+Level 7, Centrum House, CST Road, Vidyanagar Marg, Santa Cruz, Mumbai, Maharashtra – 400 098
+https://www.yesbank.in/contact-us
+For enabling refund of money to bank account when order fails.
+SECTION 3: INSURANCE PARTNER SERVICES
+If you access, use or avail services from Navi GI (“Navi Insurance Services”), Section 3 of this Policy will be applicable to you. By accepting this Policy, you provide your explicit prior consent to the collection, storage, use and sharing of your data in the manner outlined below. In this Section, Navi General Insurance Limited is referred to as the Insurance Partner. The Insurance Partner collects, processes, stores, uses and shares data provided by, or collected about you in accordance with the provisions outlined in this Section 3. The data is used for the purposes identified in this Policy. Please note this section should be read in conjunction with Section 1 above.
+1. WHAT DATA IS COLLECTED AND HOW IT IS USED?
+Summary: Certain information regarding you, some of which is sensitive personal information is collected by the Insurance Partner, in the manner detailed below.
+(i) Data you provide to avail the Navi Insurance Services provided by the Insurance Partner
+Data Collected
+What is the Data used for
+Personal Details
+Data you provide when you apply for a health insurance policy on the App, which may include your name, email address, phone number, gender, date of birth, pincode, current address, permanent address, nominee details and relationship, health related details of each covered member(s) (such as history of hospitalisation, body mass index, details pertaining to smoking and alcohol habits, pre-existing medical conditions, etc). You may be required to share further information on a later date to confirm the veracity of the information or pursuant to any additional features provided by the Insurance Partner.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+KYC Information
+Data you provide for KYC verification when you accept the tentative terms of the health insurance policy. This includes Aadhaar Number and PAN.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Financial Information
+Financial information you provide when you apply for a health insurance policy on the App, which includes bank account details (including bank account number and IFSC) of the policy holder and all nominees.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Feedback Data
+Your feedback data which includes the following:
+– If you call the Insurance Partner’s call centers or the Insurance Partner reaches out to you for a service request, information provided by you may be recorded to service you or record the calls for quality and training purposes.
+– If you provide any feedback or comments on the Navi Insurance Services or as part of research or survey programs conducted by the Insurance Partner.
+For Enabling the App and Navi Insurance Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+For KYC and provision of our services, you may provide your Aadhaar number (“Aadhaar Data“) or other valid proof of identity and proof of address accepted under applicable laws and our KYC Policy, including without limitation, your CKYC records. Providing Aadhaar Data is voluntary and is not a condition for availing our services, provided you furnish alternative identification documents acceptable under applicable laws. Where provided, you consent to us collecting, processing, storing, and transferring your Aadhaar Data in accordance with the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016, applicable laws, this Privacy Policy and our KYC Policy.
+(ii) Data collected from your usage of the Navi Insurance Services
+Data Collected
+What is the Data used for
+Transaction information
+Transaction information related to the use of Navi Insurance Services, including date and time the Navi Insurance Services were provided, policy availed, premiums payable, and payment method.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Geolocation Data (Applicable to Android Devices Only)
+Location data is collected in following ways:
+– When you add your PIN code; or
+– From your mobile device when enabled by you to do so. This location permission is taken through a specific explicit consent from you. We use this data to assess nearby hospitals and servicing of the products to you. You can revoke the permission for location sharing at any time, through the feature enabled on the App at any time.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Automated Decisions; For Legal Compliance and Requirements.
+Claims Related Details
+Data you provide when you apply for an insurance claim on the App, which may include hospital admission details, other details in relation to the hospitalisation (such as prescribed medicines, treatment plans, medical history, bill details, discharge summary, etc), bank account details for reimbursement of claim, KYC details such as Aadhar number of both policyholder and the patient for verification. You may be required to share further information on a later date to confirm the veracity of the information or pursuant to any additional features provided by the Insurance Partner.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Device ID
+Non-personal data about the device(s) used to access Navi Insurance Services, including the device IP address, operating systems and versions, software, unique device identifiers, serial numbers.
+For Enabling the App and Navi Insurance Services; For Research and Development; For Marketing and Outreach.
+(iii) Information received from other sources
+Data Collected
+What is the Data used for
+Third Parties
+The Insurance Partner may also be working closely with third parties (including, for example, business partners, technical sub-contractors, analytics providers, search information providers, service providers, third-party administrators and medical examiners) and may lawfully receive information about you and other covered members/nominees from such sources.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Testimonials
+The Insurance Partner may also use the content you have shared publicly, including on third party platforms or applications, to promote Navi Insurance Services (including by quoting your content, reviews and/or recommendations, or displaying screenshots of your content, reviews and/or recommendations).
+For Enabling the App and Navi Insurance Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach.
+Affiliates
+To allow you a seamless experience, and avoid asking you to re-enter your information, we may, with your consent, collect your information from our Affiliates, in accordance with their respective privacy policies and applicable laws. This may include data from Navi Limited (formerly known as Navi Technologies Limited), and the Navi App, for instance, your name and date of birth data to autofill your details on the App For more details about the information collected by our Affiliates, please refer to their respective Privacy Policies.
+For Enabling the App and Navi Insurance Services; For Policy Processing and KYC Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+2. HOW AND WHY IS THE COLLECTED DATA USED?
+Summary: The data collected about you is used to ensure that the Navi Insurance Services are as up-to-date as possible and provided in the most optimal manner to you.
+The data that is collected in accordance with Section 3 of this Policy will be used in the manner detailed below:
+S. No.
+Reason of Use
+Manner of Use
+1.
+For Enabling the App and Navi Insurance Services
+The data collected is used to personalize, maintain, and improve the Navi Insurance Services. This includes using the data to:
+– Create and update the Navi Account;
+– Analyse your eligibility for an Insurance Policy and terms thereof;
+– Track premium receipt and status of claim requests and other refunds;
+– Enable features that allow you to add and remove bank accounts for your premium payments and claim reimbursements from time to time;
+– Enable features that help you check your Policy history, and other such features as may be added from time to time;
+– Detect and flag instances of fraud;
+– Assess serviceability of the Navi Insurance Services to you.
+– Perform internal operations necessary to provide the Services, including to troubleshoot software bugs and operational problems; to conduct data analysis, testing, and research; and to monitor and analyze usage and activity trends.
+– To improve the products and services offered by the Insurance Partner.
+2.
+For Policy Processing and KYC Authentication
+We use the data to analyze your eligibility for a policy, KYC documents and current employment verification and to provide you with the terms of your Policy. We are required to individually process the Policy requests and verify the KYC documentation received. We will not be able to provide you with the requested Policies without processing such data. For this purpose, you hereby consent to voluntarily submit KYC documents, including Aadhar related documents in the manner required by the Insurance Partner and as issued by the Unique Identification Authority of India. You hereby grant explicit consent to fetch your KYC (Know Your Customer) details from the Central KYC Records Registry using the details provided by you. You are aware that your KYC details would be downloaded from the Central KYC Registry, solely for performing customer due diligence on you in order to process your policy application. You also declare that your data on the Central KYC Registry is updated and has not been subjected to any change, as on the date of making the policy application. You further grant explicit consent to validate, process, upload and/ or share your KYC details and other legally mandated information with the Central KYC Records Registry. Further, you hereby grant your explicit consent to collect, store and use your Aadhaar number for the purpose of KYC verification.
+3.
+For Enabling Customer Support
+The information is used to provide customer support, including to resolve your concerns from the use of the Insurance Services, and train our customer service executives.
+4.
+For Research and Development
+The data collected may be used for research, analysis, product development, to improve the UI/UX experience, and improvement of product and services offered by the Insurance Partner – all of which will ultimately improve how you experience the Insurance Services on the App. This also helps in developing automated actions to be triggered in certain events, such as when we need to identify if photographs uploaded are not clear, occurrence of fraud, data provided is incorrect, etc.
+5.
+For Enabling Communications Between You and Us
+Features may be offered that enable communications between you and the Insurance Partner through the App, or other channels such as calls, SMS, WhatsApp, email, post, or through AI-powered chatbots.
+The information you provide may be used:
+– To contact you for confirmation of a purchase of or claim against a Policy.
+– Respond to your pre-sale and post-sale service requests.
+– Support your needs efficiently and without delay.
+– To send you updates about Insurance or products of relevance to you, or for other promotional purposes.
+– To respond to your requests or questions, including to confirm your registration for an event or contest.
+– To send you transactional communications.
+6.
+For Marketing and Outreach
+The data collected may be used to market the App and the Insurance Services,including by sharing your feedback, ratings and screen names for purely promotion and marketing purposes. Such promotion and marketing may be done, inter alia, via hoardings, banners, pamphlets, calls, SMSes, emails and other means.
+7.
+For Automated Decisions
+The App may provide automated features for customer responsesetc. As the App grows, the Insurance Partner will keep adding more automated features to the App.
+8.
+For Legal Compliance and Requirements
+The data collected may be used to investigate or address claims or disputes relating to use of the Insurance Services, or as otherwise allowed by applicable law, or as requested by regulators, government entities, and official inquiries.
+3. HOW DO WE SHARE THE COLLECTED INFORMATION?
+Summary: Please note that while none of your data is sold, it is shared with third parties for providing you with the Navi Insurance Services.
+We are very protective about your data. The Insurance Partner may enter into data-sharing agreements or disclose the collected data in order to provide the Navi Insurance Services and new product offerings to you. The manner in which the collected data is shared, is provided below:
+Type of Party
+Purpose of sharing
+Navi Limited (formerly known as Navi Technologies Limited)
+– Analyzing customer behaviour, conducting research into customer behaviour and contacting the customers for the said purpose, and to automate our marketing and outreach efforts.
+– Customer support services
+– Analysing transaction behaviour.
+– Developing and maintaining tech systems.
+– Availing cloud services.
+– Availing data and analytics services.
+– Enabling features that help you check your policy history and other features as may be added from time to time.
+– Availing cyber-security and disaster recovery services.
+Third parties listed in the table below
+Data is shared with service providers only on a “need to know” basis viz. only what is required for providing uninterrupted service to the Insurance Partner, and its customers. All the service providers are bound by the contractual obligations. Some of these functionalities may include:
+– Assisting in receipt of payment of insurance premiums
+– Validating and authenticating the official verification documents provided by you.
+– Assisting in medical examinations
+– Undertaking annual health checkups
+– Undertaking doctor consultations
+– Assisting with electronic insurance account
+– Lead management services
+– Availing cloud services
+– Account Aggregator services
+– Marketing and outreach
+Government and Regulatory Agencies
+If any governmental authority or law enforcement officers request or require any information and the Insurance Partner thinks disclosure is required or appropriate in order to comply with laws, regulations, or a legal process, the Insurance Partner may share such required information with the governmental authority or law enforcement officers.
+Third Party SDKs
+The App might also contain links to a registered third-party SDK which collects data on our behalf and data is stored to a secured server to perform KYC verification. The Insurance Partner ensures that these third party service provider(s) take security measures in order to protect your personal information against loss, misuse or alteration of the data. These third-party service provider(s) employ separation of environments and segregation of duties and have strict role-based access control on a documented, need-to-use basis. The stored data is protected and stored by application-level encryption. They enforce key management services to limit access to data. Furthermore, our registered third-party service provider(s) provide hosting security – they use industry-leading anti-virus, anti-malware, intrusion prevention systems, intrusion detection systems, file integrity monitoring, and application control solutions.
+Change in Control
+While negotiating or in relation to a change of corporate control such as a restructuring, merger or sale of the Insurance Partner, or its affiliates’ assets, the Insurance Partner may have to disclose its databases and information it has stored in the course of its operations, subject to execution of appropriate confidentiality agreements, and strict compliance with data security requirements.
+Details of the third parties with whom your personal information is shared with are set out below:
+S. No.
+Vendor’s Entity Name
+Address
+Email ID/Website Link
+Purpose of sharing
+1.
+Juspay Technologies Pvt. Ltd.
+5C, Zion Cottage, 16th Cross Street, Indra Nagar, Adayar, Chennai 600020 Current Address: 3rd Floor, Girija Building, #817, Ganapathi Temple Road, 8th Block, Koramangala, Bangalore, Karnataka – 560095
+support@juspay.in
+No personal data is shared with this third party, and data is shared for routing payments.
+2.
+Payu India Innovations Private Limited
+9th Floor, 1, Bestech Business Tower, Sohna Road, Sector 48, Gurugram, Haryana, 122018
+https://corporate.payu.com/data-subjectrequest/
+For Mandate Registration, and Presentation.
+3.
+Razorpay Software Private Limited
+1 st Floor, SJR Cyber, 22 Laskar Hosur Road, Adugodi, Bengaluru, Karnataka – 560030
+disclosures@razorpay.com
+For Mandate Registration, and Presentation.
+4.
+Finarkein Analytics Private Limited
+FL-B-1002, Marvel Albero, SN-41/3/1/1 TO 6 Kondhwa BK., Pune, Maharashtra – 411048
+hello@finarkein.com
+Account Aggregator services.
+5.
+Karza Technologies Private Limited
+1302 Orchid Campacola Compound, Worli, Mumbai, Maharashtra – 400018
+connect@karza.in
+For verification of PAN and name.
+6.
+Digitap.AI Enterprise Solutions Private Limited
+Novel MSR Park, 5th Floor, K. No. 731/2389, 93/9, Varthur Main Road, Munnekolalu, Marathahalli, Bangalore, Karnataka – 560037
+info@digitap.ai
+For verification of Aadhar OTP.
+7.
+Phasorz Technologies Private Limited.
+Tower D- 4th Floor, IBC Knowledge Park, 4/1,Bannerghatta Road,,,Bengaluru, Karnataka -560029
+https://www.medibuddy.in/
+For tele medical verification of health details declared by policy holder and covered members.
+8.
+Visit Health Private Limited
+Okhla Industrial Estate, Okhla Phase III, New Delhi – 110020
+https://getvisitapp.com/
+For annual health checkup and online doctor consultation services.
+9.
+CAMS Insurance Repository Service Limited
+New No.10, Old No.178,MGR Salai, Nungambakkam, Opp.Hotel Palmgrove,Chennai, Tamil Nadu – 600 034
+info@camsrepository.com
+For electronic insurance account.
+10.
+Drishti-Soft Solutions Pvt. Ltd.
+Unit 450, Tower B/2, Spaze IT Park, Sohna Road, Sector 49, Gurgaon, Haryana -122018
+https://www.ameyo.com/
+For lead management services.
+11.
+Facebook India Online Services Pvt. Ltd.
+DLF Atria Block N, Jacaranda Marg, DLF City Phase II, Gurugram, Haryana -–122002
+ar@meta.com
+For marketing and outreach
+12.
+Quagga Tech Private Limited
+91 Spring Board, Sky Loft, Creaticity Mall, Near Golf Course, Yerwada, Pune – 411014
+hey@zoop.one
+For verification of vehicle particulars
+13.
+Aadrila Technologies Private Limited
+707, 7th Floor, Lotus Trade Centre, Sahakar Nagar New Link Road, Near D.N Nagar Metro Station, Andheri West, Mumbai – 400053
+support@aadrila.com
+For verification of vehicle particulars
+14.
+M/s. Shreya Enterprises (Authorized Franchisee of DTDC Express Limited)
+No. 644, 80 Feet Road, 4th Block, Koramangla, Bengaluru – 560034, Karnataka
+koramangala4thblock.blr@fr.dtdc.com
+For physical delivery of policy documents
+SECTION 4: ADVERTISEMENT SERVICES
+The Company is a marketing platform and offers advertisement services for various financial as well as non-financial products. These include advertisements for loans, credit cards, credit products such as credit lines, fashion and lifestyle, quick commerce, among other segments of advertisements. These advertisements are provided by independent third-party advertising partners. Please note that the App is a mere redirection platform and does not provide any service in relation to the products or services advertised by third-party advertisers on the App.
+Upon clicking on any advertisement, You will be re-directed to the website / app / platform of the third-party advertiser. Any collection, storage, or sharing of data will be in accordance with the privacy policies of the third-party advertisers. This section is a re-direction notice and does not constitute recording Your consent to the privacy policies or terms of any of the products or services offered by third-party advertisers.
+SECTION 5: MONEY MANAGER SERVICES
+If you access, use or avail services from Navi Investment Advisors Private Limited (“Navi Money Manager Services”), Section 5 of this Policy will be applicable to you. By accepting this Policy, you provide your explicit prior consent to the collection, storage, use and sharing of your data in the manner outlined below. Navi Investment Advisor Private Limited (“NIAPL”) collects, processes, stores, uses and shares data provided by, or collected about you in accordance with the provisions outlined in this Section 5. The data is used for the purposes identified in this Policy. Please note this section should be read in conjunction with Section 1 above.
+1. WHAT DATA IS COLLECTED AND HOW IT IS USED?
+Summary: We collect certain information provided by you, some of which is sensitive personal information. We have detailed what data and the manner in which this data is collected.
+(i) Data you provide to avail the Navi Money Manager Services provided by NIAPL
+Data Collected
+What is the Data used for
+Personal Details
+Data you provide when you apply for Navi Money Manager Services on the App, which may include your name, email ID, OTP and phone number. You may be required to share further information on a later date to confirm the veracity of the information or pursuant to any additional features provided by NIAPL.
+For Enabling the App and Navi Money Manager Services; For Account Aggregator Authentication; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Feedback Data
+Your feedback data which includes the following:
+– If you provide any feedback or comments on the Navi Money Manager Services or as part of research or survey programs conducted by NIAPL and/or its affiliates.
+For Enabling the App and Navi Money Manager Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions;
+(ii) Information received from other sources
+Data Collected
+What is the Data used for
+Third Parties
+NIAPL may also be working closely with third parties (including, for example, account aggregators, technical sub-contractors, analytics providers, search information providers, and service providers) and may lawfully receive information about you from such sources.
+For Enabling the App and Navi Money Manager Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+Testimonials
+NIAPL may also use the content you have shared publicly, including on third party platforms or applications, to promote Navi Money Manager Services (including by quoting your content, reviews and/or recommendations, or displaying screenshots of your content, reviews and/or recommendations).
+For Enabling the App and Navi Money Manager Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach.
+Affiliates
+To allow you a seamless experience, and avoid asking you to re-enter your information, we may, with your consent, collect your information from our Affiliates, in accordance with their respective privacy policies and applicable laws. This may include data from Navi Limited (formerly known as Navi Technologies Limited), and the App, for instance, your name and email address data to autofill your details on the App. For more details about the information collected by our Affiliates, please refer to their respective Privacy Policies.
+For Enabling the App and Navi Money Manager Services; For Enabling Customer Support; For Research and Development; For Enabling Communications Between You and Us; For Marketing and Outreach; For Automated Decisions; For Legal Compliance and Requirements.
+We do not collect any Aadhaar data, as defined under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016, in connection with the services provided by us.
+2. HOW AND WHY IS THE COLLECTED DATA USED?
+Summary: The data collected about you is used to ensure that the Navi Money Manager Services are as up-to-date as possible and provided in the most optimal manner to you.
+The data that is collected in accordance with Section 5 of this Policy will be used in the manner detailed below:
+S. No.
+Reason of Use
+Manner of Use
+1.
+For Enabling the App and Navi Money Manager Services
+The data collected is used to personalize, maintain, and improve the Navi Money Manager Services. This includes using the data to:
+– Provide expense categorisation and providing insights on your spending patterns;
+– Automate spend aggregation from data being made available from various sources;
+– Provide income and expense tracking for maintaining financial health;
+– Provide balance available in your bank accounts;
+– Provide bill management and payments to ensure timely payment of recurring dues through nudges;
+– Enable goal setting and tracking of personalised spending goals;
+– Enable features that allow you to add and remove bank accounts for account aggregators;
+– Enable features that help you check your spending patterns, and other such features as may be added from time to time;
+– Assess serviceability of the Navi Money Manager Services to you.
+– Perform internal operations necessary to provide the Services, including to troubleshoot software bugs and operational problems; to conduct data analysis, testing, and research; and to monitor and analyze usage and activity trends.
+– To improve the products and services offered by the NIAPL and its affiliates.
+2.
+For Enabling Customer Support
+The information is used to provide customer support, including to resolve your concerns from the use of the Navi Money Manager Services.
+3.
+For Research and Development
+The data collected may be used for research, analysis, product development, to improve the UI/UX experience, and improvement of product and services offered by NIAPL and its affiliates – all of which will ultimately improve how you experience the Navi Money Manager Services on the App. This also helps in developing automated actions to be triggered in certain events, such as when we need to provide alerts on any spending patterns, etc.
+4.
+For Enabling Communications Between You and Us
+Features may be offered that enable communications between you and NIAPL through the App, or other channels such as calls, SMS, WhatsApp, email, post, or through AI-powered chatbots.
+The information you provide may be used:
+– Support your needs efficiently and without delay.
+– To send you updates about Navi Money Manager Services or products of relevance to you, or for other promotional purposes.
+– To respond to your requests or questions.
+– To send you communications.
+5.
+For Marketing and Outreach
+The data collected may be used to market the Navi App and the Navi Money Manager Services by sharing your feedback, ratings and screen names for purely promotion and marketing purposes. Such promotion and marketing may be done, inter alia, via hoardings, banners, pamphlets, calls, SMSes, emails and other means.
+6.
+For Automated Decisions
+The App may provide automated features for customer responses etc. As the App grows, NIAPL will keep adding more automated features to the App.
+7.
+For Legal Compliance and Requirements
+The data collected may be used to investigate or address claims or disputes relating to use of the Navi Money Manager Services, or as otherwise allowed by applicable law, or as requested by regulators, government entities, and official inquiries.
+3. HOW DO WE SHARE THE COLLECTED INFORMATION?
+Summary: Please note that while none of your data is sold, it is shared with third parties for providing you with the Navi Money Manager Services.
+We are very protective about your data. NIAPL may enter into data-sharing agreements or disclose the collected data in order to provide the Navi Money Manager Services and new product offerings to you. The manner in which the collected data is shared, is provided below:
+Type of Party
+Purpose of sharing
+Navi Limited (formerly known as Navi Technologies Limited)
+– Availing the Navi Money Manager Services on the App
+– Analyzing customer behaviour, conducting research into customer behaviour and contacting the customers for the said purpose, and to automate our marketing, communications and outreach efforts.
+– Customer support services
+– Analysing transaction behaviour.
+– Developing and maintaining tech systems.
+– Availing cloud services.
+– Availing data and analytics services.
+– Availing cyber-security and disaster recovery services.
+– Personalisation and / or tailoring any communications that we may send you.
+– For enabling communications;
+Third parties listed in the table below
+Data is shared with service providers only on a “need to know” basis viz. only what is required for providing uninterrupted service to NIAPL, and its customers. All the service providers are bound by the contractual obligations.
+Some of these functionalities may include:
+– Availing cloud services
+– Account Aggregator services
+Government and Regulatory Agencies
+If any governmental authority or law enforcement officers request or require any information and NIAPL thinks disclosure is required or appropriate in order to comply with laws, regulations, or a legal process, NIAPL may share such required information with the governmental authority or law enforcement officers.
+Change in Control
+While negotiating or in relation to a change of corporate control such as a restructuring, merger or sale of NIAPL, or its affiliates’ assets, NIAPL may have to disclose its databases and information it has stored in the course of its operations, subject to execution of appropriate confidentiality agreements, and strict compliance with data security requirements.
+Details of the third parties with whom your personal information is shared with are set out below:
+S. No.
+Vendor’s Entity Name
+Address
+Email ID/Website Link
+Purpose of sharing
+1.
+Finarkein Analytics Private Limited
+FL-B-1002, Marvel Albero, SN-41/3/1/1 TO 6 Kondhwa BK., Pune, Maharashtra – 411048
+hello@finarkein.com
+For accessing data from Account Aggregators.
+2.
+Cookiejar Technologies Private Limited
+Kumar Vastu F-801 Sr.No-209/1a, Bhamburda, Near Bhosale Nagar, Range Hills, Pune, Maharashtra – 411030
+info@cookiejar.co.in
+For accessing data from Account Aggregators.
+3.
+NESL Asset Data Limited
+Gresham Assurance House, 4th Floor, Sir P.M. Road, Fort, Mumbai 400 001
+helpdesk@nadl.co.in
+For accessing data from Account Aggregators.
+4.
+Dashboard Account Aggregation Services Private Limited
+R-44, Block- Eternia, Arihant Escapade Devaraj Nagar, Thoraipakkam, Chennai-600090
+general@saafe.in
+For accessing data from Account Aggregators.
+5.
+Finsec AA Solutions Private Limited
+10-2-289/71, Krishna Doyne, #501, Shantinagarm Hyderabad 500 028
+info@onemoney.in
+For accessing data from Account Aggregators.
+SECTION 6: GENERAL
+If you avail any Services from us or our Partners on the App and/or avail any benefits or rewards under the Loyalty Program, Section 6 of this Policy will be applicable to you.
+1. GRIEVANCE OFFICER
+Summary: You may reach out to the Company to enquire about the treatment of your data.
+You may contact the Company on any aspect of this Policy or for any discrepancies/ grievances with respect to your personal data, by writing to the Company at grievance.ntl@navi.com.
+For any grievances relating to the policies of our Partners, you may reach out to:
+Services
+Grievance Officer
+Email ID
+Insurance Services
+Koushik Sangiri
+gro@navi.com
+Mutual Fund Services
+Ms. Sadiqa Bano (Investor Relation Officer)
+mf@navi.com
+2. WHAT ARE YOUR RIGHTS REGARDING THE DATA?
+Summary: We have identified your rights in the table below and the manner in which you may exercise these rights.
+It is important for us that you remain in control of your data. Please write to us at help@navi.com if you wish to exercise any of your rights under the Policy. You shall have the following rights:
+S. No.
+Your Rights
+Details
+1.
+Right to rectification
+In the event that any personal data provided by you is inaccurate, incomplete or outdated then you shall have the right to provide us with the accurate, complete and up to date data and have us rectify such data. It may take up to 10 days to process your request. We urge you to ensure that you always provide us with accurate and correct information/data to ensure your use of the Services is uninterrupted.
+2.
+Right to withdraw consent
+You have the right to withdraw specific consents you have provided under this Policy by writing to us at help@navi.com, or by revoking permissions through the App available under App settings. Should you do so, you may not be able to access some of the features or pages of the App. However, if you have availed any Services from the Partners, we shall have the right to continue processing your information. However, we shall not retain your data and information if it is no longer required by us and there is no legal requirement to retain the same.
+3.
+Right to opt-out
+You can opt out of receiving push notifications through your device settings. You can opt-out of sending promotional and marketing communication by writing to us at help@navi.com. Please note that opting out of receiving push notifications may impact your use of the App.
+4.
+Right to request deletion
+Subject to Paragraph 5 below, you may request deletion of any data collected by us pursuant to this Privacy Policy by reaching out to us through the ‘Help Center’ on the App. Alternatively, you may write to us at cashloan.help@navi.com.
+3. WHAT IS OUR DATA SECURITY PRACTICE?
+Summary: We aspire to keep your data and information as secure as possible.
+We use requisite technical and organizational security measures to ensure a level of protection for personal data appropriate to the nature, scope and purpose of processing personal data, the risks associated with such processing, and the likelihood and severity of the harm that may result from such processing. The transfer of personal data between your end device and us is carried out via best-in-class encryption protocols. If you communicate with us by e-mail, access by third parties cannot be ruled out. In the case of confidential information, we recommend using mail, i.e., post or encrypted e-mail communication (PGP).
+4. CONSENT MECHANISM
+Summary: By opening the Navi Account, you have consented to all our data privacy practices. You can write to help@navi.com if you wish to revoke any consent.
+By setting up a Navi Account, you agree to our processing, storage, usage and sharing of the data provided by you pursuant to this Policy. If you do not agree with any of the terms of this Policy or the Terms or wish to revoke any consent you have provided to us, please write to us at help@navi.com. However, please note that if you revoke any mandatory permissions or revoke the consent to process and store information such as your Navi Account data, then we may not be able to provide you Services. You cannot withdraw your mandatory consents relating to a service once You have availed such service using the App, unless and until You have closed such service with us and/or our Partner.
+5. DATA RETENTION
+Summary: We retain your personal data to the extent we need to. Once the legal basis for the retention expires, we will not hold onto it.
+We shall retain the information for the purposes highlighted in the relevant sections of the Policy We do not retain your personal data for longer than required for the purpose for which the information may be lawfully used. Any requests for data deletion shall be entertained in accordance with our data deletion and retention policies.
+6. CHILDREN’S PRIVACY
+Our Services are not directed to children, and we do not knowingly solicit or collect personal information from persons under the age of 18 (eighteen). Navi App and our Services are available only to persons who can form a legally binding contract under the Indian Contract Act, 1872. If we find out that a child has given us personal information, we will take steps to delete that information and terminate the relevant Navi Account.
+7. COMMUNICATIONS FROM US
+We may, from time to time, contact you via calls, SMS, WhatsApp, emails, and other communication channels. We may also notify you if we need to temporarily suspend the App for maintenance, and keep you informed on security, privacy, or administrative-related communications. You consent to us contacting you via call, SMS, WhatsApp, push notifications, or through any other communication channel. All contacts with you will strictly comply with respect to applicable laws relating to commercial communications.
+8. UPDATES TO THIS NOTICE
+We may occasionally update this Policy. Annual reminders regarding updates to this Policy shall be sent by the Company, through e-mail, App notifications, SMS and other mediums permitted by law, in each case in accordance with applicable law. Use of our Services after an update constitutes consent to the updated notice to the extent permitted by law. Please take the time to periodically review this Policy for the latest information on our privacy practices.
+This clause pertaining to the collection of users’ Gmail data is a temporary addition to our Policy and users’ Gmail data is not collected by Navi as of the date of your viewing of this Policy. However, this provision remains subject to change or removal without prior notice. We advise users to regularly review our Policy for any updates.
