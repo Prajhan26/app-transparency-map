@@ -578,7 +578,7 @@ function startSlider(){
     if (Math.abs(dx) > 40) { go(slide + (dx < 0 ? 1 : -1)); restart(); } };
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const stop = () => { clearInterval(slTimer); slTimer = null; };
-  window.restart = () => { stop(); if (!calm) slTimer = setInterval(() => go(slide + 1), 1000); };
+  window.restart = () => { stop(); if (!calm) slTimer = setInterval(() => go(slide + 1), 2500); };
   el.onmouseenter = stop; el.onmouseleave = restart; el.addEventListener("focusin", stop); el.addEventListener("focusout", restart);
   restart();
 }
