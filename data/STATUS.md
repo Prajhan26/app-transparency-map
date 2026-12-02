@@ -13,6 +13,7 @@
 
 2026-12-02 19:23 glm: exodus manifests done, 29 of 30 found
 2026-12-02 21:18 glm: Task N3 done, 68 of 70 found
+2026-12-02 21:40 glm: store fetch for next70 done, 66 ok, 0 blocked, 4 not_found (fetch_store.py)
 2026-12-02 19:17 claude: independent label pass done; 242/290 agree with grok; 68 cards (48 disagreements + 20 spot-checks) queued for person at localhost:8765
 2026-12-02 19:26 claude: embed proof v1 (keyword misses 15/96, embed recovers 11; copied-policy pairs found); 1B LoRA parked
 2026-12-02 19:28 claude: proof_sheet.csv ready (780 rows, 106 prefilled) -> Grok Task H; Claude reading in parallel

@@ -188,5 +188,12 @@ into `data/store/<package>.json` (contract §4).
 
 ## Results (2026-12-02)
 
+Next-70 batch run (`--apps data/apps_next70.csv`, 21:39–21:40): **66 ok,
+0 blocked, 4 not_found** (of 70) — Play never rate-limited or blocked the run
+at 1 request/second. Not on Play (HTTP 404): mPokket (`com.mpokket.app`),
+MobiKwik (`com.mobikwik_new`), Rummy Circle
+(`com.games24x7.rummycircle.rummy` — also not on Exodus), Tata Neu
+(`com.tatadigital.tcp`). Rummy Circle is expected off Play; for the other
+three, Grok should double-check the package ids in `apps_next70.csv`.
 See the summary the script prints; per-app fields are in each
 `data/store/<package>.json`.
