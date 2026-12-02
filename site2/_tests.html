@@ -26,7 +26,9 @@ async function run(){
   const DD=await fetch("data.json").then(r=>r.json()); const Y=t=>DD.apps.filter(a=>a.says[t]?.answer==="YES").length;
   const hero=$(".t-hero .val").textContent.trim();
   T("U6. Hero number matches data", hero.startsWith(String(Y("installed_apps"))), hero);
-  T("U7. Number tiles and 13 bar rows are clickable", $$(".tile.drillable").length===7 && $$(".hrow").length===13, `${$$(".tile.drillable").length} tiles, ${$$(".hrow").length} rows`);
+  click($('#grid [data-drill="gaps"]')); await wait(80);
+  T("U32. 'Told you vs built' tile opens the gap list", $$("#drill .dr-row").length>0 && $("#drill").textContent.includes("never mentions"), `${$$("#drill .dr-row").length} apps`);
+  T("U7. Number tiles, both hero halves and 13 bar rows are clickable", $$(".tile.drillable").length===6 && $$(".h2c").length===2 && $$(".hrow").length===13, `${$$(".tile.drillable").length} tiles, ${$$(".hrow").length} rows`);
   const drill=async k=>{ click($(`#grid [data-drill="${k}"]`)); await wait(80); };
   await drill("t:shared_partners"); T("U8. 'Shared with partners' opens 22 apps with their sentences", $$("#drill .dr-row").length===Y("shared_partners") && $$("#drill q").length===Y("shared_partners"));
   await drill("t:kept_after_delete"); T("U9. 'Kept after you delete' opens 13 apps", $$("#drill .dr-row").length===Y("kept_after_delete"));

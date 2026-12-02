@@ -301,6 +301,17 @@ a.hlm:hover{background:#B5F000;text-decoration:underline;text-underline-offset:2
 .bw-btn:hover{border-color:var(--ink);box-shadow:inset 0 -4px 0 #C6FF2E}
 .bw-code{position:relative;margin:16px 0 0;padding:12px 16px;border-radius:10px;background:var(--dark);color:#C6FF2E;font:13px/1.4 var(--mono);overflow-x:auto}
 @media(max-width:700px){.bw-links{grid-template-columns:1fr}}
+
+.hero2 .h2row{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:4px}
+.h2c{display:flex;flex-direction:column;gap:8px;text-align:left;background:none;border:0;padding:6px 14px 10px 0;font:inherit;color:inherit;cursor:pointer;border-radius:8px}
+.h2c + .h2c{padding-left:18px;border-left:1px solid var(--line)}
+.hero2 .val{font-size:clamp(64px,7vw,104px)}
+.h2c .cap{margin-top:0;color:var(--ink)} .h2c .cap b{font-weight:600}
+.h2c .more{float:none;margin-top:auto}
+.h2c.on{background:var(--ink);color:var(--paper);padding-left:14px} .h2c.on .cap{color:var(--paper)} .h2c.on .val.acc{color:#8E9DFF}
+.h2note{margin-top:10px;font-size:14px;padding:8px 12px;border-radius:8px;background:var(--accent-wash);border-left:2px solid var(--accent)}
+.gap-t{display:inline-block;font-weight:500;font-size:13px;background:var(--accent-wash);border-radius:6px;padding:1px 8px;margin:4px 4px 0 0}
+@media(max-width:560px){.hero2 .h2row{grid-template-columns:1fr}.h2c + .h2c{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:12px}}
 </style>
 </head>
 <body>
@@ -538,16 +549,29 @@ function renderNumbers(){
   const open = '<span class="more">Show apps ↓</span>';
   const T = (key, cls, inner) => `<div class="tile ${cls} drillable${drillKey===key?" on":""}" data-drill="${key}" role="button" tabindex="0" aria-expanded="${drillKey===key}">${inner}</div>`;
   $("#grid").innerHTML =
-  T("t:installed_apps","t-hero",`<div class="lab">Your other apps ${open}</div>
-    <div class="val acc">${other.length}<small>of ${n}</small></div>
-    <div class="cap" style="margin-top:0;color:var(--ink)">of your apps say in their own privacy policy they can collect information about other apps on your phone.</div>
-    <div class="names">${other.map(a => `<span>${esc(short(a.name))}</span>`).join("") || '<span class="faint">None of your picks</span>'}</div>`) +
+  `<div class="tile t-hero hero2">
+    <div class="lab">Your other apps</div>
+    <div class="h2row">
+      <button class="h2c drillable${drillKey==="t:installed_apps"?" on":""}" data-drill="t:installed_apps">
+        <span class="val acc">${other.length}<small>of ${n}</small></span>
+        <span class="cap">of your apps <b>say</b> in their privacy policy they can collect information about other apps on your phone.</span>
+        <span class="more">Show apps ↓</span></button>
+      <button class="h2c drillable${drillKey==="seeall"?" on":""}" data-drill="seeall">
+        <span class="val acc">${seeAll.length}<small>of ${withRep.length}</small></span>
+        <span class="cap">are <b>built</b> to ask Android for a list of every app on your phone.</span>
+        <span class="more">See what they can see ↓</span></button>
+    </div>
+    ${(() => { const b = seeAll.filter(a => /bank/i.test(a.group)); const t = seeAll.filter(a => /telecom/i.test(a.group));
+      const x = b.length ? `Your bank app${b.length > 1 ? "s" : ""} (${b.map(a => esc(short(a.name))).join(", ")}) ${b.length > 1 ? "are" : "is"} one of them.` :
+                t.length ? `Your telecom app (${t.map(a => esc(short(a.name))).join(", ")}) is one of them.` : "";
+      return x ? `<div class="h2note">${x}</div>` : ""; })()}
+  </div>` +
   `<div class="tile t-bars"><div class="lab">What your apps’ policies say they can take</div>
     <div class="hbar">${topics.map(([t,c]) => `<button class="hrow${drillKey==="t:"+t?" on":""}" data-drill="t:${t}" aria-label="${LBL[t]}: ${c} apps. Show apps"><span>${LBL[t]}</span><span class="track"><span class="bar${t==="installed_apps"?" acc":""}" style="width:${c/maxC*85}%"></span><span class="v" style="left:${c/maxC*85}%">${c}</span></span></button>`).join("")}</div>
     <div class="src" style="margin-top:auto">Tap a row to see the apps · of ${n} selected</div></div>` +
-  T("seeall","",`<div class="lab">See every app ${open}</div><div class="val">${seeAll.length}<small>of ${withRep.length}</small></div>
-    <div class="squares">${withRep.map(a => `<i class="${a.built.can_see_all_apps?"acc":""}" title="${esc(short(a.name))}"></i>`).join("")}</div>
-    <div class="cap">ask Android for permission to see every app installed on your phone.</div>`) +
+  (() => { const g = gapApps(), mine = g.gap.filter(a => picks.size === 0 || picks.has(a.package)), base = g.fresh.filter(a => picks.size === 0 || picks.has(a.package));
+    return T("gaps","",`<div class="lab">Told you vs built ${open}</div><div class="val">${mine.length}<small>of ${base.length}</small></div>
+    <div class="cap">of your apps ask Android for something their own privacy policy never mentions.</div>`); })() +
   T("trackers","",`<div class="lab">Trackers inside ${open}</div><div class="val">${trackers}</div>
     <div class="cap">tracking add-ons across your apps${topT?`. Most: ${esc(short(topT.name))} with ${topT.built.trackers.length}`:""}.</div>`) +
   [["shared_partners","Shared with partners","say they can share your data with partners, advertisers or other companies."],
@@ -586,6 +610,16 @@ function renderDrill(s){
         <span class="dr-app"><b>${esc(short(a.name))}</b><span class="mono">${a.built.trackers.length} trackers${a.built.old_report ? " · old report" : ""}</span></span>
         <span class="dr-bar"><span style="width:${a.built.trackers.length/mx*100}%"></span></span>
         <span class="dr-chips">${a.built.trackers.map(x => `<span>${esc(x.name)}</span>`).join("")}</span></button>`).join("")}</div>`;
+  } else if (drillKey === "gaps"){
+    const g = gapApps(); const list = g.gap.filter(a => picks.size === 0 || picks.has(a.package));
+    const gt = a => a.built.asks_for.filter(t => GAP_TYPES.includes(t) && a.says[t]?.answer === "NOT_MENTIONED");
+    html = head(`${list.length} of your apps ask Android for things their policy never mentions`, "What they told you vs what they built") +
+      (list.length ? `<div class="dr-list">${list.map(a => `<button class="dr-row" data-p="${esc(a.package)}">
+        <span class="dr-app"><b>${esc(short(a.name))}</b><span class="mono">${esc(a.group)}</span></span>
+        <span><span class="mono">App asks Android for</span><br>${gt(a).map(t => `<b class="gap-t">${LBL[t]}</b>`).join(" ")}<br><span class="muted" style="font-size:13px">Its privacy policy doesn’t mention ${gt(a).length > 1 ? "any of these" : "it"}.</span></span>
+        <span class="dr-go">Compare →</span></button>`).join("")}</div>
+        <p class="faint dr-foot">Compared only for apps whose Exodus report is less than a year old. Both readers checked the full policy text. Asking for a permission shows what an app is built to do, not what it sends.</p>`
+      : '<p class="muted">None of the apps you picked.</p>');
   } else if (drillKey === "seeall"){
     const seers = s.filter(a => a.built.can_see_all_apps);
     const mine = s;
