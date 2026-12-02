@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="f" src="index.html?theme=light" style="width:1400px;height:1500px;border:0"></iframe>
+<script>
+onload=()=>setTimeout(()=>{const d=f.contentDocument,w=f.contentWindow;
+  const q=new URLSearchParams(location.search);
+  if(q.get("mode")) d.querySelector(`#map [data-mode="${q.get("mode")}"]`).dispatchEvent(new w.MouseEvent("click",{bubbles:true}));
+  if(q.get("view")) d.querySelector(`#map [data-view="${q.get("view")}"]`).dispatchEvent(new w.MouseEvent("click",{bubbles:true}));
+  setTimeout(()=>d.getElementById(q.get("to")||"map").scrollIntoView(),150);},1200)</script>

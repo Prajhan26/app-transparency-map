@@ -14,6 +14,8 @@ Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
 | [ATM-UI-006](ATM-UI-006-hobbylm-links.md) | HobbyLM-Embed links + Built-with block | shipped |
 | [ATM-UI-007](ATM-UI-007-opening-polish.md) | Opening polish: “I agree” + image + tighter type | shipped |
 | [ATM-UI-008](ATM-UI-008-fact-slider.md) | Word-for-word cards as a slider | shipped |
+| [ATM-UI-009](ATM-UI-009-map-rings-filters.md) | Map: built-to rings in each cell + filters | shipped |
+| [ATM-UI-010](ATM-UI-010-app-cards.md) | App cards (Every app, side by side) | shipped |
 | [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
 
 Locked sections: see [LOCKED.md](LOCKED.md).
