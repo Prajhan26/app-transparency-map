@@ -392,6 +392,13 @@ a.hlm:hover{background:#B5F000;text-decoration:underline;text-underline-offset:2
 .flag.old{opacity:.75}
 .ac-flag.old{background:rgba(226,184,92,.16);color:#F0D49A}
 .tg.gap.old{background:transparent;border-style:dashed;border-color:#7D8DFF}
+
+/* ATM-UI-012 headline highlighter */
+mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgba(43,68,255,.22) 52%,rgba(43,68,255,.22) 92%,transparent 92%);
+  padding:0 .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.fact.active mark.bigmark{background:linear-gradient(180deg,transparent 48%,rgba(43,68,255,.32) 48%,rgba(43,68,255,.32) 94%,transparent 94%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark.bigmark{background:linear-gradient(180deg,transparent 50%,rgba(125,141,255,.35) 50%,rgba(125,141,255,.35) 94%,transparent 94%)}}
+:root[data-theme="dark"] mark.bigmark{background:linear-gradient(180deg,transparent 50%,rgba(125,141,255,.35) 50%,rgba(125,141,255,.35) 94%,transparent 94%)}
 </style>
 </head>
 <body>
@@ -576,22 +583,22 @@ function init(){
 }
 
 const FACTS = [
-  {p:"com.kreditbee.android", who:"Loan app", big:"Says it can read your app list. Even when the app is closed.",
+  {p:"com.kreditbee.android", who:"Loan app", big:"Says it can read your app list. Even when the app is closed.", bh:["your app list","Even when the app is closed"],
    q:"A list of specific installed applications metadata Information is collected, which includes the application name, package name, installed time, updated time, version name and version code of each installed application on Your device. This Information may be collected even when the application is closed or not in use.",
    hl:["each installed application","even when the application is closed or not in use"]},
-  {p:"co.tslc.cashe.android", who:"Loan app", big:"Says it watches your app list to build your credit profile.",
+  {p:"co.tslc.cashe.android", who:"Loan app", big:"Says it watches your app list to build your credit profile.", bh:["watches your app list","your credit profile"],
    q:"Apps Permission: Collect and monitor a list of installed apps on your device for credit profile enrichment",
    hl:["list of installed apps","credit profile enrichment"]},
-  {p:"com.whizdm.moneyview.loans", who:"Loan app", big:"Says it sends your app list to its servers.",
+  {p:"com.whizdm.moneyview.loans", who:"Loan app", big:"Says it sends your app list to its servers.", bh:["sends your app list to its servers"],
    q:"App data: We collect, transmit, and store the installed application's information on our secured moneyview server",
    hl:["transmit, and store the installed application's information"]},
-  {p:"com.games24x7.my11circle.fantasycricket", who:"Fantasy cricket", big:"A cricket game’s policy covers your camera, your bank details and your app list.",
+  {p:"com.games24x7.my11circle.fantasycricket", who:"Fantasy cricket", big:"A cricket game’s policy covers your camera, your bank details and your app list.", bh:["your camera","your bank details","your app list"],
    q:"Our Platform may require access to your camera … Financial information such as Bank account or credit card or debit card … list of apps installed on your device",
    hl:["your camera","Bank account or credit card","list of apps installed"]},
-  {p:"com.dream11.fantasy.cricket.football.kabaddi", who:"Fantasy cricket", big:"A cricket app asks Android for your camera, microphone and location.",
+  {p:"com.dream11.fantasy.cricket.football.kabaddi", who:"Fantasy cricket", big:"A cricket app asks Android for your camera, microphone and location.", bh:["camera, microphone and location"],
    q:"You may also provide to us financial information (including card details, bank account details and any government ID as required)",
    hl:["card details, bank account details"], built:"Android package asks for: camera · microphone · location · 28 trackers inside"},
-  {p:"com.aisle.app", who:"Dating app", big:"Delete your account. They can keep a backup for 3 years.",
+  {p:"com.aisle.app", who:"Dating app", big:"Delete your account. They can keep a backup for 3 years.", bh:["keep a backup for 3 years"],
    q:"we store your details as backup for a safety retention window of upto three years following account deletion",
    hl:["upto three years following account deletion"], extra:"kept"},
 ];
@@ -606,7 +613,7 @@ function renderFacts(){
   $("#facts").innerHTML = FACTS.map(f => { const a = apps.find(x => x.package === f.p); if (!a) return "";
     let q = esc(f.q); f.hl.forEach(h => { q = q.replace(esc(h), `<b>${esc(h)}</b>`); });
     return `<button class="fact" data-p="${esc(f.p)}"><span class="who"><span class="mono">${esc(f.who)} · ${esc(short(a.name))}</span></span>
-      <span class="big">${esc(f.big)}</span><q>${q}</q>${f.built ? `<span class="mono">${esc(f.built)} · Exodus</span>` : ""}
+      <span class="big">${(f.bh || []).reduce((t, h) => t.replace(esc(h), `<mark class="bigmark">${esc(h)}</mark>`), esc(f.big))}</span><q>${q}</q>${f.built ? `<span class="mono">${esc(f.built)} · Exodus</span>` : ""}
       ${f.extra === "kept" ? `<span class="mono">${kept} of ${apps.length} policies say they can keep data after you delete your account</span>` : ""}
       <span class="go">Read it in their policy →</span></button>`; }).join("");
   document.querySelectorAll(".fact").forEach((b, i) => b.onclick = () => { if (i === slide) openDrawer(b.dataset.p); else go(i); });
