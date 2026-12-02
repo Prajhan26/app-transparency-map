@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#888">
+<iframe id="f" src="index.html?theme=light" style="width:1300px;height:900px;border:0;position:absolute;left:-2000px"></iframe>
+<img id="out" style="display:block;width:1080px;height:1350px">
+<script>
+onload=()=>setTimeout(async()=>{const d=f.contentDocument,w=f.contentWindow;
+  const q=new URLSearchParams(location.search);
+  if(q.get("pick")){ d.querySelector("#none").click(); for(const p of q.get("pick").split(",")) d.querySelector(`#groups [data-p="${p}"]`).dispatchEvent(new w.MouseEvent("click",{bubbles:true})); }
+  d.querySelector("#actCard").click(); setTimeout(()=>{ out.src=d.querySelector("#cmImg").src; },2500);},1500)</script>
