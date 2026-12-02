@@ -405,6 +405,42 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
 .told-h em{font-style:normal;color:var(--accent)}
 .told-h .wfw{background:linear-gradient(180deg,transparent 55%,rgba(43,68,255,.2) 55%,rgba(43,68,255,.2) 92%,transparent 92%);padding:0 .08em}
 .told-sub{margin:14px 0 0;font-size:17px;color:var(--ink2)}
+
+/* ATM-UI-014 plain comparison */
+.map.cmp{min-width:860px;border-collapse:collapse}
+.map.cmp thead th{height:auto;vertical-align:bottom;text-align:left;padding:14px 14px 10px;font-size:12px;font-weight:500;color:var(--ink2);border-bottom:1px solid var(--line)}
+.map.cmp thead th.c-gap{color:var(--accent)}
+.map.cmp td,.map.cmp th.c-app{height:auto;width:auto;text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line2)}
+.map.cmp th.c-app{position:sticky;left:0;background:var(--card);width:190px;font-weight:400}
+.map.cmp th.c-app b{display:block;font-weight:500;font-size:14px} .map.cmp th.c-app .mono{font-size:10px}
+.map.cmp td.c-gap{background:var(--accent-wash);min-width:210px;width:24%}
+.cnum{display:inline-block;min-width:22px;font-family:var(--mono);font-size:11px;color:var(--ink3);margin-right:4px}
+.cchip{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 7px;margin:2px 4px 2px 0;background:var(--paper)}
+.cchip.see{border-color:var(--accent);color:var(--accent);font-weight:500}
+.cchip.gapchip{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:500}
+.cchip.gapchip.old{background:transparent;color:var(--accent);border-style:dashed}
+.none{color:var(--ink3);font-size:12px}
+.ac-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ac-nums span{display:flex;flex-direction:column;gap:2px;font-size:11.5px;color:#A7A49E;background:rgba(255,255,255,.04);border-radius:10px;padding:8px 10px}
+.ac-nums b{font-size:26px;font-weight:400;color:#ECEAE5;letter-spacing:-.02em;line-height:1}
+.ac-nums span.hot{background:rgba(125,141,255,.2);color:#DCE1FF} .ac-nums span.hot b{color:#fff}
+
+/* ATM-UI-015 end goal */
+.act{margin-top:72px;border-top:1px solid var(--ink);padding-top:28px}
+.act-h{margin:0;font-weight:500;font-size:clamp(34px,5vw,60px);letter-spacing:-.045em;line-height:1}
+.act-h .wfw{background:linear-gradient(180deg,transparent 55%,rgba(43,68,255,.2) 55%,rgba(43,68,255,.2) 92%,transparent 92%);padding:0 .08em}
+.act-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px;border-left:1px solid var(--line)}
+.act-c{position:relative;padding:14px 18px 20px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.act-c::before{content:"";position:absolute;top:-4px;left:-4px;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.act-n{font-size:56px;font-weight:600;letter-spacing:-.05em;line-height:1;align-self:flex-end}
+.act-c b{font-size:18px;font-weight:500;letter-spacing:-.01em;border-top:1px solid var(--line);padding-top:10px}
+.act-c p{margin:0;font-size:14px;color:var(--ink2);line-height:1.5}
+.act-c q{color:var(--ink);quotes:"“" "”"}
+.path{font-family:var(--mono);font-size:12px;color:var(--ink);background:var(--accent-wash);padding:1px 5px;border-radius:4px}
+.act-btn{margin-top:auto;align-self:flex-start;border:0;border-radius:999px;background:var(--accent);color:#fff;padding:11px 18px;font-size:14px}
+.act-btn:hover{filter:brightness(1.08)}
+@media(max-width:900px){.act-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.act-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -471,7 +507,7 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
   </section>
 
   <section id="map">
-    <div class="sh"><div class="num">03</div><div><h2>Every app, side by side</h2><p>A dot means the app’s privacy policy says it can take that. A <b class="ring-word">blue ring</b> means the app also asks Android for it. A <b class="ring-word">ring around a dash</b> means it asks Android for something its policy never mentions. Tap any app for the exact sentences.</p></div></div>
+    <div class="sh"><div class="num">03</div><div><h2>Every app, side by side</h2><p>For each app: what it <b>told you</b> it can take, what its app <b>asks your phone</b> for, and <b class="ring-word">🚩 what it asks for but never told you</b>. Tap any app for the exact sentences.</p></div></div>
     <div class="mbar">
       <div class="seg3" role="tablist" aria-label="Which apps">
         <button data-mode="mine" class="on">My apps</button><button data-mode="all">All apps</button><button data-mode="gaps">🚩 Only apps with a gap</button>
@@ -481,19 +517,23 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
       </div>
     </div>
     <div class="gchips" id="gchips"></div>
-    <div class="legend">
-      <span><i class="mk yes"></i>Policy says it can</span>
-      <span><span class="cell-ring"><i class="mk yes"></i></span>…and the app asks Android for it</span>
-      <span><span class="cell-ring gap"><i class="mk nm"></i></span>🚩 Asks Android, policy never mentions it</span>
-      <span><span class="cell-ring gap old"><i class="mk nm"></i></span>🚩? Same, but from an app version over a year old</span>
-      <span><i class="mk no"></i>Says it does not</span>
-      <span><i class="mk un"></i>Unclear</span>
-      <span><i class="mk nm"></i>Not mentioned</span>
-      <span><i class="mk nc"></i>Not checked</span>
-    </div>
     <div class="cards" id="cards"></div>
-    <div class="mapwrap" id="mapwrapT" hidden><table class="map" id="mapt"></table></div>
-    <p class="faint" style="font-size:12px;margin-top:12px">🚩 uses app versions from the last year. 🚩? marks a possible gap from an older app version (the year is shown); a newer version may differ. A permission shows what an app is built to do, not what it sends.</p>
+    <div class="mapwrap" id="mapwrapT" hidden><table class="map cmp" id="mapt"></table></div>
+    <p class="faint" style="font-size:12px;margin-top:12px">🚩 compares today’s privacy policy with the app version from the last year. When we only have an older app version, the chip shows its year (for example “SMS · 2024 app”); a newer version may differ. “Asks your phone for” means the app is built to request it, not that it sends anything.</p>
+    <div class="act" id="act">
+      <h2 class="act-h">What you can do <span class="wfw">right now.</span></h2>
+      <div class="act-grid">
+        <div class="act-c"><span class="act-n">1</span><b>Switch off what you never agreed to</b>
+          <p>On Android: <span class="path">Settings → Apps → the app → Permissions</span>. Turn off contacts, SMS, microphone or location for any app that doesn’t need them. The app keeps working; it asks again if a feature needs it.</p></div>
+        <div class="act-c"><span class="act-n">2</span><b>Delete the app, then the account</b>
+          <p>Uninstalling stops the app asking your phone for anything. Your account is separate: <span id="actKept">46</span> of these policies say they can keep data after you delete it, so ask them to delete yours too.</p></div>
+        <div class="act-c"><span class="act-n">3</span><b>Ask them, in writing</b>
+          <p>Every policy lists a privacy or grievance contact. One line works: <q>Why does your app ask for my contacts, and what do you do with them?</q></p></div>
+        <div class="act-c share"><span class="act-n">4</span><b>Tell one person</b>
+          <p>Most people never read the policy. Send them this page and let them tick their own apps.</p>
+          <button class="act-btn" id="actShare">Share this page →</button></div>
+      </div>
+    </div>
   </section>
 
   <section id="built">
@@ -508,7 +548,7 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
       <div class="card">
         <div class="mono">Permission: see every installed app</div>
         <div class="big acc" style="margin-top:14px" id="qapN"></div>
-        <p class="muted" style="margin:8px 0 0">of the 29 apps with a public report ask Android for permission to see every app on your phone.</p>
+        <p class="muted" style="margin:8px 0 0">of the <span id="qapBase">96</span> apps with a public report ask Android for permission to see every app on your phone.</p>
         <div class="pairs" id="qapList"></div>
         <p class="faint" style="font-size:12px;margin-top:20px">Asking for a permission shows what an app is built to do. It does not show what the app sends anywhere.</p>
       </div>
@@ -581,7 +621,7 @@ function init(){
   picks = new Set(Array.isArray(saved) && saved.length ? saved : apps.map(a => a.package));
   { const f = document.querySelector('.dict-foot'); if (f) f.firstChild.textContent = `${apps.length} privacy policies · ${D.meta.embed_proof.sentences_read.toLocaleString('en-IN')} sentences · read for you below`; }
   document.querySelectorAll('.bw-p').forEach(el => el.innerHTML = el.innerHTML.replace('{SENT}', D.meta.embed_proof.sentences_read.toLocaleString('en-IN')));
-  renderPicker(); renderStatic(); renderFacts(); renderAll(); openFromHash();
+  renderPicker(); renderStatic(); renderFacts(); renderAll(); wireAct(); openFromHash();
   $("#q").oninput = renderPicker;
   $("#all").onclick = () => { picks = new Set(apps.map(a => a.package)); save(); renderPicker(); renderAll(); };
   $("#none").onclick = () => { picks = new Set(); save(); renderPicker(); renderAll(); };
@@ -839,29 +879,23 @@ function renderMap(){
   $("#cards").hidden = mapView !== "cards"; $("#mapwrapT").hidden = mapView !== "table";
   renderCards(s);
   if (!s.length){ $("#mapt").innerHTML = '<tbody><tr><td style="padding:28px;text-align:left;color:var(--ink2)">No apps here. Try “All apps”.</td></tr></tbody>'; return; }
-  let h = `<thead><tr><th class="app" style="vertical-align:bottom;padding-bottom:12px"><span class="mono">App</span></th>${
-    T.map(t => `<th class="${t==="installed_apps"?"acc":""}" scope="col"><span class="rot">${LBL[t]}</span></th>`).join("")
-  }<th class="sep" scope="col"><span class="rot">Sees every app</span></th><th scope="col"><span class="rot">Permissions</span></th><th scope="col" class="trk-wrap"><span class="rot" style="margin-left:0">Trackers</span></th></tr></thead><tbody>`;
-  for (const [g, as] of groupsOf(s)){
-    h += `<tr class="grp"><th colspan="${T.length+4}">${esc(g)}</th></tr>`;
-    for (const a of as){
-      const b = a.built, ok = b.status === "ok";
-      h += `<tr data-p="${esc(a.package)}" tabindex="0" aria-label="${esc(short(a.name))}: open details"><th class="app" scope="row">${esc(short(a.name))}${gapsOf(a).length ? ' <span class="flag">🚩</span>' : oldGapsOf(a).length ? ` <span class="flag old" title="Possible gap, app version from ${yr(a)}">🚩?</span>` : ""}</th>${
-        T.map(t => `<td class="${t==="installed_apps"?"acc":""}" data-t="${t}">${cell(a, t)}</td>`).join("")
-      }<td class="sep" data-b="see">${ok ? (b.can_see_all_apps ? '<i class="mk sq"></i>' : '<i class="mk nm"></i>') : '<i class="mk nc"></i>'}</td>
-      <td class="num-cell">${ok ? b.permission_count : "–"}</td>
-      <td class="trk-wrap">${ok ? `<span class="trk">${b.trackers.slice(0,28).map(()=>"<i></i>").join("")}</span><span>${b.trackers.length}</span>` : '<span>no report</span>'}</td></tr>`;
-    }
+  const rows = [...s].sort((x, y) => (gapsOf(y).length * 10 + oldGapsOf(y).length) - (gapsOf(x).length * 10 + oldGapsOf(x).length) || short(x.name).localeCompare(short(y.name)));
+  const chips = (ts, cls = "") => ts.length ? ts.map(t => `<span class="cchip ${cls}">${LBL[t]}</span>`).join("") : '<span class="none">—</span>';
+  let h = `<thead><tr><th class="c-app">App</th><th class="c-gap">🚩 Asks for, but never told you</th><th>They told you they can take</th><th>Their app asks your phone for</th></tr></thead><tbody>`;
+  for (const a of rows){
+    const b = a.built, ok = b.status === "ok", g = gapsOf(a), og = oldGapsOf(a);
+    const told = T.filter(t => isYes(a, t)), ask = T.filter(t => asks(a, t));
+    h += `<tr data-p="${esc(a.package)}" tabindex="0" aria-label="${esc(short(a.name))}: open details">
+      <th class="c-app" scope="row"><b>${esc(short(a.name))}</b><span class="mono">${esc(a.group)}</span></th>
+      <td class="c-gap">${g.length || og.length ? g.map(t => `<span class="cchip gapchip">${LBL[t]}</span>`).join("") + og.map(t => `<span class="cchip gapchip old">${LBL[t]} · ${yr(a)} app</span>`).join("") : '<span class="none">None</span>'}</td>
+      <td class="c-told"><span class="cnum">${told.length}</span>${chips(told)}</td>
+      <td class="c-ask">${ok ? `<span class="cnum">${ask.length}</span>${chips(ask)}${b.can_see_all_apps ? '<span class="cchip see">Every app on your phone</span>' : ""}` : '<span class="none">No public report for its app</span>'}</td>
+</tr>`;
   }
   $("#mapt").innerHTML = h + "</tbody>";
   document.querySelectorAll("#mapt tbody tr[data-p]").forEach(tr => {
     tr.onclick = () => openDrawer(tr.dataset.p);
     tr.onkeydown = e => { if (e.key === "Enter" || e.key === " "){ e.preventDefault(); openDrawer(tr.dataset.p); } };
-    tr.querySelectorAll("td[data-t]").forEach(td => {
-      td.onmousemove = ev => { const a = apps.find(x => x.package === tr.dataset.p), t = td.dataset.t, e = a.says[t];
-        const extra = isGap(a, t) ? "<br>🚩 Its app asks Android for this; the policy never mentions it." : isOldGap(a, t) ? `<br>🚩? Possible gap: the app version from ${yr(a)} asked Android for this; today’s policy never mentions it.` : asks(a, t) ? "<br>Its app also asks Android for this." : "";
-        showTip(ev, `<b>${esc(short(a.name))} · ${LBL[t]}</b><br>${e ? ANS[e.answer] : "Not checked"}${extra}${e?.sentence ? `<span class="s">“${esc(e.sentence.slice(0,180))}${e.sentence.length>180?"…":""}”</span>` : ""}`); };
-      td.onmouseleave = hideTip; });
   });
 }
 
@@ -882,19 +916,19 @@ function renderCards(list){
     const body = tab === "say" ? (yes.length ? `<ul class="cl">${yes.map(t => `<li><b>${LBL[t]}</b><span>“${esc((a.says[t].sentence || "").slice(0,140))}${(a.says[t].sentence||"").length > 140 ? "…" : ""}”</span></li>`).join("")}</ul>` : '<p class="muted">Nothing on our list.</p>')
       : tab === "built" ? (ok ? `<ul class="cl"><li><b>Sees every app</b><span>${b.can_see_all_apps ? "Yes" : "No"}</span></li><li><b>Asks Android for</b><span>${ask.map(t => LBL[t]).join(", ") || "none of our 13"}</span></li><li><b>Trackers inside</b><span>${b.trackers.length}${b.trackers.length ? ": " + b.trackers.slice(0,6).map(x => esc(x.name)).join(", ") + (b.trackers.length > 6 ? "…" : "") : ""}</span></li></ul>` : '<p class="muted">No public Exodus report for this app.</p>')
       : (g.length ? `<ul class="cl">${g.map(t => `<li><b>🚩 ${LBL[t]}</b><span>The app asks Android for it. The privacy policy never mentions it.</span></li>`).join("")}</ul>`
-        : og.length ? `<ul class="cl">${og.map(t => `<li><b>🚩? ${LBL[t]}</b><span>Possible gap: the app version from ${yr(a)} asked Android for it, and today’s privacy policy never mentions it. A newer app version may differ.</span></li>`).join("")}</ul>`
+        : og.length ? `<ul class="cl">${og.map(t => `<li><b>🚩 ${LBL[t]} · ${yr(a)} app</b><span>Possible gap: the app version from ${yr(a)} asked Android for it, and today’s privacy policy never mentions it. A newer app version may differ.</span></li>`).join("")}</ul>`
         : `<p class="muted">${b.old_report ? `No gaps in the app version from ${yr(a)}.` : "No gaps: everything its app asks for, the policy mentions."}</p>`);
     return `<article class="acard" data-p="${esc(a.package)}" id="app-${esc(a.package)}">
       <div class="ac-vis">
-        <div class="ac-top">${icon(a)}<span class="mono">${esc(a.group)}</span>${g.length ? '<span class="ac-flag">🚩 gap</span>' : og.length ? `<span class="ac-flag old">🚩? possible gap · ${yr(a)}</span>` : ""}</div>
-        <div class="ac-strip">${T.map(t => `<span class="sd" title="${LBL[t]}">${cell(a, t)}</span>`).join("")}</div>
+        <div class="ac-top">${icon(a)}<span class="mono">${esc(a.group)}</span>${g.length ? '<span class="ac-flag">🚩 gap</span>' : og.length ? `<span class="ac-flag old">🚩 from ${yr(a)} app</span>` : ""}</div>
+        <div class="ac-nums"><span><b>${yes.length}</b>Told you</span><span><b>${ok ? ask.length : "–"}</b>Asks your phone for</span><span class="${g.length || og.length ? "hot" : ""}"><b>${g.length + og.length}</b>🚩 Never told you</span></div>
         <div class="ac-head">${head}</div>
       </div>
       <h3 class="ac-title">${esc(short(a.name))}</h3>
       <div class="ac-meta"><span>🛡 ${ok ? `Exodus report ${esc((b.report_date || "").slice(0,7))}` : "No Exodus report"}</span><span>📡 ${ok ? b.trackers.length + (b.trackers.length === 1 ? " tracker" : " trackers") : "–"}</span>${b.old_report ? '<span class="old">old report</span>' : ""}</div>
       <p class="ac-desc">${desc}</p>
-      <div class="ac-tags">${g.map(t => `<span class="tg gap">🚩 ${LBL[t]}</span>`).join("")}${og.map(t => `<span class="tg gap old">🚩? ${LBL[t]}</span>`).join("")}${yes.filter(t => !g.includes(t)).slice(0, 6).map(t => `<span class="tg${t === "installed_apps" ? " acc" : ""}">${LBL[t]}</span>`).join("")}${yes.length > 6 ? `<span class="tg more">+${yes.length - 6}</span>` : ""}</div>
-      <div class="ac-tabs" role="tablist">${[["say","They say"],["built","Built to do"],["gaps", og.length && !g.length ? "🚩? Possible gaps" : "🚩 Gaps"]].map(([k, l]) => `<button role="tab" aria-selected="${tab === k}" class="${tab === k ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>
+      <div class="ac-tags">${g.map(t => `<span class="tg gap">🚩 ${LBL[t]}</span>`).join("")}${og.map(t => `<span class="tg gap old">🚩 ${LBL[t]} · ${yr(a)} app</span>`).join("")}${yes.filter(t => !g.includes(t)).slice(0, 6).map(t => `<span class="tg${t === "installed_apps" ? " acc" : ""}">${LBL[t]}</span>`).join("")}${yes.length > 6 ? `<span class="tg more">+${yes.length - 6}</span>` : ""}</div>
+      <div class="ac-tabs" role="tablist">${[["say","Told you"],["built","Asks your phone"],["gaps","🚩 Never told you"]].map(([k, l]) => `<button role="tab" aria-selected="${tab === k}" class="${tab === k ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>
       <div class="ac-body">${body}</div>
       <div class="ac-foot"><button class="ac-open">Open full comparison →</button><button class="ac-copy" title="Copy a link to this app">⧉ Copy link</button></div>
     </article>`; }).join("");
@@ -906,6 +940,14 @@ function renderCards(list){
       const done = () => { ev.target.textContent = "✓ Copied"; setTimeout(() => ev.target.textContent = "⧉ Copy link", 1400); };
       (navigator.clipboard ? navigator.clipboard.writeText(url).then(done, () => prompt("Copy this link:", url)) : prompt("Copy this link:", url)); };
   });
+}
+
+function wireAct(){
+  const k = apps.filter(a => a.says.kept_after_delete?.answer === "YES").length; const el = $("#actKept"); if (el) el.textContent = k;
+  const b = $("#actShare"); if (!b) return;
+  b.onclick = async () => { const url = location.origin + location.pathname, title = "They told you one thing. Their app asks for more.";
+    try { if (navigator.share) { await navigator.share({title, url}); return; } } catch (e) { return; }
+    try { await navigator.clipboard.writeText(url); b.textContent = "✓ Link copied"; setTimeout(() => b.textContent = "Share this page →", 1600); } catch { prompt("Copy this link:", url); } };
 }
 function openFromHash(){ const m = location.hash.match(/^#app=([\w.]+)/); if (m && apps.some(a => a.package === m[1])) openDrawer(m[1]); }
 window.addEventListener("hashchange", openFromHash);
@@ -930,6 +972,7 @@ function renderStatic(){
 
   const qa = apps.filter(a => a.built.can_see_all_apps);
   $("#qapN").textContent = qa.length;
+  $("#qapBase").textContent = apps.filter(a => a.built.status === "ok").length;
   $("#qapList").innerHTML = qa.map(a => `<div class="pair"><div class="names2"><span>${esc(short(a.name))}</span><span class="mono">${esc(a.group)}</span></div><div class="cnt">Exodus report ${esc(a.built.report_date)} · version ${esc(a.built.version)}</div></div>`).join("");
 
   // barcode

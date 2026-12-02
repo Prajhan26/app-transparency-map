@@ -14,11 +14,13 @@ Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
 | [ATM-UI-006](ATM-UI-006-hobbylm-links.md) | HobbyLM-Embed links + Built-with block | shipped |
 | [ATM-UI-007](ATM-UI-007-opening-polish.md) | Opening polish: “I agree” + image + tighter type | shipped |
 | [ATM-UI-008](ATM-UI-008-fact-slider.md) | Word-for-word cards as a slider | shipped |
-| [ATM-UI-009](ATM-UI-009-map-rings-filters.md) | Map: built-to rings in each cell + filters | shipped |
+| [ATM-UI-009](ATM-UI-009-map-rings-filters.md) | Map: built-to rings in each cell + filters | replaced by 014 (filters kept) |
 | [ATM-UI-010](ATM-UI-010-app-cards.md) | App cards (Every app, side by side) | shipped |
 | [ATM-UI-011](ATM-UI-011-possible-gaps.md) | Old-report gaps shown as possible gaps | shipped |
 | [ATM-UI-012](ATM-UI-012-headline-highlights.md) | Key words highlighted in slider headlines | shipped |
 | [ATM-UI-013](ATM-UI-013-slider-heading.md) | Big heading above the word-for-word slider | shipped |
+| [ATM-UI-014](ATM-UI-014-plain-comparison.md) | Section 03 in plain words | shipped |
+| [ATM-UI-015](ATM-UI-015-what-you-can-do.md) | What you can do right now | shipped |
 | [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
 
 Locked sections: see [LOCKED.md](LOCKED.md).
