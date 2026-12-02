@@ -18,6 +18,7 @@ Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
 | [ATM-UI-010](ATM-UI-010-app-cards.md) | App cards (Every app, side by side) | shipped |
 | [ATM-UI-011](ATM-UI-011-possible-gaps.md) | Old-report gaps shown as possible gaps | shipped |
 | [ATM-UI-012](ATM-UI-012-headline-highlights.md) | Key words highlighted in slider headlines | shipped |
+| [ATM-UI-013](ATM-UI-013-slider-heading.md) | Big heading above the word-for-word slider | shipped |
 | [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
 
 Locked sections: see [LOCKED.md](LOCKED.md).

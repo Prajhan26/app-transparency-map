@@ -405,6 +405,12 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
 .fact.active mark.bigmark{background:linear-gradient(180deg,transparent 48%,rgba(43,68,255,.32) 48%,rgba(43,68,255,.32) 94%,transparent 94%)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark.bigmark{background:linear-gradient(180deg,transparent 50%,rgba(125,141,255,.35) 50%,rgba(125,141,255,.35) 94%,transparent 94%)}}
 :root[data-theme="dark"] mark.bigmark{background:linear-gradient(180deg,transparent 50%,rgba(125,141,255,.35) 50%,rgba(125,141,255,.35) 94%,transparent 94%)}
+
+/* ATM-UI-013 slider heading */
+.told-h{margin:88px 0 0;font-weight:500;font-size:clamp(34px,5.2vw,64px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+.told-h em{font-style:normal;color:var(--accent)}
+.told-h .wfw{background:linear-gradient(180deg,transparent 55%,rgba(43,68,255,.2) 55%,rgba(43,68,255,.2) 92%,transparent 92%);padding:0 .08em}
+.told-sub{margin:14px 0 0;font-size:17px;color:var(--ink2)}
 </style>
 </head>
 <body>
@@ -430,7 +436,8 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
     <span class="ex-big">A fantasy cricket app asks Android to use your <b>camera</b> and your <b>microphone</b>.</span>
     <span class="ex-small">Dream11’s privacy policy doesn’t mention either. <span class="go">See both side by side →</span></span>
   </button>
-  <div class="kicker mono" style="margin-top:56px">And what they did tell you, word for word</div>
+  <h2 class="told-h">And what they <em>did</em> tell you,<br><span class="wfw">word for word.</span></h2>
+  <p class="told-sub">Straight from their own privacy policies. Tap a card to read it in full.</p>
 
   <div class="slider" id="slider" role="region" aria-roledescription="carousel" aria-label="What they told you, word for word">
     <div class="sl-track" id="facts"></div>
