@@ -55,3 +55,6 @@
 2026-12-02 21:37 codex: part 1 done
 2026-12-02 21:38 claude: codex main reading joined from 6 parts (3045 rows; 71% row agreement with grok)
 2026-12-02 21:39 claude: 95 apps merged and live in site2 + dist; HobbyLM-Embed links (HF/LangChain/GitHub) + Built-with block; feedback link -> Google Form placeholder; 229 disagreements in data/next70/disagreements.csv
+
+2026-12-02 21:49 grok: Task N4b done, 181 answers in data/next70/read_grok_b.csv
+2026-12-02 22:03 claude: 99 apps merged (late 4 added); dist rebuilt; all checks pass

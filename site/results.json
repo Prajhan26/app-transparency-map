@@ -1,19 +1,19 @@
 {
  "meta": {
   "generated_on": "2026-12-02",
-  "n_apps": 95,
+  "n_apps": 99,
   "models": {
    "embed": "HobbyLM-Embed 140M (harims95/hobbylm-embed-140m)"
   },
   "reviewed": {
    "method": "Every answer was reached independently by two AI reviewers (Grok and Claude; a second full-text pass by Claude and Codex). Only answers both reviewers agree on are shown",
-   "shown": 969,
-   "total_cells": 1235
+   "shown": 1002,
+   "total_cells": 1287
   },
   "tracker_list": "Exodus Privacy public reports",
   "embed_proof": {
-   "sentences_read": 20881,
-   "policies": 95,
+   "sentences_read": 21949,
+   "policies": 99,
    "keyword_miss": {
     "confirmed_yes": 96,
     "keyword_missed": 15,
@@ -612,7 +612,8 @@
     "co.tslc.cashe.android",
     "com.mpokket.app",
     "indwin.c3.shareapp",
-    "org.altruist.BajajExperia"
+    "org.altruist.BajajExperia",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://www.kreditbee.in/privacy-policy",
@@ -625,32 +626,32 @@
      "sentence": "Consent to access Your Location and IP Information Customer KYC, Fraud Prevention Consent type: One-time Mandatory 16.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "sms": {
      "answer": "YES",
      "sentence": "SMS and Installed apps Information We collect, store and monitor SMS Information from your device.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 3
+     "peers_yes": 3,
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "A list of specific installed applications metadata Information is collected, which includes the application name, package name, installed time, updated time, version name and version code of each installed application on Your device.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "UNCLEAR",
@@ -664,38 +665,38 @@
      "answer": "YES",
      "sentence": "All Information collected for supporting customer KYC, underwriting and loan processing activities is used to analyse Your creditworthiness, loan eligibility, KYC documents and current employment verification as per instructions from our Lending Partners and to provide You with the Digital Lending Services i.e. facilitating loans and providing the terms of Your loan by our Lending Partners to You.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "This also provides us critical usage Information and feedback Information on the activity on the Application.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "Please note that we will address a request to modify/delete Your personal Information or revoke any consents only upon closure of all ongoing Additional Services/transaction accounts. 5.3 With respect to NL Data under this Part D which is collected by the Additional Service Partners, please refer to the privacy policy(ies) and data retention policy(ies) of the respective Additional Service Partners.",
      "keyword_would_miss": false,
      "peers_yes": 4,
-     "peers_total": 5
+     "peers_total": 6
     },
     "mic_camera": {
      "answer": "YES",
      "sentence": "Consent to access Your camera (to share photos of necessary documents) Provision of KreditBee UPI Services Consent type: Recurring Mandatory 13.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We will share Your Information with the following categories of third parties and for the purposes as described below: S.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     }
    },
    "built": {
@@ -1177,7 +1178,8 @@
     "com.myntra.android",
     "com.fsn.nykaa",
     "com.ril.ajio",
-    "com.tatadigital.tcp"
+    "com.tatadigital.tcp",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.flipkart.com/pages/privacypolicy",
@@ -1190,8 +1192,8 @@
      "sentence": "With your consent, we may have access to your SMS, instant messages, contacts in your directory, location, camera, photo gallery and device information and we may also request you to provide your PAN, credit information report (from credit agencies), GST Number, Government issued ID cards/number and Know-Your-Customer (KYC) details to: (i) check your eligibility for certain products and services like insurance, credit and payment products;",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "contacts": {
      "answer": "YES",
@@ -1242,36 +1244,36 @@
     },
     "device_ids": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "We may collect personal data (such as email address, delivery address, name, phone number, credit card/debit card and other payment instrument details or medical or health related information) from you when you set up an account or transact with us or participate in any event or contest.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "usage": {
      "answer": "YES",
      "sentence": "We collect and analyse your personal data relating to your buying behavior, browsing patterns, preferences, and other information that you choose to provide while interacting with our Platform.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "Additionally, we may also disclose your personal data to third parties, such as our sellers, business partners.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "We retain your personal data in accordance with applicable laws, for a period no longer than is required for the purpose for which it was collected or as required under any applicable law.",
      "keyword_would_miss": false,
      "peers_yes": 1,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -1340,7 +1342,8 @@
     "com.activision.callofduty.shooter",
     "com.dts.freefiremax",
     "com.miniclip.carrom",
-    "com.pubg.imobile"
+    "com.pubg.imobile",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://www.dream11.com/about-us/privacypolicy",
@@ -1350,23 +1353,23 @@
    "says": {
     "contacts": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 3,
-     "peers_total": 5
+     "peers_yes": 4,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 3
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 4
+     "peers_total": 5
     },
     "installed_apps": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "photos_files": {
      "answer": "NOT_MENTIONED",
@@ -1376,7 +1379,7 @@
     "mic_camera": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 1,
-     "peers_total": 3
+     "peers_total": 4
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -1387,29 +1390,29 @@
      "answer": "YES",
      "sentence": "We also collect metadata such as your device ID, IP address, app version of the Platform, interaction logs, location information (when enabled), diagnostics and crash data, cookies, etc.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "financial": {
      "answer": "YES",
      "sentence": "You may also provide to us financial information (including card details, bank account details and any government ID as required) you choose to complete transactions.",
      "keyword_would_miss": false,
-     "peers_yes": 3,
-     "peers_total": 4
+     "peers_yes": 4,
+     "peers_total": 5
     },
     "usage": {
      "answer": "YES",
      "sentence": "We also collect metadata such as your device ID, IP address, app version of the Platform, interaction logs, location information (when enabled), diagnostics and crash data, cookies, etc.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may share your personal information with:",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
@@ -1423,8 +1426,8 @@
      "sentence": "We also collect metadata such as your device ID, IP address, app version of the Platform, interaction logs, location information (when enabled), diagnostics and crash data, cookies, etc.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     }
    },
    "built": {
@@ -2422,7 +2425,8 @@
     "co.tslc.cashe.android",
     "com.mpokket.app",
     "indwin.c3.shareapp",
-    "org.altruist.BajajExperia"
+    "org.altruist.BajajExperia",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://moneyview.in/privacy-policy-loans",
@@ -2434,45 +2438,45 @@
      "answer": "YES",
      "sentence": "However, We may take a one-time access of Your camera, microphone, location (fine and coarse GPS data), or any other facility for the purpose of onboarding or KYC checks (for such instance of access), after obtaining Your explicit consent, each time you avail certain Services.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NO",
      "sentence": "We do not access Your mobile phone resources such as contact list, call logs, telephony functions, and files & media (except as disclosed above in order to enable You to upload documents).",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "sms": {
      "answer": "YES",
      "sentence": "Data from SMSs: With Your permission, We collect, transmit and store transactional SMS data from Your phone on Our secured moneyview server (https://app-moneyview.whizdm.com) to verify and analyse Your financial position, to determine Your cash flow, credits, income, and spending pattern.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 3
+     "peers_yes": 3,
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NO",
      "sentence": "We do not access Your mobile phone resources such as contact list, call logs, telephony functions, and files & media (except as disclosed above in order to enable You to upload documents).",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "App data: We collect, transmit, and store the installed application's information on our secured moneyview server (https://app-moneyview.whizdm.com).",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "mic_camera": {
      "answer": "YES",
      "sentence": "However, We may take a one-time access of Your camera, microphone, location (fine and coarse GPS data), or any other facility for the purpose of onboarding or KYC checks (for such instance of access), after obtaining Your explicit consent, each time you avail certain Services.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -2483,36 +2487,36 @@
      "answer": "UNCLEAR",
      "sentence": "Device data: This includes Your IP addresses, browser types and versions, time zone settings, operating systems, and device information.",
      "keyword_would_miss": true,
-     "peers_yes": 3,
-     "peers_total": 5
+     "peers_yes": 4,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Financial data: This includes Your past credit history, income details, details of loans issued or otherwise applied for through the Platform, payments, and repayments thereof, bank account details, and bank account statements.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "Information We collect about You and Your device: Each time You visit the Platform or use the Services, We will automatically collect personal data through the use of tools like cookies.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We share Your information with Lenders and third parties, to contact You regarding any loan product You express interest in or for completing a loan application, KYC check, collection of KYC documents, bank authentication purpose, to perform employment checks, for NACH registrations, and loan repayment purposes.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
      "sentence": "However, in some instances, We will be unable to facilitate requests for the deletion of Your data in compliance with legal obligations, or in accordance with applicable laws, which may require Us to store data for longer periods of time.",
      "keyword_would_miss": true,
      "peers_yes": 3,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -2587,7 +2591,8 @@
     "co.tslc.cashe.android",
     "com.mpokket.app",
     "indwin.c3.shareapp",
-    "org.altruist.BajajExperia"
+    "org.altruist.BajajExperia",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://www.fibe.in/privacy-policy/",
@@ -2600,31 +2605,31 @@
      "sentence": "You understand and acknowledge that the Company reserves the right to track your location (Track) during the provision of the Services, and in the event that you stop, cease, discontinue to use or avail the Services, through the deletion or uninstallation of the Mobile App or otherwise, till the event that your obligations to pay the Outstanding Amount(s) exist.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "call_logs": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "mic_camera": {
      "answer": "UNCLEAR",
      "sentence": "Subject to any applicable laws, any communication shared by you via the Platform or through the blogs, reviews or otherwise to us (including without limitation contents, images, audio, financial information, feedback etc. collectively Feedback) is on a non-confidential basis, and we are under no obligation to refrain from reproducing, publishing or otherwise using it in any way or for any purpose.",
      "keyword_would_miss": true,
      "source": "sweep",
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -2633,36 +2638,36 @@
     },
     "device_ids": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 3,
-     "peers_total": 5
+     "peers_yes": 4,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Financial details: bank account information, UPI transaction data, and loan account data.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "We may set cookies to track your use of the Platform.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "These third parties may have access to your information only for the purposes of performing these tasks on our behalf and under obligations like those in this Privacy Policy.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
      "sentence": "Please note, however, that there might be latency in deleting Personal Information from our servers and we shall have right to retain copies of the information if required for Legal, Regulatory, Complaince or audit purpose.",
      "keyword_would_miss": false,
      "peers_yes": 3,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -2735,7 +2740,8 @@
     "com.earlysalary.android",
     "com.mpokket.app",
     "indwin.c3.shareapp",
-    "org.altruist.BajajExperia"
+    "org.altruist.BajajExperia",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://info.cashe.co.in/privacy-policy.html",
@@ -2747,53 +2753,53 @@
      "answer": "YES",
      "sentence": "We may also collect the location data, if enabled by you to do so.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NO",
      "sentence": "We will desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions from user phone resources.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "sms": {
      "answer": "UNCLEAR",
      "sentence": "We will only access those messages that are relevant to this purpose and will not read / store/share irrelevant or personal messages in any form or manner.",
      "keyword_would_miss": true,
-     "peers_yes": 3,
-     "peers_total": 3
+     "peers_yes": 4,
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NO",
      "sentence": "We will desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions from user phone resources.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "Apps Permission: Collect and monitor a list of installed apps on your device for credit profile enrichment Accounts Permissions Collect and monitor the list of accounts on your device for credit profile enrichment.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "photos_files": {
      "answer": "NO",
      "sentence": "We will desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions from user phone resources.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 3,
-     "peers_total": 3
+     "peers_yes": 4,
+     "peers_total": 4
     },
     "mic_camera": {
      "answer": "YES",
      "sentence": "We will ensure that access to camera, microphone, location or any other facility necessary for the purpose of on-boarding/ KYC requirements and only with the explicit consent of the user.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -2804,36 +2810,36 @@
      "answer": "YES",
      "sentence": "Phone Permission: Collect and monitor specific information about your device including your hardware model, operating system and version, unique device identifiers like IMEI and serial number, user profile information and mobile network information to uniquely identify the devices and ensure that unauthorized devices are not able to act on your behalf to prevent frauds.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "We collect and monitor only your financial transaction SMS, names of transacting parties, transaction description and amount to perform a credit risk assessment.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "We may collect the Usage data, including but not limited to access date and time, platform features and/or pages viewed, type of browser, hardware models, operating systems and versions, software, mobile network data, etc.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We want to inform users of this service that these third parties have access to your personal information.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "This means that we may retain your personal data for a reasonable period after your last interaction with us.",
      "keyword_would_miss": false,
      "peers_yes": 4,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -3693,7 +3699,8 @@
     "com.myntra.android",
     "com.fsn.nykaa",
     "com.ril.ajio",
-    "com.tatadigital.tcp"
+    "com.tatadigital.tcp",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.amazon.in/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
@@ -3706,8 +3713,8 @@
      "sentence": "the internet protocol (IP) address used to connect your computer to the internet; login, e-mail address, and password; the location of your device or computer; content interaction information, such as content downloads, streams, and playback details, including duration and number of simultaneous streams and downloads, and network details for streaming and download quality, including information about your internet service provider; device metrics such as when a device is in use, application usage, connectivity data, and any errors or event failures;",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
@@ -3740,22 +3747,22 @@
      "answer": "YES",
      "sentence": "We may also use device identifiers, cookies, and other technologies on devices, applications, and our web pages to collect browsing, usage, or other technical information.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "usage": {
      "answer": "YES",
      "sentence": "We may also use device identifiers, cookies, and other technologies on devices, applications, and our web pages to collect browsing, usage, or other technical information.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "Third-party advertising partners may collect information about you when you interact with their content, advertising, and services.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     }
    },
    "built": {
@@ -3808,7 +3815,8 @@
     "com.myntra.android",
     "com.fsn.nykaa",
     "com.ril.ajio",
-    "com.tatadigital.tcp"
+    "com.tatadigital.tcp",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.meesho.com/legal/privacy",
@@ -3820,8 +3828,8 @@
      "answer": "YES",
      "sentence": "Location information: Our applications collect real-time information about the location of your device, as permitted by you.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
@@ -3864,36 +3872,36 @@
      "answer": "YES",
      "sentence": "Mobile device IDs: Unique mobile device identifier (e.g.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Your transactional information: If you make use of Our Services, We may collect and store information about you to process your requests and automatically complete forms for future transactions, including (but not limited to) your phone number, address, email, billing information and credit or payment card information.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "usage": {
      "answer": "YES",
      "sentence": "We may do this to store your preferences and track your use of Our applications.",
      "keyword_would_miss": true,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may share information about you with these vendors only to enable them to perform their services.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "We may retain your information for any period of time.",
      "keyword_would_miss": false,
      "peers_yes": 1,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -3954,7 +3962,8 @@
     "com.meesho.supply",
     "com.fsn.nykaa",
     "com.ril.ajio",
-    "com.tatadigital.tcp"
+    "com.tatadigital.tcp",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.myntra.com/privacypolicy",
@@ -3995,44 +4004,44 @@
      "answer": "YES",
      "sentence": "We collect basic identifying information like your name, date of birth, device identifiers, and IP address to personalise your experience, provide the services you request.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Financial data like bank account details and credit/debit card information are collected to process transactions efficiently.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "usage": {
      "answer": "UNCLEAR",
      "sentence": "We use this data to tailor your experience at our Platform, providing you with content that we think you might be interested in and to display content according to your preferences.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may also disclose your personal data to third parties, such as our sellers, business partners.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "We may continue to retain your data in anonymised form for analytical and research purposes.",
      "keyword_would_miss": false,
      "peers_yes": 1,
-     "peers_total": 5
+     "peers_total": 6
     },
     "location": {
      "answer": "YES",
      "sentence": "We may request permission to access your text messages (SMS), instant messages, contacts, camera, photo gallery, location, and device information for enhancing your experience and providing access to various services.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "contacts": {
      "answer": "YES",
@@ -4125,7 +4134,8 @@
     "com.activision.callofduty.shooter",
     "com.dts.freefiremax",
     "com.miniclip.carrom",
-    "com.pubg.imobile"
+    "com.pubg.imobile",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://www.my11circle.com/privacy-policy-ps.html",
@@ -4138,32 +4148,32 @@
      "sentence": "Play Games24x7 may also access and store such information relating to your contacts to send invitations and other promotions to them periodically.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 3
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 4
+     "peers_total": 5
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "Once the user permits, we may obtain additional information such as list of apps installed on your device, device information, location, network carrier (\"Information\") available on your device, to personalise your experience and improve the app suggestions.",
      "keyword_would_miss": false,
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "mic_camera": {
      "answer": "YES",
      "sentence": "Our Platform may require access to your camera for the purposes of player registration.",
      "keyword_would_miss": false,
      "peers_yes": 0,
-     "peers_total": 3
+     "peers_total": 4
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -4174,37 +4184,37 @@
      "answer": "YES",
      "sentence": "We may also collect log information from your device, including your location, IP address, your device's name, device's serial number or unique identification number (e.g.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "financial": {
      "answer": "YES",
      "sentence": "Financial information such as Bank account or credit card or debit card or other payment instrument details",
      "keyword_would_miss": false,
-     "peers_yes": 3,
-     "peers_total": 4
+     "peers_yes": 4,
+     "peers_total": 5
     },
     "usage": {
      "answer": "YES",
      "sentence": "We use Google Analytics, among others, to track the user behaviour on our website.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "UNCLEAR",
      "sentence": "We do not provide any Personally Information to third party websites/ advertisers/ ad-servers without your consent, except in the circumstance mentioned in below clause.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "location": {
      "answer": "YES",
      "sentence": "We may also collect log information from your device, including your location, IP address, your device's name, device's serial number or unique identification number (e.g.",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "photos_files": {
      "answer": "UNCLEAR",
@@ -4239,7 +4249,8 @@
     "com.activision.callofduty.shooter",
     "com.dts.freefiremax",
     "com.miniclip.carrom",
-    "com.pubg.imobile"
+    "com.pubg.imobile",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://www.gametionglobal.com/privacypolicy.htm",
@@ -4251,30 +4262,30 @@
      "answer": "YES",
      "sentence": "These partners may access data regarding your activities and your device (such as your IP address, mobile identifiers, page(s) visited, location, time of day).",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "YES",
      "sentence": "With your permission, we may also access your contacts.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 3
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 4
+     "peers_total": 5
     },
     "installed_apps": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "photos_files": {
      "answer": "NOT_MENTIONED",
@@ -4284,7 +4295,7 @@
     "mic_camera": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 1,
-     "peers_total": 3
+     "peers_total": 4
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -4295,15 +4306,15 @@
      "answer": "YES",
      "sentence": "These partners may access data regarding your activities and your device (such as your IP address, mobile identifiers, page(s) visited, location, time of day).",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may also combine and share data we have collected about you with third-party advertising partners.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
@@ -4317,8 +4328,8 @@
      "sentence": "These partners may access data regarding your activities and your device (such as your IP address, mobile identifiers, page(s) visited, location, time of day).",
      "keyword_would_miss": false,
      "source": "sweep",
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     }
    },
    "built": {
@@ -4840,7 +4851,8 @@
     "com.ludo.king",
     "com.dts.freefiremax",
     "com.miniclip.carrom",
-    "com.pubg.imobile"
+    "com.pubg.imobile",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://www.activision.com/legal/privacy-policy",
@@ -4852,50 +4864,50 @@
      "answer": "YES",
      "sentence": "Geolocation information, collected from you and our analytics and advertising partners, may be shared with our service providers.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "YES",
      "sentence": "Information of contacts that you supply to us may be shared with our service providers.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "UNCLEAR",
      "sentence": "Personal information automatically collected, including by monitoring and recording on your device:",
      "keyword_would_miss": true,
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "device_ids": {
      "answer": "YES",
      "sentence": "Mobile advertising IDs, non-personal identifiers, and other information from your mobile device",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "financial": {
      "answer": "YES",
      "sentence": "Financial information, collected from you, may be disclosed to our service providers.",
      "keyword_would_miss": false,
-     "peers_yes": 3,
-     "peers_total": 4
+     "peers_yes": 4,
+     "peers_total": 5
     },
     "usage": {
      "answer": "YES",
      "sentence": "We also may allow third-party advertising companies to collect Information about your activity on our websites and in our apps, for example through cookies, mobile ad identifiers, pixels, web beacons and social network plugins.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may sell or share certain information to third parties including our business partners and advertising partners.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
@@ -6307,7 +6319,8 @@
     "com.ludo.king",
     "com.activision.callofduty.shooter",
     "com.miniclip.carrom",
-    "com.pubg.imobile"
+    "com.pubg.imobile",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://content.garena.com/legal/pp/pp_en.html",
@@ -6319,27 +6332,27 @@
      "answer": "YES",
      "sentence": "4.2 Our mobile applications may collect precise information about the location of your mobile device using technologies such as GPS, Wi-Fi, etc.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 3,
-     "peers_total": 5
+     "peers_yes": 4,
+     "peers_total": 6
     },
     "call_logs": {
      "answer": "UNCLEAR",
      "sentence": "when you interact with us, such as via telephone calls (which may be recorded), letters, fax, face-to-face meetings, social media platforms and emails, including when you interact with our customer service agents;",
      "keyword_would_miss": true,
      "peers_yes": 0,
-     "peers_total": 4
+     "peers_total": 5
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "4.3 As when you view pages or content on our Site or mobile application, most of the same information is sent to us (including, without limitation, IP Address, information about your operating system, etc.); but, instead of page views, your device sends us information on the content, advertisement viewed and/or software installed and time.",
      "keyword_would_miss": true,
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -6350,29 +6363,29 @@
      "answer": "YES",
      "sentence": "This typically includes without limitation your device’s Internet Protocol (IP) address, computer/mobile device operating system and browser type, type of mobile device, the characteristics of the mobile device, the unique device identifier (UDID) or mobile equipment identifier (MEID) for your mobile device, the address of a referring web site (if any), the pages you visit on our website and mobile applications and the times of visit, and sometimes a \"cookie\" (which can be disabled using your browser preferences) to help the site remember your last visit.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "financial": {
      "answer": "YES",
      "sentence": "usage and transaction data, including data on your activities, orders, use of the Services and the advertising and other content you engage with.",
      "keyword_would_miss": true,
-     "peers_yes": 3,
-     "peers_total": 4
+     "peers_yes": 4,
+     "peers_total": 5
     },
     "usage": {
      "answer": "YES",
      "sentence": "The information is also included in anonymous statistics to allow us to understand how visitors use our Games and Site.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may also share statistical and demographic information about our users and their use of the Services with advertising partners and third party suppliers of advertisements, remarketing, and other programming subject to applicable law.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     }
    },
    "built": {
@@ -7186,7 +7199,8 @@
     "com.meesho.supply",
     "com.myntra.android",
     "com.ril.ajio",
-    "com.tatadigital.tcp"
+    "com.tatadigital.tcp",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.nykaa.com/privacy-policy",
@@ -7198,43 +7212,43 @@
      "answer": "YES",
      "sentence": "We may also receive/store information about your location and your mobile device, including a unique identifier for your device.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "device_ids": {
      "answer": "YES",
      "sentence": "We may also receive/store information about your location and your mobile device, including a unique identifier for your device.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Details such as Transaction amount, Bank Name, Card Type, Card number.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "usage": {
      "answer": "YES",
      "sentence": "Usage data details such as data about how you use our Platform or web-based properties, pages viewed, etc. including First party & Third party signals from your mobile.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may share your personal data with select third parties, group companies for the below purposes including but not limited to:",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "We shall take reasonable steps to delete or permanently de-identify Personal Information that is no longer needed.",
      "keyword_would_miss": true,
      "peers_yes": 1,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -7475,7 +7489,8 @@
    "name": "Blinkit: Groceries & more",
    "group": "Quick commerce / grocery",
    "peers": [
-    "com.jpl.jiomart"
+    "com.jpl.jiomart",
+    "com.bigbasket.mobileapp"
    ],
    "policy": {
     "url": "https://blinkit.com/privacy",
@@ -7488,7 +7503,7 @@
      "sentence": "Location information: Our applications collect real-time information about the location of your device, as permitted by you.",
      "keyword_would_miss": false,
      "peers_yes": 1,
-     "peers_total": 1
+     "peers_total": 2
     },
     "contacts": {
      "answer": "YES",
@@ -7532,29 +7547,29 @@
      "answer": "YES",
      "sentence": "To use certain aspects of our Services, such as completing transactions, we may require your credit or debit card account information.",
      "keyword_would_miss": false,
-     "peers_yes": 1,
-     "peers_total": 1
+     "peers_yes": 2,
+     "peers_total": 2
     },
     "usage": {
      "answer": "YES",
      "sentence": "We may do this to store your preferences and track your use of our applications.",
      "keyword_would_miss": true,
-     "peers_yes": 0,
-     "peers_total": 0
+     "peers_yes": 1,
+     "peers_total": 1
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may additionally share your information with third parties in any other circumstances where we have your consent to do so.",
      "keyword_would_miss": false,
-     "peers_yes": 1,
-     "peers_total": 1
+     "peers_yes": 2,
+     "peers_total": 2
     },
     "kept_after_delete": {
      "answer": "YES",
      "sentence": "Copies and backups of your personal information may continue to remain in our backup storage used for recovery in case of contingencies, as well as for enforcing our legal rights and fraud / risk mitigation purposes.",
      "keyword_would_miss": true,
-     "peers_yes": 0,
-     "peers_total": 1
+     "peers_yes": 1,
+     "peers_total": 2
     }
    },
    "built": {
@@ -8748,7 +8763,8 @@
    "name": "JioMart Online Shopping App",
    "group": "Quick commerce / grocery",
    "peers": [
-    "com.grofers.customerapp"
+    "com.grofers.customerapp",
+    "com.bigbasket.mobileapp"
    ],
    "policy": {
     "url": "https://relianceretail.com/privacy-policy.html",
@@ -8761,7 +8777,7 @@
      "sentence": "When a User visits or uses the Platforms, the Company may access, collect, monitor and/or remotely store data in relation to the User’s location, which may also include global positioning system coordinates or similar information regarding the location of the device using which the User has visited or used the Platforms.",
      "keyword_would_miss": false,
      "peers_yes": 1,
-     "peers_total": 1
+     "peers_total": 2
     },
     "contacts": {
      "answer": "NOT_MENTIONED",
@@ -8802,20 +8818,20 @@
      "answer": "YES",
      "sentence": "Financial information such as bank account or credit card or debit card or other payment instrument details;",
      "keyword_would_miss": false,
-     "peers_yes": 1,
-     "peers_total": 1
+     "peers_yes": 2,
+     "peers_total": 2
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "The third party service providers with whom the Company may share personal information or Financial Information provided by Users are not permitted to market their own services or send promotional e-mails or engage in promotional communication with the Users.",
      "keyword_would_miss": false,
-     "peers_yes": 1,
-     "peers_total": 1
+     "peers_yes": 2,
+     "peers_total": 2
     },
     "kept_after_delete": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 1,
-     "peers_total": 1
+     "peers_yes": 2,
+     "peers_total": 2
     }
    },
    "built": {
@@ -9311,7 +9327,8 @@
     "com.ludo.king",
     "com.activision.callofduty.shooter",
     "com.dts.freefiremax",
-    "com.pubg.imobile"
+    "com.pubg.imobile",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://www.miniclip.com/privacy-policy",
@@ -9323,8 +9340,8 @@
      "answer": "YES",
      "sentence": "Geolocation data, including city level location data.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -9335,22 +9352,22 @@
      "answer": "YES",
      "sentence": "Identifiers: your IP address, advertising ID, Adjust ID, HTTP header, MAC address, device ID, third-party app IDs (apptoken), unique Miniclip ID, country and city level location data and device information (such as model, brand, language, and operating system).",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "We then receive reports that help us optimise our in-game features and events to each user of our Games which include your user ID and information on your in-game activity.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We share that information with selected third parties such as advertising partners who use it to target advertisements to you online.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     }
    },
    "built": {
@@ -9658,7 +9675,8 @@
     "com.earlysalary.android",
     "co.tslc.cashe.android",
     "indwin.c3.shareapp",
-    "org.altruist.BajajExperia"
+    "org.altruist.BajajExperia",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://www.mpokket.in/legal/privacy-and-data-storage-policy",
@@ -9670,48 +9688,48 @@
      "answer": "YES",
      "sentence": "Geolocation Data: We and MVPL collect the location data from you in two ways: (i) when you add the pin code as part of your mPokket Account data; and (ii) from your mobile device when enabled by you to do so.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 1,
-     "peers_total": 5
+     "peers_yes": 2,
+     "peers_total": 6
     },
     "sms": {
      "answer": "YES",
      "sentence": "We and MVPL monitors only your financial transactional SMS which helps us in identifying your bank accounts, cash flow patterns, names of transacting party, description and amount of the transactions undertaken by you to help us perform credit risk assessment enabling us to determine your risk profile and provide you with the appropriate credit analysis and to prevent fraud thereby helping us and MVPL to provide you with quicker loan disbursal.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 3
+     "peers_yes": 3,
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "UNCLEAR",
      "sentence": "● If you call our call centers, we may record information provided by you to service you or record the calls for quality and training purposes.",
      "keyword_would_miss": true,
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "App Data: We and MVPL collect the data about your installed applications, including the applications and package name, installed and updated time, version name and version code for all applications installed on your device on and from the date you create your mPokket Account and the manner in which you use them.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "photos_files": {
      "answer": "YES",
      "sentence": "To share the images, the user is required to select the appropriate image from their device and no other media is accessed other than the selected one.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 3
+     "peers_yes": 3,
+     "peers_total": 4
     },
     "mic_camera": {
      "answer": "YES",
      "sentence": "Microphone: We require microphone permission to initiate two-way audio communication as a part of KYC journey.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -9722,36 +9740,36 @@
      "answer": "YES",
      "sentence": "Device Data: The app collects and monitors specific information about your device including your hardware model, RAM, storage; unique device identifiers like IMEI, serial number, SSAID, SIM information that includes network operator, roaming state, MNC and MCC codes, WIFI information that includes MAC address and mobile network information to uniquely identify devices and to prevent fraud.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "We also use the data to track disbursement and repayment of your loan.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "This includes data such as interaction patterns, access dates and times, App features or pages viewed, App crashes and other system activity, type of browser, and third-party sites or services used before or in the course of interacting with the Services.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "In such cases, we may share Your relevant Personal Information as necessary for the third parties to provide such services, including your name, residence address and email address as available in our records.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
      "sentence": "Your documents and information shall be retained by us for a period of ten years from the data of transaction.",
      "keyword_would_miss": false,
      "peers_yes": 3,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -10998,7 +11016,8 @@
     "com.ludo.king",
     "com.activision.callofduty.shooter",
     "com.dts.freefiremax",
-    "com.miniclip.carrom"
+    "com.miniclip.carrom",
+    "com.games24x7.rummycircle.rummy"
    ],
    "policy": {
     "url": "https://terms.krafton.com/en/privacy_policy/bgmi",
@@ -11008,33 +11027,33 @@
    "says": {
     "location": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 3,
-     "peers_total": 5
+     "peers_yes": 4,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 3
+     "peers_total": 4
     },
     "call_logs": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 0,
-     "peers_total": 4
+     "peers_total": 5
     },
     "installed_apps": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "mic_camera": {
      "answer": "NOT_MENTIONED",
      "peers_yes": 1,
-     "peers_total": 3
+     "peers_total": 4
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -11045,27 +11064,27 @@
      "answer": "YES",
      "sentence": "– Device information (including IP address, device ID, device model, network type, OS version, time zone settings, screen resolution, etc.),",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "financial": {
      "answer": "NOT_MENTIONED",
-     "peers_yes": 4,
-     "peers_total": 4
+     "peers_yes": 5,
+     "peers_total": 5
     },
     "usage": {
      "answer": "YES",
      "sentence": "We collect information about you and the Services that you use.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may also share your information where such disclosure is essential to comply with a legal obligation or a lawful data access request.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
@@ -11154,7 +11173,8 @@
     "com.meesho.supply",
     "com.myntra.android",
     "com.fsn.nykaa",
-    "com.tatadigital.tcp"
+    "com.tatadigital.tcp",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.ajio.com/privacypolicy",
@@ -11166,8 +11186,8 @@
      "answer": "YES",
      "sentence": "3.6 Location Information: We may also collect information related to your location through Bluetooth and WIFI signals or other technologies.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "sms": {
      "answer": "NOT_MENTIONED",
@@ -11195,36 +11215,36 @@
      "answer": "YES",
      "sentence": "Non- Personal Information includes data or information that doesn’t personally identify you and may include hardware identifiers, unique systems or application software etc.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "(b) Financial information such as bank account or credit card or debit card or other payment instrument details;",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "usage": {
      "answer": "YES",
      "sentence": "3.2 We may collect a variety of Information from you, including your name, mailing address, phone number, email address and contact preferences, including any other usage and interaction details with us or our affiliates.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "By using the Platforms and/or purchasing Products on the Platform, you consent to our disclosure of your Information with third party service providers in manner as mentioned in this Privacy Policy.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "UNCLEAR",
      "sentence": "We will retain your information and any data for the period necessary to fulfil the purposes outlined in this Privacy Policy unless a longer retention period is required or permitted under the applicable law.",
      "keyword_would_miss": false,
      "peers_yes": 1,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -11772,7 +11792,8 @@
     "com.meesho.supply",
     "com.myntra.android",
     "com.fsn.nykaa",
-    "com.ril.ajio"
+    "com.ril.ajio",
+    "com.lenskart.app"
    ],
    "policy": {
     "url": "https://www.tataneu.com/privacy-policy",
@@ -11791,29 +11812,29 @@
      "answer": "YES",
      "sentence": "(b) Financial information: payment instrument information, transactions, transaction history, preferences, method, mode and manner of payment, spending pattern or trends, and other similar data.",
      "keyword_would_miss": false,
-     "peers_yes": 5,
-     "peers_total": 5
+     "peers_yes": 6,
+     "peers_total": 6
     },
     "usage": {
      "answer": "YES",
      "sentence": "This information is aggregated to measure the number of visits, average time spent on the site, pages viewed and similar information.",
      "keyword_would_miss": true,
-     "peers_yes": 5,
-     "peers_total": 6
+     "peers_yes": 6,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "Your data related to these uses may be shared with such Partners.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
      "sentence": "Even if we delete your Data, including on account of exercise of your right under Clause 12 below, it may persist on backup or archival media for audit, legal, tax or regulatory purposes.",
      "keyword_would_miss": true,
      "peers_yes": 0,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -13235,7 +13256,8 @@
     "com.earlysalary.android",
     "co.tslc.cashe.android",
     "com.mpokket.app",
-    "org.altruist.BajajExperia"
+    "org.altruist.BajajExperia",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://slice.bank.in/privacy",
@@ -13247,43 +13269,43 @@
      "answer": "YES",
      "sentence": "We collect the location data from you in the following ways: (i) when you add your pin code on the Portal; or (ii) When you provide your permanent and/or current and/or communication address or (iii) when you enable such access from your mobile device.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "contacts": {
      "answer": "YES",
      "sentence": "Contacts: We may access your contacts list for transaction facilitation and to enable you to invite contacts to join our Services or participate in referral or rewards programs, in accordance with applicable law.",
      "keyword_would_miss": false,
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "call_logs": {
      "answer": "UNCLEAR",
      "sentence": "When you contact Us or We contact you, We may record Information provided by you during such communications or record calls for quality and training purposes;",
      "keyword_would_miss": true,
-     "peers_yes": 0,
-     "peers_total": 5
+     "peers_yes": 1,
+     "peers_total": 6
     },
     "installed_apps": {
      "answer": "YES",
      "sentence": "Installed applications – We may periodically collect information of apps installed on your mobile device for the purpose of enabling financial services like credit facilities.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "photos_files": {
      "answer": "YES",
      "sentence": "Storage: We may require permission so that your documents can be securely downloaded and saved on your phone, and so you can upload any required documents as part of using the Services.",
      "keyword_would_miss": true,
-     "peers_yes": 2,
-     "peers_total": 3
+     "peers_yes": 3,
+     "peers_total": 4
     },
     "mic_camera": {
      "answer": "YES",
      "sentence": "Microphone: We shall also take one-time access of microphone of Your device to facilitate on-boarding on the Portal through/for Video KYC verification.",
      "keyword_would_miss": false,
-     "peers_yes": 4,
-     "peers_total": 5
+     "peers_yes": 5,
+     "peers_total": 6
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -13294,36 +13316,36 @@
      "answer": "YES",
      "sentence": "Device: We may collect Information related to the electronic device you use to access the Portal, such as your devices’ internet protocol (IP) address, browser type, operating system, software, device type, device ID and other device identifiers to detect and prevent fraud, ensuring that only authorized users have access to your account.",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 5
+     "peers_yes": 3,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Financial Information: We may collect following financial information when you opt to avail Our Services or transact via Our Services:",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "To perform activities such as data analysis, audits, usage trends to determine the effectiveness of our campaigns and as input into improving products and services;",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "We may share your information for the following purposes:",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "kept_after_delete": {
      "answer": "YES",
      "sentence": "We will keep the Information we collect on our systems or with third parties (All further details can be found here) for as long as required for the purposes set out above or even beyond the expiry of transactional or account based relationship with you: (a) as required to comply with any legal and regulatory obligations to which we are subject, or (b) for establishment, exercise or defence of legal claims, or (c) as specified in this Privacy Policy, or (d) in accordance with your specific consents.",
      "keyword_would_miss": true,
      "peers_yes": 3,
-     "peers_total": 5
+     "peers_total": 6
     }
    },
    "built": {
@@ -13494,7 +13516,8 @@
     "com.earlysalary.android",
     "co.tslc.cashe.android",
     "com.mpokket.app",
-    "indwin.c3.shareapp"
+    "indwin.c3.shareapp",
+    "com.naviapp"
    ],
    "policy": {
     "url": "https://www.bajajfinserv.in/privacy-policy",
@@ -13506,15 +13529,15 @@
      "answer": "YES",
      "sentence": "To advertise exclusive offers, promotions, customized search results, and location- based services related to financial products or services.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "photos_files": {
      "answer": "YES",
      "sentence": "Allows app to access your files",
      "keyword_would_miss": false,
-     "peers_yes": 2,
-     "peers_total": 3
+     "peers_yes": 3,
+     "peers_total": 4
     },
     "notifications": {
      "answer": "NOT_MENTIONED",
@@ -13525,29 +13548,29 @@
      "answer": "UNCLEAR",
      "sentence": "from User’s browser, mobile application, or mobile device, including cookies etc.,",
      "keyword_would_miss": true,
-     "peers_yes": 3,
-     "peers_total": 5
+     "peers_yes": 4,
+     "peers_total": 6
     },
     "financial": {
      "answer": "YES",
      "sentence": "Loan Files containing documents like Application Form, Income Documents, agreements etc., collected at the time of opening account and thereafter in respect of Closed Account (for B2B Loans availed through our dealer/partners)",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "usage": {
      "answer": "YES",
      "sentence": "To be shared with CICs (CIBIL, Experian, CRIF) for bureau check and with partners, namely, Clevertap and UserExperior from within our Digital Lending Application (DLA) for behavioral analytics.",
      "keyword_would_miss": true,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     },
     "shared_partners": {
      "answer": "YES",
      "sentence": "This data may be shared with authorized dealers solely for the purpose of delivering services and improving customer interactions.",
      "keyword_would_miss": false,
-     "peers_yes": 6,
-     "peers_total": 6
+     "peers_yes": 7,
+     "peers_total": 7
     }
    },
    "built": {
@@ -13817,6 +13840,479 @@
      }
     ],
     "permission_count": 39
+   },
+   "mismatches": []
+  },
+  {
+   "package": "com.bigbasket.mobileapp",
+   "name": "bigbasket: Groceries and more",
+   "group": "Quick commerce / grocery",
+   "peers": [
+    "com.grofers.customerapp",
+    "com.jpl.jiomart"
+   ],
+   "policy": {
+    "url": "https://www.bigbasket.com/fp/web/privacy-policy/",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "UNCLEAR",
+     "sentence": "We automatically collect some information when you visit our website or use our mobile application.",
+     "keyword_would_miss": true,
+     "peers_yes": 2,
+     "peers_total": 2
+    },
+    "financial": {
+     "answer": "YES",
+     "sentence": "Financial information: payment instrument information, transactions, transaction history, preferences, method, mode and manner of payment, spending pattern or trends, and other similar data.",
+     "keyword_would_miss": false,
+     "peers_yes": 2,
+     "peers_total": 2
+    },
+    "usage": {
+     "answer": "YES",
+     "sentence": "Tata X uses this information to measure the site usage, improve content and to ensure safety and security, as well enhance performance of our website or mobile application.",
+     "keyword_would_miss": false,
+     "peers_yes": 1,
+     "peers_total": 1
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "sentence": "Third Parties: We may also share your Data with other third parties where:",
+     "keyword_would_miss": false,
+     "peers_yes": 2,
+     "peers_total": 2
+    },
+    "kept_after_delete": {
+     "answer": "YES",
+     "sentence": "Even if we delete your Data, including on account of exercise of your right under Clause 12 below, it may, subject to applicable law, persist on backup or archival media for audit, legal, tax or regulatory purposes.",
+     "keyword_would_miss": true,
+     "peers_yes": 1,
+     "peers_total": 2
+    }
+   },
+   "built": {
+    "source": "Exodus Privacy",
+    "status": "ok",
+    "version": "8.23.1",
+    "report_date": "2026-03-03",
+    "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.bigbasket.mobileapp/latest/",
+    "old_report": false,
+    "asks_for": [
+     "device_ids",
+     "location",
+     "mic_camera",
+     "photos_files"
+    ],
+    "can_see_all_apps": false,
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "Facebook Analytics",
+      "category": "analytics"
+     },
+     {
+      "name": "Facebook Login",
+      "category": "identification"
+     },
+     {
+      "name": "Facebook Share",
+      "category": ""
+     },
+     {
+      "name": "Google CrashLytics",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Google Firebase Analytics",
+      "category": "analytics"
+     },
+     {
+      "name": "MoEngage",
+      "category": "analytics"
+     },
+     {
+      "name": "New Relic",
+      "category": "analytics"
+     },
+     {
+      "name": "Snowplow",
+      "category": "analytics"
+     }
+    ],
+    "permission_count": 29
+   },
+   "mismatches": []
+  },
+  {
+   "package": "com.games24x7.rummycircle.rummy",
+   "name": "RummyCircle: Play Indian Rummy",
+   "group": "Gaming/fantasy",
+   "peers": [
+    "com.dream11.fantasy.cricket.football.kabaddi",
+    "com.games24x7.my11circle.fantasycricket",
+    "com.ludo.king",
+    "com.activision.callofduty.shooter",
+    "com.dts.freefiremax",
+    "com.miniclip.carrom",
+    "com.pubg.imobile"
+   ],
+   "policy": {
+    "url": "https://www.rummycircle.com/privacy-policy.html",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "sentence": "We may also collect log information from your device, including your location, IP address, your device's name, device's serial number or unique identification number (e.g.",
+     "keyword_would_miss": false,
+     "peers_yes": 6,
+     "peers_total": 7
+    },
+    "contacts": {
+     "answer": "YES",
+     "sentence": "Play Games24x7may also access and store such information relating to your contacts to send invitations and other promotions to them periodically.",
+     "keyword_would_miss": false,
+     "peers_yes": 3,
+     "peers_total": 6
+    },
+    "sms": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 4
+    },
+    "call_logs": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 0,
+     "peers_total": 5
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "sentence": "Once the user permits, we may obtain additional information such as list of apps installed on your device, device information, location, network carrier (\"Information\") available on your device, to personalise your experience and improve the app suggestions.",
+     "keyword_would_miss": false,
+     "peers_yes": 2,
+     "peers_total": 6
+    },
+    "mic_camera": {
+     "answer": "NOT_MENTIONED",
+     "peers_yes": 1,
+     "peers_total": 4
+    },
+    "device_ids": {
+     "answer": "YES",
+     "sentence": "We may also collect log information from your device, including your location, IP address, your device's name, device's serial number or unique identification number (e.g.",
+     "keyword_would_miss": true,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "financial": {
+     "answer": "YES",
+     "sentence": "Financial information such as Bank account or credit card or debit card or other payment instrument details",
+     "keyword_would_miss": false,
+     "peers_yes": 4,
+     "peers_total": 5
+    },
+    "usage": {
+     "answer": "YES",
+     "sentence": "We use Google Analytics, among others, to track the user behaviour on our website.",
+     "keyword_would_miss": true,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "sentence": "We may also share personally identifiable information with advertisers and sponsors of Play Games24x7.",
+     "keyword_would_miss": false,
+     "peers_yes": 6,
+     "peers_total": 7
+    }
+   },
+   "built": {
+    "source": "Exodus Privacy",
+    "status": "not_found"
+   },
+   "mismatches": []
+  },
+  {
+   "package": "com.lenskart.app",
+   "name": "Lenskart : Eyeglasses & More",
+   "group": "Shopping",
+   "peers": [
+    "com.flipkart.android",
+    "in.amazon.mShop.android.shopping",
+    "com.meesho.supply",
+    "com.myntra.android",
+    "com.fsn.nykaa",
+    "com.ril.ajio",
+    "com.tatadigital.tcp"
+   ],
+   "policy": {
+    "url": "https://www.lenskart.com/privacy-policy",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "sentence": "Location and Device Information: This includes your device location where you have permitted access to it, operating system, IP address, device identifier, browser type and version, and screen resolution.",
+     "keyword_would_miss": false,
+     "peers_yes": 6,
+     "peers_total": 6
+    },
+    "device_ids": {
+     "answer": "YES",
+     "sentence": "Location and Device Information: This includes your device location where you have permitted access to it, operating system, IP address, device identifier, browser type and version, and screen resolution.",
+     "keyword_would_miss": false,
+     "peers_yes": 5,
+     "peers_total": 6
+    },
+    "financial": {
+     "answer": "YES",
+     "sentence": "Financial Information: This includes your payment data, transactional data, credit or debit card details (including card number, CVV, expiry date, name of cardholder), and UPI identifiers.",
+     "keyword_would_miss": false,
+     "peers_yes": 6,
+     "peers_total": 6
+    },
+    "usage": {
+     "answer": "YES",
+     "sentence": "As you interact with our websites or mobile applications, we automatically collect certain technical data about your device, browsing activity, and usage patterns such as the pages you visit, the products you view, items you add to your cart or Wishlist, time spent on our Platforms.",
+     "keyword_would_miss": false,
+     "peers_yes": 6,
+     "peers_total": 7
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "sentence": "We engage third-party service providers who process your data to provide you our products and services.",
+     "keyword_would_miss": false,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "kept_after_delete": {
+     "answer": "UNCLEAR",
+     "sentence": "Personal Data is retained only for as long as necessary to fulfil the purposes stated herein or as required by law and is thereafter securely deleted or anonymized in accordance with our retention period as permitted under applicable law.",
+     "keyword_would_miss": false,
+     "peers_yes": 1,
+     "peers_total": 6
+    }
+   },
+   "built": {
+    "source": "Exodus Privacy",
+    "status": "ok",
+    "version": "4.5.7",
+    "report_date": "2024-11-08",
+    "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.lenskart.app/latest/",
+    "old_report": true,
+    "asks_for": [
+     "contacts",
+     "device_ids",
+     "location",
+     "mic_camera",
+     "photos_files"
+    ],
+    "can_see_all_apps": false,
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "AppsFlyer",
+      "category": "analytics"
+     },
+     {
+      "name": "CleverTap",
+      "category": "analytics"
+     },
+     {
+      "name": "Demdex",
+      "category": "analytics"
+     },
+     {
+      "name": "Facebook Analytics",
+      "category": "analytics"
+     },
+     {
+      "name": "Google Analytics",
+      "category": "analytics"
+     },
+     {
+      "name": "Google CrashLytics",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Google Firebase Analytics",
+      "category": "analytics"
+     },
+     {
+      "name": "Google Tag Manager",
+      "category": "analytics"
+     },
+     {
+      "name": "Segment",
+      "category": "analytics"
+     }
+    ],
+    "permission_count": 25
+   },
+   "mismatches": []
+  },
+  {
+   "package": "com.naviapp",
+   "name": "Navi: UPI, Payments, Insurance",
+   "group": "Loans/credit",
+   "peers": [
+    "com.kreditbee.android",
+    "com.whizdm.moneyview.loans",
+    "com.earlysalary.android",
+    "co.tslc.cashe.android",
+    "com.mpokket.app",
+    "indwin.c3.shareapp",
+    "org.altruist.BajajExperia"
+   ],
+   "policy": {
+    "url": "https://navi.com/privacy-policy/general/",
+    "copied_on": "2026-12-02",
+    "status": "ok"
+   },
+   "says": {
+    "location": {
+     "answer": "YES",
+     "sentence": "We collect the location data from you in following ways:",
+     "keyword_would_miss": false,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "contacts": {
+     "answer": "YES",
+     "sentence": "With your explicit consent, we seek access to the address book/contact list on your mobile device for facilitating UPI payments to your contacts.",
+     "keyword_would_miss": false,
+     "peers_yes": 1,
+     "peers_total": 6
+    },
+    "sms": {
+     "answer": "YES",
+     "sentence": "Pursuant to your explicit consent, we collect SMS data (specifically financial SMS data) stored on your mobile device.",
+     "keyword_would_miss": false,
+     "peers_yes": 3,
+     "peers_total": 4
+    },
+    "call_logs": {
+     "answer": "YES",
+     "sentence": "We collect limited call log data solely as an additional verification mechanism supporting SMS, to confirm receipt of a verification call for device binding and facilitate your Navi UPI journey.",
+     "keyword_would_miss": false,
+     "peers_yes": 0,
+     "peers_total": 6
+    },
+    "installed_apps": {
+     "answer": "YES",
+     "sentence": "We collect the data about your installed applications, including the applications that you have installed on and from the date you create your Navi Account.",
+     "keyword_would_miss": false,
+     "peers_yes": 5,
+     "peers_total": 6
+    },
+    "photos_files": {
+     "answer": "YES",
+     "sentence": "We may also access your gallery with your explicit consent, in order to enable you to download your QR code.",
+     "keyword_would_miss": false,
+     "peers_yes": 3,
+     "peers_total": 4
+    },
+    "mic_camera": {
+     "answer": "YES",
+     "sentence": "Please note that you may choose to not provide us access to your camera.",
+     "keyword_would_miss": false,
+     "peers_yes": 5,
+     "peers_total": 6
+    },
+    "device_ids": {
+     "answer": "YES",
+     "sentence": "Non-personal data about the device(s) used to access Navi Insurance Services, including the device IP address, operating systems and versions, software, unique device identifiers, serial numbers.",
+     "keyword_would_miss": false,
+     "peers_yes": 3,
+     "peers_total": 6
+    },
+    "financial": {
+     "answer": "YES",
+     "sentence": "– Gathering additional information regarding your bank account and statement details, in case adequate information has not been provided by you or through the other service providers we work with.",
+     "keyword_would_miss": false,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "usage": {
+     "answer": "YES",
+     "sentence": "We collect data about how you interact with the Services offered on the App.",
+     "keyword_would_miss": true,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "shared_partners": {
+     "answer": "YES",
+     "sentence": "Summary: Please note that your data may be shared with third parties on a need-to-know basis.",
+     "keyword_would_miss": false,
+     "peers_yes": 7,
+     "peers_total": 7
+    },
+    "kept_after_delete": {
+     "answer": "UNCLEAR",
+     "sentence": "However, we shall not retain your data and information if it is no longer required by us and there is no legal requirement to retain the same.",
+     "keyword_would_miss": false,
+     "peers_yes": 4,
+     "peers_total": 6
+    }
+   },
+   "built": {
+    "source": "Exodus Privacy",
+    "status": "ok",
+    "version": "7.28.12",
+    "report_date": "2026-11-06",
+    "report_url": "https://reports.exodus-privacy.eu.org/en/reports/com.naviapp/latest/",
+    "old_report": false,
+    "asks_for": [
+     "call_logs",
+     "contacts",
+     "device_ids",
+     "installed_apps",
+     "location",
+     "mic_camera",
+     "photos_files",
+     "sms"
+    ],
+    "can_see_all_apps": true,
+    "checks_for_apps": {
+     "total": 0,
+     "by_category": [],
+     "uncategorised": 0,
+     "relatedness": "none"
+    },
+    "trackers": [
+     {
+      "name": "AppsFlyer",
+      "category": "analytics"
+     },
+     {
+      "name": "Branch",
+      "category": "analytics"
+     },
+     {
+      "name": "Google CrashLytics",
+      "category": "crash reporting"
+     },
+     {
+      "name": "Google Firebase Analytics",
+      "category": "analytics"
+     }
+    ],
+    "permission_count": 46
    },
    "mismatches": []
   }
