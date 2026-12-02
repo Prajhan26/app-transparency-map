@@ -13,7 +13,7 @@
 <meta name="twitter:description" content="What 99 popular Indian apps say in their own privacy policies, next to what their Android app asks for.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F3F1EC; --card:#FBFAF7; --ink:#161616; --ink2:#5C5B57; --ink3:#9A978F; --line:#DCD9D1; --line2:#E9E6DF;
@@ -312,17 +312,45 @@ a.hlm:hover{background:#B5F000;text-decoration:underline;text-underline-offset:2
 .h2note{margin-top:10px;font-size:14px;padding:8px 12px;border-radius:8px;background:var(--accent-wash);border-left:2px solid var(--accent)}
 .gap-t{display:inline-block;font-weight:500;font-size:13px;background:var(--accent-wash);border-radius:6px;padding:1px 8px;margin:4px 4px 0 0}
 @media(max-width:560px){.hero2 .h2row{grid-template-columns:1fr}.h2c + .h2c{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:12px}}
+
+/* ATM-UI-005 opening polish */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,1fr);gap:44px;align-items:end;margin-top:56px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}}
+.kicker2{font-size:clamp(20px,2.2vw,28px);font-weight:500;letter-spacing:-.02em;color:var(--ink2)}
+.kicker2 .agree{color:var(--ink);background:var(--ink);color:var(--paper);padding:.02em .32em .08em;border-radius:6px;white-space:nowrap}
+.hero-grid h1{margin-top:14px;letter-spacing:-.058em;line-height:.86;max-width:none}
+.dict{margin:0;background:#fff;color:#141414;border-radius:18px;padding:30px 30px 22px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -18px rgba(0,0,0,.25);transform:rotate(1.2deg);border:1px solid #e7e4dc}
+.dict-word{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(46px,4.6vw,64px);line-height:1;letter-spacing:-.02em}
+.dict-pos{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:20px;color:#555;margin-top:6px}
+.dict-def{font-family:"Newsreader",Georgia,serif;font-size:clamp(20px,1.9vw,25px);line-height:1.3;margin:14px 0 0}
+.dict-foot{margin-top:22px;padding-top:12px;border-top:1px solid #e7e4dc;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;color:#777}
+@media (prefers-reduced-motion:no-preference){.dict{transition:transform .25s}.dict:hover{transform:rotate(0deg) translateY(-2px)}}
+.readby{font-size:14px;font-weight:500;color:var(--ink2)}
+.readby a.hlm{font-size:15px;padding:.18em .5em;border-radius:6px}
+
+.dict-img{padding:14px 14px 16px}
+.dict-img img{display:block;width:100%;height:auto;border-radius:10px}
+.dict-img .dict-foot{margin-top:12px;padding:10px 6px 0}
+.dict-img .credit{text-transform:none;letter-spacing:0;font-size:10px;color:#999}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="mast">
     <div class="brand">App Transparency Map<br><span class="faint">India · <span id="nApps">100</span> apps · <span id="date">2026</span></span></div>
-    <div style="display:flex;gap:14px;align-items:center"><span class="mono">Read by <a class="hlm" href="https://huggingface.co/harims95/hobbylm-embed-140m" target="_blank" rel="noopener">HobbyLM-Embed</a></span><button class="theme" id="theme" aria-label="Toggle colour theme">Theme</button></div>
+    <div style="display:flex;gap:14px;align-items:center"><span class="readby">Semantic search by <a class="hlm" href="https://huggingface.co/harims95/hobbylm-embed-140m" target="_blank" rel="noopener">HobbyLM-Embed</a></span><button class="theme" id="theme" aria-label="Toggle colour theme">Theme</button></div>
   </header>
 
-  <div class="kicker mono">Before you tapped “I agree”</div>
-  <h1>They told you one thing. <span class="hl">Their app asks for more.</span></h1>
+  <div class="hero-grid">
+    <div>
+      <div class="kicker2">Before you tapped <span class="agree">“I agree”</span></div>
+      <h1>They told you one thing. <span class="hl">Their app asks for more.</span></h1>
+    </div>
+    <figure class="dict dict-img" aria-label="Terms and conditions: one of the few things you will never read but always agree with">
+      <img src="assets/terms-and-conditions.jpg" alt="Terms and conditions (n.): One of the few things you will never read but always “agree” with." width="490" height="351" loading="eager">
+      <figcaption class="dict-foot">99 privacy policies · 21,949 sentences · read for you below<br><span class="credit">Image: itactuallymeans.tumblr.com, used with permission</span></figcaption>
+    </figure>
+  </div>
   <p class="punch">In <span id="hkGap">11 of 19</span> popular apps, the app asks Android for things its own privacy policy never mentions.</p>
   <button class="example" id="example" data-p="com.dream11.fantasy.cricket.football.kabaddi">
     <span class="mono">For example · Dream11</span>
@@ -457,6 +485,7 @@ function init(){
   const dates = [...new Set(apps.map(a => a.policy.copied_on))]; $("#copied").textContent = dates.join(", ");
   const saved = store.get("atm-picks2");
   picks = new Set(Array.isArray(saved) && saved.length ? saved : apps.map(a => a.package));
+  { const f = document.querySelector('.dict-foot'); if (f) f.firstChild.textContent = `${apps.length} privacy policies · ${D.meta.embed_proof.sentences_read.toLocaleString('en-IN')} sentences · read for you below`; }
   document.querySelectorAll('.bw-p').forEach(el => el.innerHTML = el.innerHTML.replace('{SENT}', D.meta.embed_proof.sentences_read.toLocaleString('en-IN')));
   renderPicker(); renderStatic(); renderFacts(); renderAll();
   $("#q").oninput = renderPicker;

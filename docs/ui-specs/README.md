@@ -1,0 +1,22 @@
+# UI specs — App Transparency Map
+
+Every UI change gets one spec file: `ATM-UI-<number>-<short-name>.md` (experiments: `ATM-EXP-<number>-…`).
+Each spec says what changed, why, the exact copy, the rules it must keep, and how it is checked.
+Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
+
+| Spec | Name | Status |
+|---|---|---|
+| [ATM-UI-001](ATM-UI-001-editorial-base.md) | Editorial base design | shipped |
+| [ATM-UI-002](ATM-UI-002-drill-downs.md) | Every number opens its apps | shipped |
+| [ATM-UI-003](ATM-UI-003-opening-told-vs-built.md) | Opening: told you vs built | shipped |
+| [ATM-UI-004](ATM-UI-004-picker-search-first.md) | Picker: search first | shipped |
+| [ATM-UI-005](ATM-UI-005-hero-other-apps.md) | Hero card: say + built, told-vs-built tile | shipped |
+| [ATM-UI-006](ATM-UI-006-hobbylm-links.md) | HobbyLM-Embed links + Built-with block | shipped |
+| [ATM-UI-007](ATM-UI-007-opening-polish.md) | Opening polish: “I agree” + image + tighter type | shipped |
+| [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
+
+## Rules every spec keeps
+- Wording: “says it can”, “built to”, “asks Android for”. Never “steal”, “spy”, “tracking you”, “detected”, “exposed”.
+- Every number recomputes from `data.json`; every claim links to its proof sentence or Exodus report.
+- No app picks leave the browser. No analytics.
+- Must pass `tests/check_data.py` and `site2/_tests.html` before shipping.
