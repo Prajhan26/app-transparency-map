@@ -463,6 +463,13 @@ mark.bigmark{color:inherit;background:linear-gradient(180deg,transparent 52%,rgb
 mark.actmark{color:var(--ink);font-weight:500;background:linear-gradient(180deg,transparent 45%,rgba(43,68,255,.24) 45%,rgba(43,68,255,.24) 95%,transparent 95%);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .08em}
 :root[data-theme="dark"] mark.actmark{background:linear-gradient(180deg,transparent 45%,rgba(125,141,255,.38) 45%,rgba(125,141,255,.38) 95%,transparent 95%)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) mark.actmark{background:linear-gradient(180deg,transparent 45%,rgba(125,141,255,.38) 45%,rgba(125,141,255,.38) 95%,transparent 95%)}}
+
+/* ATM-UI-019 red card instead of the flag emoji */
+.rc{display:inline-block;width:.62em;height:.86em;border-radius:.14em;background:#EF3B2D;transform:rotate(-12deg);vertical-align:-.08em;margin:0 .38em 0 .08em;box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.ref-cat{width:64px;height:auto;border-radius:16px;vertical-align:middle;margin-left:10px;background:#fff;transform:rotate(-4deg);box-shadow:0 6px 18px -8px rgba(0,0,0,.4)}
+.ref-h{display:inline-flex;align-items:center;gap:10px}
+.ref-h img{width:44px;height:auto;border-radius:10px;background:#fff}
+@media(max-width:620px){.ref-cat{width:48px}}
 </style>
 </head>
 <body>
@@ -529,10 +536,10 @@ mark.actmark{color:var(--ink);font-weight:500;background:linear-gradient(180deg,
   </section>
 
   <section id="map">
-    <div class="sh"><div class="num">03</div><div><h2>Every app, side by side</h2><p>For each app: what it <b>told you</b> it can take, what its app <b>asks your phone</b> for, and <b class="ring-word">🚩 what it asks for but never told you</b>. Tap any app for the exact sentences.</p></div></div>
+    <div class="sh"><div class="num">03</div><div><h2>Every app, side by side <img class="ref-cat" src="assets/referee-cat.jpg" alt="A cat holding up a red card" width="64" height="56"></h2><p>For each app: what it <b>told you</b> it can take, what its app <b>asks your phone</b> for, and <b class="ring-word"><i class=rc aria-hidden=true></i>what it asks for but never told you</b>. Tap any app for the exact sentences.</p></div></div>
     <div class="mbar">
       <div class="seg3" role="tablist" aria-label="Which apps">
-        <button data-mode="mine" class="on">My apps</button><button data-mode="all">All apps</button><button data-mode="gaps">🚩 Only apps with a gap</button>
+        <button data-mode="mine" class="on">My apps</button><button data-mode="all">All apps</button><button data-mode="gaps"><i class=rc aria-hidden=true></i>Only apps with a gap</button>
       </div>
       <div class="seg3 view" role="tablist" aria-label="View">
         <button data-view="cards" class="on">Cards</button><button data-view="table">Table</button>
@@ -541,7 +548,7 @@ mark.actmark{color:var(--ink);font-weight:500;background:linear-gradient(180deg,
     <div class="gchips" id="gchips"></div>
     <div class="cards" id="cards"></div>
     <div class="mapwrap" id="mapwrapT" hidden><table class="map cmp" id="mapt"></table></div>
-    <p class="faint" style="font-size:12px;margin-top:12px">🚩 compares today’s privacy policy with the app version from the last year. When we only have an older app version, the chip shows its year (for example “SMS · 2024 app”); a newer version may differ. “Asks your phone for” means the app is built to request it, not that it sends anything.</p>
+    <p class="faint" style="font-size:12px;margin-top:12px"><i class=rc aria-hidden=true></i>compares today’s privacy policy with the app version from the last year. When we only have an older app version, the chip shows its year (for example “SMS · 2024 app”); a newer version may differ. “Asks your phone for” means the app is built to request it, not that it sends anything.</p>
     <div class="act" id="act">
       <h2 class="act-h">What you can do <span class="wfw">right now.</span></h2>
       <div class="act-grid">
@@ -916,7 +923,7 @@ function renderMap(){
   if (!s.length){ $("#mapt").innerHTML = '<tbody><tr><td style="padding:28px;text-align:left;color:var(--ink2)">No apps here. Try “All apps”.</td></tr></tbody>'; return; }
   const rows = [...s].sort((x, y) => (gapsOf(y).length * 10 + oldGapsOf(y).length) - (gapsOf(x).length * 10 + oldGapsOf(x).length) || short(x.name).localeCompare(short(y.name)));
   const chips = (ts, cls = "") => ts.length ? ts.map(t => `<span class="cchip ${cls}">${LBL[t]}</span>`).join("") : '<span class="none">—</span>';
-  let h = `<thead><tr><th class="c-app">App</th><th class="c-gap">🚩 Asks for, but never told you</th><th>They told you they can take</th><th>Their app asks your phone for</th></tr></thead><tbody>`;
+  let h = `<thead><tr><th class="c-app">App</th><th class="c-gap"><span class="ref-h"><img src="assets/referee-cat.jpg" alt="" width="44" height="38">Asks for, but never told you</span></th><th>They told you they can take</th><th>Their app asks your phone for</th></tr></thead><tbody>`;
   for (const a of rows){
     const b = a.built, ok = b.status === "ok", g = gapsOf(a), og = oldGapsOf(a);
     const told = T.filter(t => isYes(a, t)), ask = T.filter(t => asks(a, t));
@@ -950,20 +957,20 @@ function renderCards(list){
     const tab = cardTab[a.package] || (g.length || og.length ? "gaps" : "say");
     const body = tab === "say" ? (yes.length ? `<ul class="cl">${yes.map(t => `<li><b>${LBL[t]}</b><span>“${esc((a.says[t].sentence || "").slice(0,140))}${(a.says[t].sentence||"").length > 140 ? "…" : ""}”</span></li>`).join("")}</ul>` : '<p class="muted">Nothing on our list.</p>')
       : tab === "built" ? (ok ? `<ul class="cl"><li><b>Sees every app</b><span>${b.can_see_all_apps ? "Yes" : "No"}</span></li><li><b>Asks Android for</b><span>${ask.map(t => LBL[t]).join(", ") || "none of our 13"}</span></li><li><b>Trackers inside</b><span>${b.trackers.length}${b.trackers.length ? ": " + b.trackers.slice(0,6).map(x => esc(x.name)).join(", ") + (b.trackers.length > 6 ? "…" : "") : ""}</span></li></ul>` : '<p class="muted">No public Exodus report for this app.</p>')
-      : (g.length ? `<ul class="cl">${g.map(t => `<li><b>🚩 ${LBL[t]}</b><span>The app asks Android for it. The privacy policy never mentions it.</span></li>`).join("")}</ul>`
-        : og.length ? `<ul class="cl">${og.map(t => `<li><b>🚩 ${LBL[t]} · ${yr(a)} app</b><span>Possible gap: the app version from ${yr(a)} asked Android for it, and today’s privacy policy never mentions it. A newer app version may differ.</span></li>`).join("")}</ul>`
+      : (g.length ? `<ul class="cl">${g.map(t => `<li><b><i class=rc aria-hidden=true></i>${LBL[t]}</b><span>The app asks Android for it. The privacy policy never mentions it.</span></li>`).join("")}</ul>`
+        : og.length ? `<ul class="cl">${og.map(t => `<li><b><i class=rc aria-hidden=true></i>${LBL[t]} · ${yr(a)} app</b><span>Possible gap: the app version from ${yr(a)} asked Android for it, and today’s privacy policy never mentions it. A newer app version may differ.</span></li>`).join("")}</ul>`
         : `<p class="muted">${b.old_report ? `No gaps in the app version from ${yr(a)}.` : "No gaps: everything its app asks for, the policy mentions."}</p>`);
     return `<article class="acard" data-p="${esc(a.package)}" id="app-${esc(a.package)}">
       <div class="ac-vis">
-        <div class="ac-top">${icon(a)}<span class="mono">${esc(a.group)}</span>${g.length ? '<span class="ac-flag">🚩 gap</span>' : og.length ? `<span class="ac-flag old">🚩 from ${yr(a)} app</span>` : ""}</div>
-        <div class="ac-nums"><span><b>${yes.length}</b>Told you</span><span><b>${ok ? ask.length : "–"}</b>Asks your phone for</span><span class="${g.length || og.length ? "hot" : ""}"><b>${g.length + og.length}</b>🚩 Never told you</span></div>
+        <div class="ac-top">${icon(a)}<span class="mono">${esc(a.group)}</span>${g.length ? '<span class="ac-flag"><i class=rc aria-hidden=true></i>gap</span>' : og.length ? `<span class="ac-flag old"><i class=rc aria-hidden=true></i>from ${yr(a)} app</span>` : ""}</div>
+        <div class="ac-nums"><span><b>${yes.length}</b>Told you</span><span><b>${ok ? ask.length : "–"}</b>Asks your phone for</span><span class="${g.length || og.length ? "hot" : ""}"><b>${g.length + og.length}</b><i class=rc aria-hidden=true></i>Never told you</span></div>
         <div class="ac-head">${head}</div>
       </div>
       <h3 class="ac-title">${esc(short(a.name))}</h3>
       <div class="ac-meta"><span>🛡 ${ok ? `Exodus report ${esc((b.report_date || "").slice(0,7))}` : "No Exodus report"}</span><span>📡 ${ok ? b.trackers.length + (b.trackers.length === 1 ? " tracker" : " trackers") : "–"}</span>${b.old_report ? '<span class="old">old report</span>' : ""}</div>
       <p class="ac-desc">${desc}</p>
-      <div class="ac-tags">${g.map(t => `<span class="tg gap">🚩 ${LBL[t]}</span>`).join("")}${og.map(t => `<span class="tg gap old">🚩 ${LBL[t]} · ${yr(a)} app</span>`).join("")}${yes.filter(t => !g.includes(t)).slice(0, 6).map(t => `<span class="tg${t === "installed_apps" ? " acc" : ""}">${LBL[t]}</span>`).join("")}${yes.length > 6 ? `<span class="tg more">+${yes.length - 6}</span>` : ""}</div>
-      <div class="ac-tabs" role="tablist">${[["say","Told you"],["built","Asks your phone"],["gaps","🚩 Never told you"]].map(([k, l]) => `<button role="tab" aria-selected="${tab === k}" class="${tab === k ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>
+      <div class="ac-tags">${g.map(t => `<span class="tg gap"><i class=rc aria-hidden=true></i>${LBL[t]}</span>`).join("")}${og.map(t => `<span class="tg gap old"><i class=rc aria-hidden=true></i>${LBL[t]} · ${yr(a)} app</span>`).join("")}${yes.filter(t => !g.includes(t)).slice(0, 6).map(t => `<span class="tg${t === "installed_apps" ? " acc" : ""}">${LBL[t]}</span>`).join("")}${yes.length > 6 ? `<span class="tg more">+${yes.length - 6}</span>` : ""}</div>
+      <div class="ac-tabs" role="tablist">${[["say","Told you"],["built","Asks your phone"],["gaps","<i class=rc aria-hidden=true></i>Never told you"]].map(([k, l]) => `<button role="tab" aria-selected="${tab === k}" class="${tab === k ? "on" : ""}" data-tab="${k}">${l}</button>`).join("")}</div>
       <div class="ac-body">${body}</div>
       <div class="ac-foot"><button class="ac-open">Open full comparison →</button><button class="ac-copy" title="Copy a link to this app">⧉ Copy link</button></div>
     </article>`; }).join("");
@@ -1066,7 +1073,7 @@ async function makeCard(){
   let tabX = ix + 12;
   (tabs.length ? tabs : [[0, "All clear", "dot"]]).forEach(([v, label, ic], i) => {
     const txt = `${label} ${v}`, w = x.measureText(txt).width + 30;
-    if (ic === "flag") { x.fillStyle = "#EF4444"; x.beginPath(); x.moveTo(tabX, y - 16); x.lineTo(tabX + 14, y - 11); x.lineTo(tabX, y - 6); x.closePath(); x.fill(); x.fillStyle = "#9a9a9a"; x.fillRect(tabX - 1, y - 17, 2, 20); }
+    if (ic === "flag") { x.save(); x.translate(tabX + 6, y - 8); x.rotate(-0.22); x.fillStyle = "#EF3B2D"; x.beginPath(); x.roundRect(-6, -9, 12, 17, 2.5); x.fill(); x.restore(); }
     else if (ic === "dot") { x.fillStyle = "#A78BFA"; x.beginPath(); x.arc(tabX + 6, y - 8, 6, 0, Math.PI * 2); x.fill(); }
     else { x.strokeStyle = "#7D8DFF"; x.lineWidth = 2.2; x.beginPath(); x.arc(tabX + 6, y - 8, 6, 0, Math.PI * 2); x.stroke(); }
     x.fillStyle = i ? "#A8A6A1" : "#F2F1EE"; x.fillText(txt, tabX + 22, y);

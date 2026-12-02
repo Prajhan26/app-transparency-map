@@ -1,8 +1,10 @@
 <!doctype html><meta charset="utf-8"><body style="margin:0">
-<iframe id="f" src="index.html?theme=light" style="width:1300px;height:1500px;border:0"></iframe>
-<iframe id="m" src="index.html?theme=light" style="width:390px;height:900px;border:0"></iframe>
+<iframe id="f" src="about:blank" style="width:1300px;height:1500px;border:0"></iframe>
+<iframe id="m" src="about:blank" style="width:390px;height:900px;border:0"></iframe>
 <pre id="o">running</pre>
 <script>
+const bust=Date.now(); document.getElementById('f').src='index.html?theme=light&r='+bust; document.getElementById('m').src='index.html?theme=light&r='+bust;
+
 const out=[]; let fails=0;
 const T=(name,ok,detail="")=>{ if(!ok) fails++; out.push(`${ok?"PASS":"FAIL"}  ${name}${detail?"  — "+detail:""}`); };
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
@@ -12,7 +14,7 @@ async function run(){
   await wait(1500);
   const w=f.contentWindow, d=f.contentDocument, $=s=>d.querySelector(s), $$=s=>[...d.querySelectorAll(s)];
   const click=el=>el&&el.dispatchEvent(new w.MouseEvent("click",{bubbles:true}));
-  const DD0=await fetch("data.json").then(r=>r.json()); const N=DD0.apps.length;
+  const DD0=await fetch("data.json?r="+bust).then(r=>r.json()); const N=DD0.apps.length;
   T("U1. Page loads with data and no script errors", $$("#groups .chip").length===N && !errs.length, `${$$("#groups .chip").length} app chips, errors: ${errs.length}`);
   click($("#none")); await wait(50);
   T("U2. Clear removes all picks and shows the empty state", $("#count").textContent.startsWith("0 of "+N) && $("#grid").textContent.includes("No apps selected"));
@@ -96,5 +98,5 @@ async function run(){
   out.push(`\n${fails? fails+" FAILED" : "ALL PAGE CHECKS PASSED"}`);
   document.getElementById("o").textContent=out.join("\n");
 }
-window.onload=()=>run().catch(e=>{document.getElementById("o").textContent="HARNESS ERROR "+e.stack});
+window.onload=()=>setTimeout(()=>run().catch(e=>{document.getElementById("o").textContent="HARNESS ERROR "+e.stack}),300);
 </script>

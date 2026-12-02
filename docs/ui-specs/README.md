@@ -24,6 +24,7 @@ Status: `shipped` (on main / in dist), `experiment` (own branch), `proposed`.
 | [ATM-UI-016](ATM-UI-016-share-card.md) | Make my card (shareable image) | shipped |
 | [ATM-UI-017](ATM-UI-017-premium-card.md) | Share card: simpler + premium; step 2 highlight | shipped |
 | [ATM-UI-018](ATM-UI-018-reference-card.md) | Share card in the reference card's proportions | shipped |
+| [ATM-UI-019](ATM-UI-019-red-card.md) | Red card instead of 🚩, referee cat | shipped |
 | [ATM-EXP-001](ATM-EXP-001-build-your-phone.md) | Build your phone (drag and drop) | experiment, branch `exp/drag-drop` |
 
 Locked sections: see [LOCKED.md](LOCKED.md).
