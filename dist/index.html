@@ -337,7 +337,7 @@ a.hlm:hover{background:#B5F000;text-decoration:underline;text-underline-offset:2
 .slider{position:relative;margin-top:30px;padding:6px 0 0;overflow:hidden;outline:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .sl-track{display:grid;justify-items:center;padding:8px 0 4px}
 .sl-track .fact{grid-area:1/1;width:min(620px,84%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px 22px!important;
-  transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .45s,box-shadow .3s;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+  transition:transform .42s cubic-bezier(.2,.7,.2,1),opacity .35s,box-shadow .3s;box-shadow:0 1px 0 rgba(0,0,0,.03)}
 .sl-track .fact.active{box-shadow:0 24px 50px -28px rgba(0,0,0,.35);border-color:var(--ink)}
 .sl-track .fact:not(.active){cursor:pointer}
 .sl-track .fact .big{font-size:clamp(24px,2.6vw,34px)}
@@ -584,7 +584,7 @@ function startSlider(){
     if (Math.abs(dx) > 40) { go(slide + (dx < 0 ? 1 : -1)); restart(); } };
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const stop = () => { clearInterval(slTimer); slTimer = null; };
-  window.restart = () => { stop(); if (!calm) slTimer = setInterval(() => go(slide + 1), 6500); };
+  window.restart = () => { stop(); if (!calm) slTimer = setInterval(() => go(slide + 1), 1000); };
   el.onmouseenter = stop; el.onmouseleave = restart; el.addEventListener("focusin", stop); el.addEventListener("focusout", restart);
   restart();
 }
