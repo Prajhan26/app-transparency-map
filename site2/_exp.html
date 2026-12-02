@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="f" src="index.html?theme=light" style="width:1400px;height:1300px;border:0"></iframe>
+<script>
+onload=()=>setTimeout(()=>{const w=f.contentWindow,d=f.contentDocument;w.localStorage.removeItem("atm-picks2");
+ const pick=p=>{const b=d.querySelector(`#pick .tile-app[data-p="${p}"]`)||null; if(!b){d.querySelector('#q').value=p.split('.')[1]; d.querySelector('#q').dispatchEvent(new w.Event('input'));}
+   const t=d.querySelector(`#pick .tile-app[data-p="${p}"]`); t.dispatchEvent(new w.PointerEvent('pointerdown',{bubbles:true,button:0,clientX:5,clientY:5})); w.dispatchEvent(new w.PointerEvent('pointerup',{clientX:5,clientY:5}));};
+ ["net.one97.paytm","com.tinder","com.kreditbee.android","com.dream11.fantasy.cricket.football.kabaddi","in.swiggy.android"].forEach(pick);
+ d.querySelector('#q').value=''; d.querySelector('#q').dispatchEvent(new w.Event('input'));
+ d.getElementById('pick').scrollIntoView();},1500)</script>
