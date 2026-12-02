@@ -72,11 +72,11 @@ async function run(){
   // ATM-UI-009/010
   const GT=["location","contacts","sms","call_logs","installed_apps","photos_files","mic_camera","notifications","usage"];
   const gapCells=DD0.apps.reduce((n,a)=>n+(a.built.status==="ok"&&!a.built.old_report?GT.filter(t=>a.built.asks_for.includes(t)&&a.says[t]?.answer==="NOT_MENTIONED").length:0),0);
-  const gapApps=DD0.apps.filter(a=>a.built.status==="ok"&&!a.built.old_report&&GT.some(t=>a.built.asks_for.includes(t)&&a.says[t]?.answer==="NOT_MENTIONED")).length;
+  const gapApps=DD0.apps.filter(a=>a.built.status==="ok"&&GT.some(t=>a.built.asks_for.includes(t)&&a.says[t]?.answer==="NOT_MENTIONED")).length;
   click($('#map [data-mode="all"]')); await wait(60); click($('#map [data-view="table"]')); await wait(80);
-  T("U33. Table rings: every told-vs-built gap cell is marked, and only those", $$("#mapt .cell-ring.gap").length===gapCells, `${$$("#mapt .cell-ring.gap").length} marked / ${gapCells} in data`);
+  T("U33. Table rings: every told-vs-built gap cell is marked, and only those", $$("#mapt .cell-ring.gap:not(.old)").length===gapCells, `${$$("#mapt .cell-ring.gap:not(.old)").length} marked / ${gapCells} in data`);
   click($('#map [data-mode="gaps"]')); await wait(80);
-  T("U34. Only-gap filter shows exactly the gap apps", $$("#mapt tbody tr[data-p]").length===gapApps, `${$$("#mapt tbody tr[data-p]").length} rows / ${gapApps}`);
+  T("U34. Gap filter shows exactly the gap + possible-gap apps", $$("#mapt tbody tr[data-p]").length===gapApps, `${$$("#mapt tbody tr[data-p]").length} rows / ${gapApps}`);
   click($('#map [data-view="cards"]')); await wait(80);
   T("U35. Cards view shows one card per app in the filter", $$("#cards .acard").length===gapApps && !$("#cards").hidden, `${$$("#cards .acard").length} cards`);
   click($("#cards .acard").querySelector('[data-tab="built"]')); await wait(60);
